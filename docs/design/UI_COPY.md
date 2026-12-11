@@ -740,3 +740,29 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | domain.design | 設計 | Design |
 | domain.mathematics | 數學 | Mathematics |
 | domain.ai | 人工智慧 | Artificial intelligence |
+| wiz.step.1–6 | 上傳／擷取內容／AI 建議／確認資訊／授權與分享／檢查並送出 | Upload / Extract / Suggestions / Confirm details / License and sharing / Check and submit |
+| wiz.confirmContinue | 確認並繼續 | Confirm and continue |
+| wiz.submit | 送出審核 | Submit for review |
+| wiz.needConcept | 請至少保留一個概念，並選擇課程 | Keep at least one concept and choose a course |
+| wiz.needTitle | 請填寫標題並選擇學期 | Enter a title and choose a semester |
+| wiz.needLicense | 請選擇授權 | Choose a license |
+| wiz.extracting | 正在擷取文字… | Extracting the text… |
+| wiz.summary | 投稿摘要 | Submission summary |
+| wiz.noFile | 請先選擇檔案 | Choose a file first |
+| dup.title | 相似內容檢查 | Similar content check |
+| dup.flag | 疑似重複 | Possible duplicate |
+| dup.ok | 不同 | Different |
+| dup.none | 沒有相似度 0.92 以上的段落。 | No passage is 0.92 similar or more. |
+| dup.semantic | 依語意向量計算（multilingual-e5-small）。0.97 以上才標示為疑似重複（同主題的不同筆記約 0.91–0.93）；最後由審核人員判斷。 | Computed with semantic vectors (multilingual-e5-small). 0.97 or more is flagged as a possible duplicate (different notes on the same topic score about 0.91–0.93); the reviewer decides. |
+| flag.exam | 含考題關鍵字：{words} | Contains exam keywords: {words} |
+| flag.none | 沒有偵測到考題關鍵字 | No exam keywords found |
+| review.notReviewer | 只有審核人員可以使用這個頁面。請在設定切換成「審核人員（虛構）」。 | Only reviewers can use this page. Switch to "Reviewer (fictional)" in Settings. |
+| review.status.pending / approved / rejected | 待審核／已核准／已退回 | Pending / Approved / Returned |
+| review.attest.ok | 投稿者已勾選 3 項聲明 | The contributor ticked all 3 statements |
+| review.reasonRequired | 退回時請選擇原因 | Choose a reason to return it |
+| set.resetDone | 已重設示範資料 | Demo data reset |
+| suggest.langPct | 中文字 {pct}% | Chinese characters {pct}% |
+| home.statsFmt (computed from the data; replaces the fixed home.stats) | {r} 份資源，{c} 門課程，{s} 個學期 | {r} resources, {c} courses, {s} semesters |
+| home.collegeRow | {u} 個單位・{c} 門課有示範資源 | {u} units · {c} courses with demo resources |
+| understand.removed | 已移除：{names} | Removed: {names} |
+| understand.restore | 還原 | Restore |

@@ -10,6 +10,10 @@ import { RefTag } from './RefTag';
 import { Rich } from './Rich';
 import { TAU } from '../../search/config';
 import type { Row } from '../../search/engine';
+import { useCollections } from '../../store/collections';
+import { useData } from '../../data/store';
+import { toast } from '../ui/Toast';
+import { citation } from '../../search/cite';
 
 // Meaning meter (hybrid only): 0–4 bars from the e5 similarity relative to the evidence threshold τ
 export const meterBars = (sim: number) => Math.max(0, Math.min(4, Math.round((sim - (TAU - 0.05)) / 0.025)));
@@ -17,6 +21,7 @@ export const meterBars = (sim: number) => Math.max(0, Math.min(4, Math.round((si
 export const ResultItem = forwardRef<HTMLElement, { row: Row; q: string; selected: boolean; pos: number; count: number; onSelect: () => void }>(
   function ResultItem({ row: r, q, selected, pos, count, onSelect }, ref) {
     const t = useT(); const ui = useSettings((s) => s.ui);
+    const save = useCollections((s) => s.save); const colls = useCollections((s) => s.collections); const data = useData();
     const href = `/r/${r.rid}?p=${r.number}&q=${encodeURIComponent(q)}`;
     const person = r.person ? r.person.split(' / ')[ui === 'zh' ? 0 : 1] ?? r.person : null;
     const langKey = r.lang === 'en' ? 'lang.content.en' : r.lang === 'mixed' ? 'lang.content.mixed' : 'lang.content.zh';
@@ -46,9 +51,9 @@ export const ResultItem = forwardRef<HTMLElement, { row: Row; q: string; selecte
             <ProvenanceBadge value={r.provenance} /><LicenseBadge id={r.license} /><AccessBadge value={r.access} />{r.why.crossLang && <CrossLangBadge />}
             {others.length > 0 && <Link className="nv-result__more" to={`/r/${r.rid}?p=${others[0]}&q=${encodeURIComponent(q)}`} style={{ marginLeft: 6 }}>{t('results.moreMatches', { n: others.length })}</Link>}
             <span className="nv-result__actions">
-              <button className="nv-btn nv-btn--ghost nv-btn--sm" type="button"><Icon name="Bookmark" />{t('action.save')}</button>
-              <button className="nv-btn nv-btn--ghost nv-btn--sm" type="button"><Icon name="Quote" />{t('action.cite')}</button>
-              <button className="nv-btn nv-btn--ghost nv-btn--sm" type="button"><Icon name="Layers" />{t('action.similar')}</button>
+              <button className="nv-btn nv-btn--ghost nv-btn--sm" type="button" onClick={(e) => { e.stopPropagation(); const cid = save({ rid: r.rid, unit: r.unit, number: r.number }); const c = colls.find((x) => x.id === cid); toast(t('toast.saved', { collection: c?.nameKey ? t(c.nameKey) : c?.name || t('me.collections') })); }}><Icon name="Bookmark" />{t('action.save')}</button>
+              <button className="nv-btn nv-btn--ghost nv-btn--sm" type="button" onClick={async (e) => { e.stopPropagation(); const rec = data.resources[r.rid]; if (!rec) return; try { await navigator.clipboard.writeText(citation(t, ui, rec.meta, data.engine?.meta.courseById[rec.meta.course_id], r.unit, r.number)); toast(t('viewer.cite.copied')); } catch { /* clipboard refused */ } }}><Icon name="Quote" />{t('action.cite')}</button>
+              <Link className="nv-btn nv-btn--ghost nv-btn--sm" to={`/r/${r.rid}?p=${r.number}&tab=related`} onClick={(e) => e.stopPropagation()}><Icon name="Layers" />{t('action.similar')}</Link>
             </span>
           </div>
         </div>

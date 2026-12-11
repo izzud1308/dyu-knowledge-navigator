@@ -6,6 +6,10 @@ import { useT } from '../i18n/t';
 import { useSettings } from '../store/settings';
 import { useData } from '../data/store';
 import { useModel, modelPct, clearModelCache, consentAndStart } from '../search/model';
+import { useSubmissions } from '../store/submissions';
+import { useCollections } from '../store/collections';
+import { seedSubmissions } from '../data/store';
+import { toast } from '../components/ui/Toast';
 
 function Row({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) {
   return <div className="flex flex-wrap items-start justify-between gap-4" style={{ padding: '16px 0', borderTop: '1px solid var(--border-hairline)' }}>
@@ -17,6 +21,7 @@ export default function Settings() {
   const s = useSettings(); const m = useModel();
   const personas = useData((d) => d.personaList);
   const [busy, setBusy] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
   const sections = t('set.sections').split(/／| \/ /);
   const ids = ['lang', 'persona', 'semantic', 'ai', 'data', 'a11y'];
   return (
@@ -35,6 +40,11 @@ export default function Settings() {
             <label key={p.id} className="flex items-center gap-3" style={{ padding: '10px 0', borderTop: '1px solid var(--border-hairline)', cursor: 'pointer' }}>
               <input type="radio" className="nv-radio" name="persona" checked={s.persona === p.id} onChange={() => s.setPersona(p.id)} />
               <span><b className="body">{t(`persona.${p.id}.name`)}</b><br /><span className="body-s" style={{ color: 'var(--text-secondary)' }}>{t(`persona.${p.id}.role`)}</span></span></label>))}</div>
+          <Row label={t('set.reset')} hint={t('set.resetHint')}><button type="button" className="nv-btn nv-btn--danger nv-btn--sm" onClick={async () => {
+            if (!confirmReset) { setConfirmReset(true); return; }
+            const subs = await (await fetch(`${import.meta.env.BASE_URL}data/submissions.json`)).json();
+            useSubmissions.getState().reset(seedSubmissions(subs.submissions)); useCollections.getState().reset(); s.setPersona('P-CHEN'); setConfirmReset(false); toast(t('set.resetDone'));
+          }}>{confirmReset ? t('set.resetConfirm') : t('set.reset')}</button></Row>
         </section>
         <section id="semantic" className="nv-panel" style={{ padding: '8px 20px', marginBottom: 20 }}><h2 className="title-m">{sections[2]}</h2>
           <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('set.sem.hint')}</p>

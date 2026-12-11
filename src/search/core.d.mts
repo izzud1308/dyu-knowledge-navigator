@@ -14,8 +14,8 @@ export type Engine = {
   meta: { conceptById: Record<string, any>; courseById: Record<string, any>; unitById: Record<string, any>; collegeById: Record<string, any> };
   linkConcepts: (t: string) => { concept: string; alias: string; start: number }[];
   buildIndex: (r: Resource[]) => Index;
-  understand: (q: string) => Understanding;
-  search: (index: Index, q: string, o?: { persona?: string; filters?: Record<string, string | null>; dense?: { qv: ArrayLike<number>; pv: Record<string, ArrayLike<number>> } | null; tau?: number | null }) => SearchResult;
+  understand: (q: string, exclude?: string[]) => Understanding;
+  search: (index: Index, q: string, o?: { persona?: string; filters?: Record<string, string | null>; dense?: { qv: ArrayLike<number>; pv: Record<string, ArrayLike<number>> } | null; tau?: number | null; exclude?: string[] }) => SearchResult;
   why: (x: Scored, u: Understanding) => { sim: number | null; concepts: string[]; parts: string[]; terms: string[]; crossLang: boolean; boosts: string[] };
   excerpts: (index: Index, res: SearchResult, o?: { max?: number }) => { show: boolean; sentences: Excerpt[]; candidates: number };
   allowedFor: (meta: Meta, persona: string) => boolean;

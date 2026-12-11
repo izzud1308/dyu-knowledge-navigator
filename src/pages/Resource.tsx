@@ -14,8 +14,8 @@ import { Prose } from '../components/viewer/Prose';
 import { matchWords, matchingUnits, hitsIn } from '../search/present.mjs';
 import { contains } from '../search/core.mjs';
 import type { Resource as Res } from '../search/core.mjs';
+import { citation as buildCitation, shortTitle } from '../search/cite';
 
-const shortTitle = (t: string) => t.split('｜').pop() || t;
 
 export default function ResourcePage() {
   const t = useT(); const nav = useNavigate();
@@ -74,7 +74,7 @@ export default function ResourcePage() {
   const hl = [...(cur && mw ? hitsIn(`${cur.title} ${cur.text} ${cur.captions.join(' ')}`, mw) : []), ...(find.trim() ? [find.trim()] : [])];
   const findHits = find.trim() ? units.filter((u) => contains(`${u.title}\n${u.text}`, find.trim())).map((u) => u.number) : [];
   const refText = (n: number) => t(isSlide ? 'viewer.cite.ref.slide' : 'viewer.cite.ref.page', { n });
-  const citation = t('viewer.cite.format', { person: person || t('prov.' + m.provenance), title: shortTitle(m.title_zh || m.title_en || ''), titleEn: shortTitle(m.title_en || m.title_zh || ''), ref: refText(p), course: nm(course) || '—', semester: m.semester || '—', license: m.license_id.startsWith('CC') ? m.license_id.replace(/-/g, ' ').replace('CC0 1.0', 'CC0') : m.license_id });
+  const citation = buildCitation(t, ui, m, course, isSlide ? 'slide' : 'page', p);
   const copy = async (text: string) => { try { await navigator.clipboard.writeText(text); toast(t('viewer.cite.copied')); } catch { /* refused */ } };
   const onSave = () => { const cid = save({ rid: m.id, unit: cur?.unit || 'page', number: p }); const c = colls.find((x) => x.id === cid); toast(t('toast.saved', { collection: c?.nameKey ? t(c.nameKey) : c?.name || t('me.collections') })); };
   const related = engine.atlas && d.resourceList.filter((x) => x.meta.id !== m.id && engine.allowedFor(x.meta, persona) && (x.meta.concept_ids || []).some((k: string) => (m.concept_ids || []).includes(k)))
@@ -172,7 +172,7 @@ export default function ResourcePage() {
           </>)}
 
           <aside className="nv-viewer__info nv-panel">
-            <Tabs.Root defaultValue="info">
+            <Tabs.Root defaultValue={params.get('tab') || 'info'}>
               <Tabs.List className="nv-tabs" style={{ padding: '0 12px' }}>
                 <Tabs.Trigger value="info" className="nv-tab">{t('viewer.tab.info')}</Tabs.Trigger>
                 <Tabs.Trigger value="rights" className="nv-tab">{t('viewer.tab.rights')}</Tabs.Trigger>

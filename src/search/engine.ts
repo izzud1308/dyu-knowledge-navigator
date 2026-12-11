@@ -21,7 +21,7 @@ export type SearchView = {
   evidence: EvidenceItem[]; evidenceSources: { rid: string; title: string; refs: { unit: string; number: number }[] }[];
   stubs: Meta[]; related: { id: string; zh: string; en: string }[];
 };
-export type CoreFilters = { lang?: string; semester?: string };
+export type CoreFilters = { lang?: string; semester?: string; exclude?: string[] };
 
 export function runSearch(d: DataState, q: string, persona: string, qv: Float32Array | null, filters: CoreFilters = {}): SearchView {
   const t0 = performance.now();
@@ -29,7 +29,8 @@ export function runSearch(d: DataState, q: string, persona: string, qv: Float32A
   if (!engine || !index) throw new Error('data not loaded');
   const K = engine.meta.conceptById;
   const dense = qv && d.pv ? { qv, pv: d.pv } : null;
-  const res = engine.search(index, q, { persona, filters: filters as Record<string, string>, dense, tau: dense ? TAU : null });
+  const { exclude = [], ...coreF } = filters;
+  const res = engine.search(index, q, { persona, filters: coreF as Record<string, string>, dense, tau: dense ? TAU : null, exclude });
   const mw = matchWords(q, res.u, K);
   const ex = engine.excerpts(index, res);
   const concept = (id: string) => ({ id, zh: K[id].label_zh as string, en: K[id].label_en as string });

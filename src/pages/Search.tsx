@@ -47,9 +47,10 @@ export default function SearchPage() {
     const f: CoreFilters = {};
     if (params.has('lang')) f.lang = params.get('lang') || '';
     if (params.has('sem')) f.semester = params.get('sem') || '';
+    const x = (params.get('x') || '').split(',').filter(Boolean); if (x.length) f.exclude = x;
     return f;
   }, [params]);
-  const key = `${q}\u0000${persona}\u0000${coreFilters.lang ?? '~'}\u0000${coreFilters.semester ?? '~'}`;
+  const key = `${q}\u0000${persona}\u0000${coreFilters.lang ?? '~'}\u0000${coreFilters.semester ?? '~'}\u0000${(coreFilters.exclude || []).join(',')}`;
   useEffect(() => { setDraft(q); setShowAll(false); setSelected(-1); }, [q]);
 
   // run: lexical at once; hybrid once when the model is (or becomes) ready
@@ -113,7 +114,7 @@ export default function SearchPage() {
   const filteredCounts = { resources: filteredRes.length, passages: filteredRes.reduce((s, r) => s + (r.matching.length || 1), 0) };
 
   const setParam = (k: string, v: string | null) => { const p = new URLSearchParams(params); if (v == null) p.delete(k); else p.set(k, v); setParams(p); };
-  const submit = (e?: React.FormEvent) => { e?.preventDefault(); const p = new URLSearchParams(); if (draft.trim()) p.set('q', draft.trim()); if (params.get('ui')) p.set('ui', params.get('ui')!); setParams(p); };
+  const submit = (e?: React.FormEvent) => { e?.preventDefault(); const p = new URLSearchParams(); /* a new query starts with every concept chip */ if (draft.trim()) p.set('q', draft.trim()); if (params.get('ui')) p.set('ui', params.get('ui')!); setParams(p); };
 
   // keys: j/k or arrows move, Enter opens, Esc clears (inactive while typing)
   useEffect(() => {
@@ -147,10 +148,13 @@ export default function SearchPage() {
             </form>
             <SearchMode listMode={view?.mode ?? null} />
           </div>
+          {view && !browse && (coreFilters.exclude || []).length > 0 && data.engine && <p className="body-s flex flex-wrap items-center gap-2" style={{ margin: 0, color: 'var(--text-secondary)' }}>
+            {t('understand.removed', { names: (coreFilters.exclude || []).map((k) => name(data.engine!.meta.conceptById[k]?.label_zh || k, data.engine!.meta.conceptById[k]?.label_en || k)).join(ui === 'zh' ? '、' : ', ') })}
+            <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => setParam('x', null)}>{t('understand.restore')}</button></p>}
           {view && !browse && (view.concepts.length > 0 || view.also.length > 0) && (
             <div className="nv-understood">
               <span className="nv-understood__label">{t('understand.label')}</span>
-              {view.concepts.map((c) => <Link key={c.id} to={`/concept/${c.id}`} className="nv-qchip nv-qchip--concept" style={{ paddingRight: 10 }}><span className="nv-qchip__kind">{t('understand.concept')}</span>{name(c.zh, c.en)} {ui === 'zh' && <span className="nv-qchip__en">{c.en}</span>}</Link>)}
+              {view.concepts.map((c) => <span key={c.id} className="nv-qchip nv-qchip--concept"><Link to={`/concept/${c.id}`}><span className="nv-qchip__kind">{t('understand.concept')}</span>{name(c.zh, c.en)} {ui === 'zh' && <span className="nv-qchip__en">{c.en}</span>}</Link><button type="button" className="nv-qchip__x" aria-label={t('understand.remove', { chip: name(c.zh, c.en) })} onClick={() => setParam('x', [...(coreFilters.exclude || []), c.id].join(','))}><Icon name="X" size={14} /></button></span>)}
               {view.also.length > 0 && <span className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('understand.also', { aliases: view.also.join(ui === 'zh' ? '、' : ', ') })}</span>}
             </div>)}
           {view && <FilterBar view={view} params={params} setParam={setParam} post={post} rows={group === 'passage' ? view.passages : view.rows} clearAll={() => setParams(new URLSearchParams({ q, lang: '', sem: '' }))} />}

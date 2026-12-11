@@ -63,6 +63,12 @@ export async function clearModelCache() {
   useModel.setState({ status: useSettings.getState().lexicalOnly ? 'off' : 'consent', loaded: 0, total: 0, timings: null, error: null });
 }
 
+// Passages added in the browser (approved submissions) are embedded one per call, like the build (scripts/embed.mjs).
+export function embedRaw(text: string): Promise<Float32Array | null> {
+  if (!worker || useModel.getState().status !== 'ready') return Promise.resolve(null);
+  const id = ++seq;
+  return new Promise((resolve) => { pending.set(id, resolve); worker!.postMessage({ type: 'embed', id, text }); });
+}
 export function embedQuery(q: string): Promise<Float32Array | null> {
   const hit = vecCache.get(q);
   if (hit) return Promise.resolve(hit);

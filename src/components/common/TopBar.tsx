@@ -4,6 +4,7 @@ import { Icon } from '../ui/Icon';
 import { useT } from '../../i18n/t';
 import { useSettings } from '../../store/settings';
 import { useData } from '../../data/store';
+import { useSubmissions } from '../../store/submissions';
 
 const AVATAR: Record<string, string> = { reviewer: 'nv-avatar nv-avatar--reviewer', coordinator: 'nv-avatar nv-avatar--coordinator' };
 export function TopBar() {
@@ -15,13 +16,14 @@ export function TopBar() {
   const nav: [string, string][] = [['/search', 'nav.search'], ['/explore', 'nav.explore'], ['/contribute/1', 'nav.contribute'], ['/me/collections', 'nav.myspace']];
   if (roles.includes('reviewer')) nav.push(['/review', 'nav.review']);
   if (roles.includes('coordinator')) nav.push(['/insights', 'nav.coverage']);
+  const pendingN = useSubmissions((s) => s.items.filter((x) => x.status === 'pending').length);
   const showQuick = loc.pathname !== '/' && loc.pathname !== '/search';
   const initials = p ? t(`persona.${p.id}.name`).slice(0, 1) : '';
   return (
     <header className="nv-topbar">
       <Link className="nv-wordmark" to="/"><span className="nv-seal">知</span><span className="nv-wordmark__text"><span className="nv-wordmark__zh">大葉知識導航</span><span className="nv-wordmark__en">DYU Knowledge Navigator</span></span></Link>
       <nav className="nv-nav" aria-label={t('nav.label')}>
-        {nav.map(([to, k]) => <NavLink key={to} to={to} className={({ isActive }) => `nv-nav__item${isActive || (to === '/search' && loc.pathname.startsWith('/r/')) ? ' is-active' : ''}`}>{t(k)}</NavLink>)}
+        {nav.map(([to, k]) => <NavLink key={to} to={to} className={({ isActive }) => `nv-nav__item${isActive || (to === '/search' && loc.pathname.startsWith('/r/')) || (to === '/contribute/1' && loc.pathname.startsWith('/contribute')) || (to === '/explore' && /^\/(explore|course|concept)/.test(loc.pathname)) ? ' is-active' : ''}`}>{t(k)}{k === 'nav.review' && pendingN > 0 && <span className="nv-nav__count">{pendingN}</span>}</NavLink>)}
       </nav>
       <div className="nv-topbar__right">
         {showQuick && <Link className="nv-quicksearch" to="/search"><Icon name="Search" />{t('quick.label')}<kbd className="nv-kbd">{t('quick.kbd')}</kbd></Link>}

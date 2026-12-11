@@ -213,10 +213,11 @@ export function createEngine({ concepts, courses, units, colleges, conceptEdges,
   };
   const QUERY_NOISE = new Set(['find', 'material', 'resource', 'related', 'explaining', 'explain', 'explained', 'lecture', 'query', 'language', 'chinese', 'english', 'introductory', 'intro', 'slide', 'note', 'exercise', 'lab', 'mathematical', 'show', 'want', 'need', 'help', 'get', 'make', 'look', 'something',
     '投影片', '講義', '筆記', '練習', '習題', '實驗', '中文', '英文', '入門', '基礎', '資料', '資源', '相關', '找到', '想要', '有沒有']);
-  function understand(q) {
+  function understand(q, exclude = []) {
     const nq = normalize(q);
     const concepts = [];
-    for (const l of linkConcepts(q)) if (!concepts.includes(l.concept)) concepts.push(l.concept);
+    // exclude: concepts the user removed from the 理解為 chips (P0-02); they are not linked or expanded
+    for (const l of linkConcepts(q)) if (!concepts.includes(l.concept) && !exclude.includes(l.concept)) concepts.push(l.concept);
     const types = [];
     for (const [re, t] of CUES.type) if (re.test(nq) && !types.includes(t)) types.push(t);
     const derivation = CUES.derivation.test(nq);
@@ -255,8 +256,8 @@ export function createEngine({ concepts, courses, units, colleges, conceptEdges,
     if (meta.access === 'course_restricted') return sc.enrolled.includes(meta.access_course_id || meta.course_id);
     return false; // private
   }
-  function search(index, query, { persona = 'P-LIN', filters = {}, k1 = 1.2, b = 0.75, dense = null, tau = null } = {}) {
-    const u = understand(query);
+  function search(index, query, { persona = 'P-LIN', filters = {}, k1 = 1.2, b = 0.75, dense = null, tau = null, exclude = [] } = {}) {
+    const u = understand(query, exclude);
     const sc = scopes(persona);
     const lang = filters.lang ?? u.lang;
     const semester = filters.semester ?? u.semester;

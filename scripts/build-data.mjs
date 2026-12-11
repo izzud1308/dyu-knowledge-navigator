@@ -29,6 +29,9 @@ function figuresOf(src) {
   });
   return out;
 }
+// The contribution wizard's 「使用範例檔案」 is the real R38 sample PDF (content/samples/), extracted in the browser.
+fs.mkdirSync(path.join(ROOT, 'public/samples'), { recursive: true });
+fs.copyFileSync(path.join(C, 'samples/R38.pdf'), path.join(ROOT, 'public/samples/R38.pdf'));
 const parseDir = (d) => fs.readdirSync(path.join(C, d)).filter((f) => f.endsWith('.md')).sort().map((f) => {
   const src = read(`${d}/${f}`); const r = parseResource(src); const figures = figuresOf(src);
   return Object.keys(figures).length ? { ...r, figures } : r;
