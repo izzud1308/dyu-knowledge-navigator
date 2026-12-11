@@ -95,7 +95,7 @@ export default function ReviewPage() {
                 <p className="title-s" style={{ margin: '14px 0 6px' }}>{t('review.similar')}</p>
                 {sel.similar.length === 0 ? <p className="body-s">—</p> : <table className="nv-table" style={{ width: '100%' }}><thead><tr><th>{t('review.similar.passage')}</th><th>{t('review.similar.where')}</th><th>{t('review.similar.score')}</th><th>{t('review.similar.verdict')}</th></tr></thead>
                   <tbody>{sel.similar.map((x, i) => <tr key={i}><td lang="zh-Hant">{d.resources[x.rid]?.meta.title_zh || x.rid}</td><td>{t(x.ref.startsWith('slide') ? 'ref.slide' : 'ref.page', { n: x.ref.split(' ')[1] })}</td><td className="nv-num">{x.score.toFixed(2)}</td><td>{x.score >= (x.method === 'semantic' ? DUP_SEMANTIC : 0.92) ? t('dup.flag') : t('dup.ok')}</td></tr>)}</tbody></table>}
-                <p className="body-s" style={{ color: 'var(--text-tertiary)' }}>{sel.similar[0]?.method === 'semantic' ? t('dup.semantic') : t('review.similar.placeholder')}</p>
+                <p className="body-s" style={{ color: 'var(--text-tertiary)' }}>{!sel.similar.length ? t('review.similar.notRun') : sel.similar[0].method === 'semantic' ? t('dup.semantic') : t('review.similar.placeholder')}</p>
                 {flagChip(sel)}
                 {sel.status === 'pending' && <>
                   <p className="title-s" style={{ margin: '14px 0 6px' }}>{t('review.checklist')} <span className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('review.checklistCount', { done: checks.filter(Boolean).length })}</span></p>

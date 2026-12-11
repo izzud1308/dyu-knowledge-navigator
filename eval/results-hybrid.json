@@ -427,7 +427,7 @@
     "college": null,
     "matches": 1,
     "why": {
-     "sim": 0.902,
+     "sim": 0.899,
      "concepts": [
       "摻雜 (Doping)"
      ],
@@ -626,7 +626,7 @@
     "score": 0.0363,
     "lex": 6,
     "den": 1,
-    "sim": 0.902
+    "sim": 0.899
    },
    {
     "rank": 2,
@@ -705,7 +705,7 @@
    {
     "rid": "R36",
     "ref": "record 0",
-    "text": "Open textbook section on semiconductors and doping (book licence CC BY 4.0).",
+    "text": "Open textbook section on semiconductors and doping (book licence CC BY-NC-SA 4.0).",
     "score": 6.177851567223715,
     "chunk": "R36-record",
     "matched": [
@@ -760,7 +760,7 @@
     "note": "R07 in top 3 (rank 6)"
    }
   ],
-  "topSim": 0.902
+  "topSim": 0.899
  },
  {
   "id": "Q03",
@@ -925,9 +925,9 @@
    {
     "rank": 8,
     "chunk": "R28-s02",
-    "score": 0.026,
+    "score": 0.0261,
     "lex": 9,
-    "den": 27,
+    "den": 26,
     "sim": 0.825
    },
    {
@@ -1144,7 +1144,7 @@
    },
    {
     "rank": 8,
-    "chunk": "R13-p05",
+    "chunk": "R32-s10",
     "score": 0.0147,
     "lex": null,
     "den": 8,
@@ -1152,11 +1152,11 @@
    },
    {
     "rank": 9,
-    "chunk": "R32-s01",
-    "score": 0.0143,
+    "chunk": "R13-p05",
+    "score": 0.0145,
     "lex": null,
-    "den": 10,
-    "sim": 0.818
+    "den": 9,
+    "sim": 0.819
    },
    {
     "rank": 10,
@@ -2030,9 +2030,9 @@
    {
     "rank": 3,
     "chunk": "R09-s01",
-    "score": 0.0328,
+    "score": 0.0326,
     "lex": 3,
-    "den": 19,
+    "den": 20,
     "sim": 0.775
    },
    {
@@ -2054,9 +2054,9 @@
    {
     "rank": 6,
     "chunk": "R06-s05",
-    "score": 0.0241,
+    "score": 0.024,
     "lex": 25,
-    "den": 21,
+    "den": 22,
     "sim": 0.775
    },
    {
@@ -2070,9 +2070,9 @@
    {
     "rank": 8,
     "chunk": "R06-s07",
-    "score": 0.0225,
+    "score": 0.0224,
     "lex": 20,
-    "den": 40,
+    "den": 41,
     "sim": 0.768
    },
    {
@@ -2602,17 +2602,17 @@
    },
    {
     "rank": 8,
-    "chunk": "R33-p03",
-    "score": 0.0221,
-    "lex": 24,
-    "den": 38,
-    "sim": 0.831
+    "chunk": "R28-s04",
+    "score": 0.022,
+    "lex": 20,
+    "den": 45,
+    "sim": 0.829
    },
    {
     "rank": 9,
-    "chunk": "R28-s04",
-    "score": 0.0219,
-    "lex": 20,
+    "chunk": "R33-p03",
+    "score": 0.0213,
+    "lex": 24,
     "den": 46,
     "sim": 0.829
    },
@@ -2970,7 +2970,7 @@
       "concept"
      ]
     },
-    "score": 0.03
+    "score": 0.031
    },
    {
     "rank": 3,
@@ -2983,7 +2983,7 @@
     "college": "COL-MGT",
     "matches": 1,
     "why": {
-     "sim": 0.783,
+     "sim": 0.782,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -3015,9 +3015,9 @@
    {
     "rank": 3,
     "chunk": "R31-p01",
-    "score": 0.0305,
+    "score": 0.0307,
     "lex": 4,
-    "den": 32,
+    "den": 30,
     "sim": 0.759
    },
    {
@@ -3026,14 +3026,14 @@
     "score": 0.0293,
     "lex": 13,
     "den": 4,
-    "sim": 0.783
+    "sim": 0.782
    },
    {
     "rank": 5,
     "chunk": "R31-p04",
-    "score": 0.0287,
+    "score": 0.0288,
     "lex": 7,
-    "den": 40,
+    "den": 39,
     "sim": 0.757
    },
    {
@@ -3047,10 +3047,10 @@
    {
     "rank": 7,
     "chunk": "R34-s10",
-    "score": 0.025,
+    "score": 0.0255,
     "lex": 20,
-    "den": 20,
-    "sim": 0.766
+    "den": 17,
+    "sim": 0.768
    },
    {
     "rank": 8,
@@ -3396,7 +3396,7 @@
     "college": "COL-DA",
     "matches": 3,
     "why": {
-     "sim": 0.836,
+     "sim": 0.832,
      "concepts": [
       "可用性原則 (Usability heuristics)"
      ],
@@ -3442,7 +3442,7 @@
     "score": 0.0374,
     "lex": 1,
     "den": 2,
-    "sim": 0.836
+    "sim": 0.832
    },
    {
     "rank": 2,
@@ -3450,7 +3450,7 @@
     "score": 0.0325,
     "lex": 2,
     "den": 1,
-    "sim": 0.843
+    "sim": 0.847
    },
    {
     "rank": 3,
@@ -3548,7 +3548,7 @@
     "note": "R33 in top 3 (rank 1)"
    }
   ],
-  "topSim": 0.836
+  "topSim": 0.832
  },
  {
   "id": "Q14",
@@ -3706,19 +3706,19 @@
    },
    {
     "rank": 9,
+    "chunk": "R34-s03",
+    "score": 0.0229,
+    "lex": 14,
+    "den": 46,
+    "sim": 0.771
+   },
+   {
+    "rank": 10,
     "chunk": "R23-s02",
     "score": 0.0227,
     "lex": 23,
     "den": 34,
     "sim": 0.776
-   },
-   {
-    "rank": 10,
-    "chunk": "R25-p01",
-    "score": 0.0214,
-    "lex": 28,
-    "den": 40,
-    "sim": 0.774
    }
   ],
   "excerpts": [],
@@ -5765,7 +5765,7 @@
     "score": 0.0164,
     "lex": null,
     "den": 1,
-    "sim": 0.813
+    "sim": 0.809
    },
    {
     "rank": 2,
@@ -5848,7 +5848,7 @@
     "note": "gate shows insufficient evidence"
    }
   ],
-  "topSim": 0.813
+  "topSim": 0.809
  },
  {
   "id": "Q22",
@@ -6328,7 +6328,7 @@
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.026
+    "score": 0.025
    },
    {
     "rank": 5,
@@ -6363,7 +6363,7 @@
     "college": "COL-MGT",
     "matches": 1,
     "why": {
-     "sim": 0.825,
+     "sim": 0.824,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -6455,9 +6455,9 @@
    {
     "rank": 5,
     "chunk": "R31-p01",
-    "score": 0.0266,
+    "score": 0.0264,
     "lex": 3,
-    "den": 33,
+    "den": 35,
     "sim": 0.838
    },
    {
@@ -6471,9 +6471,9 @@
    {
     "rank": 7,
     "chunk": "R24-p04",
-    "score": 0.0255,
+    "score": 0.0254,
     "lex": 10,
-    "den": 29,
+    "den": 30,
     "sim": 0.841
    },
    {
@@ -6622,7 +6622,7 @@
     "college": "COL-MGT",
     "matches": 1,
     "why": {
-     "sim": 0.843,
+     "sim": 0.84,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -6631,7 +6631,7 @@
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.024
+    "score": 0.023
    },
    {
     "rank": 5,
@@ -6694,21 +6694,13 @@
    {
     "rank": 5,
     "chunk": "R31-p01",
-    "score": 0.0256,
+    "score": 0.0255,
     "lex": 8,
-    "den": 32,
+    "den": 33,
     "sim": 0.84
    },
    {
     "rank": 6,
-    "chunk": "R34-s07",
-    "score": 0.0244,
-    "lex": 18,
-    "den": 26,
-    "sim": 0.843
-   },
-   {
-    "rank": 7,
     "chunk": "R30-s07",
     "score": 0.0241,
     "lex": 17,
@@ -6716,27 +6708,35 @@
     "sim": 0.841
    },
    {
-    "rank": 8,
+    "rank": 7,
     "chunk": "R32-s04",
-    "score": 0.0237,
+    "score": 0.0235,
     "lex": 26,
-    "den": 23,
+    "den": 24,
     "sim": 0.846
+   },
+   {
+    "rank": 8,
+    "chunk": "R34-s07",
+    "score": 0.0235,
+    "lex": 18,
+    "den": 34,
+    "sim": 0.84
    },
    {
     "rank": 9,
     "chunk": "R32-s03",
-    "score": 0.0211,
+    "score": 0.0209,
     "lex": 34,
-    "den": 36,
+    "den": 37,
     "sim": 0.84
    },
    {
     "rank": 10,
     "chunk": "R07-p03",
-    "score": 0.0202,
+    "score": 0.0201,
     "lex": 37,
-    "den": 41,
+    "den": 42,
     "sim": 0.837
    }
   ],
@@ -6873,7 +6873,7 @@
     "college": "COL-MGT",
     "matches": 1,
     "why": {
-     "sim": 0.835,
+     "sim": 0.833,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -6932,7 +6932,7 @@
     "score": 0.0149,
     "lex": 7,
     "den": null,
-    "sim": 0.835
+    "sim": 0.833
    },
    {
     "rank": 7,
@@ -7084,7 +7084,7 @@
     "college": "COL-DA",
     "matches": 1,
     "why": {
-     "sim": 0.735,
+     "sim": 0.739,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -7132,9 +7132,9 @@
    {
     "rank": 5,
     "chunk": "R30-s06",
-    "score": 0.0267,
+    "score": 0.0265,
     "lex": 9,
-    "den": 22,
+    "den": 23,
     "sim": 0.756
    },
    {
@@ -7156,9 +7156,9 @@
    {
     "rank": 8,
     "chunk": "R32-s10",
-    "score": 0.0206,
+    "score": 0.0205,
     "lex": 40,
-    "den": 34,
+    "den": 35,
     "sim": 0.749
    },
    {
@@ -7172,9 +7172,9 @@
    {
     "rank": 10,
     "chunk": "R30-s02",
-    "score": 0.0204,
+    "score": 0.0203,
     "lex": 38,
-    "den": 38,
+    "den": 39,
     "sim": 0.746
    }
   ],
@@ -7354,11 +7354,11 @@
    },
    {
     "rank": 7,
-    "chunk": "R34-s09",
+    "chunk": "R34-s10",
     "score": 0.0253,
-    "lex": 20,
-    "den": 18,
-    "sim": 0.859
+    "lex": 21,
+    "den": 17,
+    "sim": 0.865
    },
    {
     "rank": 8,
@@ -8084,9 +8084,9 @@
    {
     "rank": 5,
     "chunk": "R24-p04",
-    "score": 0.0253,
+    "score": 0.0254,
     "lex": 3,
-    "den": 46,
+    "den": 45,
     "sim": 0.746
    },
    {
@@ -8338,7 +8338,7 @@
     "college": "COL-MGT",
     "matches": 10,
     "why": {
-     "sim": 0.902,
+     "sim": 0.904,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -8468,7 +8468,7 @@
     "score": 0.0328,
     "lex": 1,
     "den": 1,
-    "sim": 0.902
+    "sim": 0.904
    },
    {
     "rank": 2,
@@ -8476,14 +8476,14 @@
     "score": 0.0323,
     "lex": 2,
     "den": 2,
-    "sim": 0.892
+    "sim": 0.893
    },
    {
     "rank": 3,
     "chunk": "R29-s08",
-    "score": 0.0301,
+    "score": 0.0299,
     "lex": 8,
-    "den": 5,
+    "den": 6,
     "sim": 0.88
    },
    {
@@ -8551,7 +8551,7 @@
     "note": "gate passes"
    }
   ],
-  "topSim": 0.902
+  "topSim": 0.904
  },
  {
   "id": "C-ML1",
@@ -8929,9 +8929,9 @@
    {
     "rank": 8,
     "chunk": "R30-s02",
-    "score": 0.0203,
+    "score": 0.0202,
     "lex": 37,
-    "den": 40,
+    "den": 41,
     "sim": 0.761
    },
    {
@@ -9100,42 +9100,42 @@
    {
     "rank": 6,
     "chunk": "R32-s07",
-    "score": 0.0218,
+    "score": 0.0217,
     "lex": 23,
-    "den": 43,
+    "den": 44,
     "sim": 0.823
    },
    {
     "rank": 7,
     "chunk": "R32-s04",
-    "score": 0.0215,
+    "score": 0.0214,
     "lex": 24,
-    "den": 44,
+    "den": 45,
     "sim": 0.823
    },
    {
     "rank": 8,
-    "chunk": "R20-s05",
-    "score": 0.0132,
+    "chunk": "R34-s03",
+    "score": 0.0133,
     "lex": null,
-    "den": 16,
+    "den": 15,
     "sim": 0.833
    },
    {
     "rank": 9,
-    "chunk": "R20-s04",
+    "chunk": "R20-s05",
     "score": 0.013,
     "lex": null,
     "den": 17,
-    "sim": 0.831
+    "sim": 0.833
    },
    {
     "rank": 10,
-    "chunk": "R16-record",
-    "score": 0.0127,
-    "lex": 19,
-    "den": null,
-    "sim": 0.777
+    "chunk": "R20-s04",
+    "score": 0.0128,
+    "lex": null,
+    "den": 18,
+    "sim": 0.831
    }
   ],
   "excerpts": [
@@ -9222,14 +9222,14 @@
     "rank": 1,
     "rid": "R32",
     "unit": "slide",
-    "number": 2,
+    "number": 1,
     "total": 10,
     "lang": "zh-Hant",
     "course": "AIID-GENAI",
     "college": "COL-DA",
     "matches": 10,
     "why": {
-     "sim": 0.885,
+     "sim": 0.882,
      "concepts": [
       "生成式 AI (Generative AI)"
      ],
@@ -9243,7 +9243,7 @@
       "concept"
      ]
     },
-    "score": 0.037
+    "score": 0.036
    },
    {
     "rank": 2,
@@ -9337,19 +9337,19 @@
   "passages": [
    {
     "rank": 1,
-    "chunk": "R32-s02",
-    "score": 0.0365,
-    "lex": 3,
-    "den": 3,
-    "sim": 0.885
-   },
-   {
-    "rank": 2,
     "chunk": "R32-s01",
     "score": 0.0362,
     "lex": 2,
     "den": 5,
     "sim": 0.882
+   },
+   {
+    "rank": 2,
+    "chunk": "R32-s02",
+    "score": 0.0362,
+    "lex": 3,
+    "den": 4,
+    "sim": 0.885
    },
    {
     "rank": 3,
@@ -9386,9 +9386,9 @@
    {
     "rank": 7,
     "chunk": "R30-s10",
-    "score": 0.0237,
+    "score": 0.0235,
     "lex": 27,
-    "den": 22,
+    "den": 23,
     "sim": 0.836
    },
    {
@@ -9401,18 +9401,18 @@
    },
    {
     "rank": 9,
-    "chunk": "R33-p01",
-    "score": 0.0216,
-    "lex": 22,
-    "den": 46,
-    "sim": 0.824
+    "chunk": "R33-p03",
+    "score": 0.0206,
+    "lex": 36,
+    "den": 38,
+    "sim": 0.827
    },
    {
     "rank": 10,
     "chunk": "R31-p04",
-    "score": 0.0203,
+    "score": 0.0204,
     "lex": 44,
-    "den": 34,
+    "den": 33,
     "sim": 0.83
    }
   ],
@@ -9424,7 +9424,7 @@
     "note": "R32 in top 3 (rank 1)"
    }
   ],
-  "topSim": 0.885
+  "topSim": 0.882
  },
  {
   "id": "D-P1",
@@ -10300,7 +10300,7 @@
     "score": 0.0334,
     "lex": 3,
     "den": 16,
-    "sim": 0.782
+    "sim": 0.78
    },
    {
     "rank": 3,
@@ -10321,9 +10321,9 @@
    {
     "rank": 5,
     "chunk": "R29-s05",
-    "score": 0.0246,
+    "score": 0.0245,
     "lex": 11,
-    "den": 35,
+    "den": 36,
     "sim": 0.767
    },
    {
@@ -10337,25 +10337,25 @@
    {
     "rank": 7,
     "chunk": "R29-s08",
-    "score": 0.0231,
+    "score": 0.023,
     "lex": 20,
-    "den": 34,
+    "den": 35,
     "sim": 0.768
    },
    {
     "rank": 8,
     "chunk": "R30-s02",
-    "score": 0.0225,
+    "score": 0.0226,
     "lex": 25,
-    "den": 33,
+    "den": 32,
     "sim": 0.769
    },
    {
     "rank": 9,
     "chunk": "R15-p02",
-    "score": 0.0204,
+    "score": 0.0202,
     "lex": 32,
-    "den": 45,
+    "den": 47,
     "sim": 0.764
    },
    {
@@ -10396,15 +10396,15 @@
   "passages": [
    {
     "rank": 1,
-    "chunk": "R36-record",
+    "chunk": "R27-record",
     "score": 0.0164,
     "lex": null,
     "den": 1,
-    "sim": 0.78
+    "sim": 0.779
    },
    {
     "rank": 2,
-    "chunk": "R27-record",
+    "chunk": "R36-record",
     "score": 0.0161,
     "lex": null,
     "den": 2,
@@ -10483,7 +10483,7 @@
     "note": "gate shows insufficient evidence"
    }
   ],
-  "topSim": 0.78
+  "topSim": 0.779
  },
  {
   "id": "D-N2",
@@ -10512,7 +10512,7 @@
     "college": "COL-DA",
     "matches": 1,
     "why": {
-     "sim": 0.768,
+     "sim": 0.772,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -10521,17 +10521,17 @@
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.03
+    "score": 0.031
    }
   ],
   "passages": [
    {
     "rank": 1,
     "chunk": "R33-p01",
-    "score": 0.0299,
+    "score": 0.0311,
     "lex": 1,
-    "den": 14,
-    "sim": 0.768
+    "den": 8,
+    "sim": 0.772
    },
    {
     "rank": 2,
@@ -10559,15 +10559,15 @@
    },
    {
     "rank": 5,
-    "chunk": "R17-record",
+    "chunk": "R33-p02",
     "score": 0.0156,
     "lex": null,
     "den": 4,
-    "sim": 0.772
+    "sim": 0.773
    },
    {
     "rank": 6,
-    "chunk": "R26-p05",
+    "chunk": "R17-record",
     "score": 0.0154,
     "lex": null,
     "den": 5,
@@ -10575,27 +10575,27 @@
    },
    {
     "rank": 7,
-    "chunk": "R33-p02",
+    "chunk": "R34-s09",
     "score": 0.0152,
     "lex": null,
     "den": 6,
-    "sim": 0.771
+    "sim": 0.772
    },
    {
     "rank": 8,
-    "chunk": "R32-s01",
+    "chunk": "R26-p05",
     "score": 0.0149,
     "lex": null,
     "den": 7,
-    "sim": 0.771
+    "sim": 0.772
    },
    {
     "rank": 9,
-    "chunk": "R34-s09",
+    "chunk": "R32-s01",
     "score": 0.0145,
     "lex": null,
     "den": 9,
-    "sim": 0.77
+    "sim": 0.771
    },
    {
     "rank": 10,
@@ -10614,7 +10614,7 @@
     "note": "gate shows insufficient evidence"
    }
   ],
-  "topSim": 0.768
+  "topSim": 0.772
  },
  {
   "id": "D-N3",
@@ -10652,9 +10652,9 @@
    {
     "rank": 3,
     "chunk": "R18-s02",
-    "score": 0.0255,
+    "score": 0.0256,
     "lex": 2,
-    "den": 47,
+    "den": 46,
     "sim": 0.739
    },
    {
@@ -10691,27 +10691,27 @@
    },
    {
     "rank": 8,
-    "chunk": "R26-p02",
+    "chunk": "R36-record",
     "score": 0.0156,
     "lex": null,
     "den": 4,
-    "sim": 0.773
+    "sim": 0.775
    },
    {
     "rank": 9,
-    "chunk": "R21-p02",
+    "chunk": "R26-p02",
     "score": 0.0154,
     "lex": null,
     "den": 5,
-    "sim": 0.772
+    "sim": 0.773
    },
    {
     "rank": 10,
-    "chunk": "R27-record",
+    "chunk": "R21-p02",
     "score": 0.0152,
     "lex": null,
     "den": 6,
-    "sim": 0.771
+    "sim": 0.772
    }
   ],
   "excerpts": [],
@@ -10885,7 +10885,7 @@
     "college": "COL-MGT",
     "matches": 5,
     "why": {
-     "sim": 0.902,
+     "sim": 0.9,
      "concepts": [
       "直方圖 (Histogram)"
      ],
@@ -10962,7 +10962,7 @@
     "score": 0.0355,
     "lex": 9,
     "den": 1,
-    "sim": 0.902
+    "sim": 0.9
    },
    {
     "rank": 3,
@@ -10982,27 +10982,27 @@
    },
    {
     "rank": 5,
-    "chunk": "R31-p01",
+    "chunk": "R34-s09",
     "score": 0.0311,
-    "lex": 13,
-    "den": 15,
-    "sim": 0.863
+    "lex": 12,
+    "den": 16,
+    "sim": 0.866
    },
    {
     "rank": 6,
     "chunk": "R29-s10",
-    "score": 0.031,
+    "score": 0.0308,
     "lex": 6,
-    "den": 25,
+    "den": 26,
     "sim": 0.847
    },
    {
     "rank": 7,
-    "chunk": "R34-s09",
-    "score": 0.0309,
-    "lex": 12,
+    "chunk": "R31-p01",
+    "score": 0.0307,
+    "lex": 13,
     "den": 17,
-    "sim": 0.862
+    "sim": 0.863
    },
    {
     "rank": 8,
@@ -11022,11 +11022,11 @@
    },
    {
     "rank": 10,
-    "chunk": "R32-s04",
-    "score": 0.012,
-    "lex": null,
-    "den": 23,
-    "sim": 0.847
+    "chunk": "R01-s04",
+    "score": 0.0119,
+    "lex": 24,
+    "den": null,
+    "sim": 0.806
    }
   ],
   "excerpts": [
@@ -11068,11 +11068,11 @@
     ]
    },
    {
-    "rid": "R31",
-    "ref": "page 1",
-    "text": "這週老師用一張晚上拍的街景示範：整張照片太暗，直方圖的長條幾乎都擠在最左邊。",
+    "rid": "R34",
+    "ref": "slide 5",
+    "text": "成績分布、等候時間與每月支出，都適合用直方圖呈現。",
     "score": 3.5858596485882233,
-    "chunk": "R31-p01",
+    "chunk": "R34-s05",
     "matched": [
      "直方",
      "直方圖"
@@ -11149,7 +11149,7 @@
     "college": "COL-MGT",
     "matches": 6,
     "why": {
-     "sim": 0.9,
+     "sim": 0.905,
      "concepts": [
       "直方圖 (Histogram)"
      ],
@@ -11282,7 +11282,7 @@
     "score": 0.0371,
     "lex": 3,
     "den": 1,
-    "sim": 0.9
+    "sim": 0.905
    },
    {
     "rank": 3,
@@ -11290,7 +11290,7 @@
     "score": 0.0371,
     "lex": 2,
     "den": 2,
-    "sim": 0.899
+    "sim": 0.895
    },
    {
     "rank": 4,
@@ -11311,9 +11311,9 @@
    {
     "rank": 6,
     "chunk": "R29-s08",
-    "score": 0.029,
+    "score": 0.0289,
     "lex": 6,
-    "den": 39,
+    "den": 40,
     "sim": 0.838
    },
    {
@@ -11335,9 +11335,9 @@
    {
     "rank": 9,
     "chunk": "R02-s06",
-    "score": 0.0218,
+    "score": 0.0217,
     "lex": 29,
-    "den": 35,
+    "den": 36,
     "sim": 0.839
    },
    {
@@ -11519,7 +11519,7 @@
     "college": "COL-MGT",
     "matches": 3,
     "why": {
-     "sim": 0.871,
+     "sim": 0.87,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -11628,23 +11628,23 @@
     "score": 0.0252,
     "lex": 21,
     "den": 18,
-    "sim": 0.871
+    "sim": 0.87
    },
    {
     "rank": 8,
+    "chunk": "R34-s10",
+    "score": 0.0229,
+    "lex": 22,
+    "den": 33,
+    "sim": 0.856
+   },
+   {
+    "rank": 9,
     "chunk": "R30-s06",
     "score": 0.0229,
     "lex": 32,
     "den": 23,
     "sim": 0.865
-   },
-   {
-    "rank": 9,
-    "chunk": "R34-s10",
-    "score": 0.0223,
-    "lex": 22,
-    "den": 39,
-    "sim": 0.85
    },
    {
     "rank": 10,
@@ -12733,9 +12733,9 @@
    {
     "rank": 1,
     "chunk": "R32-s01",
-    "score": 0.0362,
+    "score": 0.036,
     "lex": 2,
-    "den": 5,
+    "den": 6,
     "sim": 0.788
    },
    {
@@ -12749,9 +12749,9 @@
    {
     "rank": 3,
     "chunk": "R16-record",
-    "score": 0.0259,
+    "score": 0.0257,
     "lex": 33,
-    "den": 6,
+    "den": 7,
     "sim": 0.786
    },
    {
@@ -12789,17 +12789,17 @@
    {
     "rank": 8,
     "chunk": "R29-s08",
-    "score": 0.0223,
+    "score": 0.0221,
     "lex": 21,
-    "den": 40,
+    "den": 43,
     "sim": 0.755
    },
    {
     "rank": 9,
     "chunk": "R21-p02",
-    "score": 0.0203,
+    "score": 0.0201,
     "lex": 39,
-    "den": 38,
+    "den": 40,
     "sim": 0.756
    },
    {
@@ -12932,7 +12932,7 @@
     "college": "COL-DA",
     "matches": 1,
     "why": {
-     "sim": 0.735,
+     "sim": 0.739,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -12980,9 +12980,9 @@
    {
     "rank": 5,
     "chunk": "R30-s06",
-    "score": 0.0267,
+    "score": 0.0265,
     "lex": 9,
-    "den": 22,
+    "den": 23,
     "sim": 0.756
    },
    {
@@ -13004,9 +13004,9 @@
    {
     "rank": 8,
     "chunk": "R32-s10",
-    "score": 0.0206,
+    "score": 0.0205,
     "lex": 40,
-    "den": 34,
+    "den": 35,
     "sim": 0.749
    },
    {
@@ -13020,9 +13020,9 @@
    {
     "rank": 10,
     "chunk": "R30-s02",
-    "score": 0.0204,
+    "score": 0.0203,
     "lex": 38,
-    "den": 38,
+    "den": 39,
     "sim": 0.746
    }
   ],
@@ -13148,9 +13148,9 @@
    {
     "rank": 2,
     "chunk": "R25-p01",
-    "score": 0.0339,
+    "score": 0.0337,
     "lex": 4,
-    "den": 12,
+    "den": 13,
     "sim": 0.773
    },
    {
@@ -13627,14 +13627,14 @@
     "rank": 1,
     "rid": "R32",
     "unit": "slide",
-    "number": 2,
+    "number": 1,
     "total": 10,
     "lang": "zh-Hant",
     "course": "AIID-GENAI",
     "college": "COL-DA",
     "matches": 10,
     "why": {
-     "sim": 0.885,
+     "sim": 0.882,
      "concepts": [
       "生成式 AI (Generative AI)"
      ],
@@ -13648,7 +13648,7 @@
       "concept"
      ]
     },
-    "score": 0.037
+    "score": 0.036
    },
    {
     "rank": 2,
@@ -13742,19 +13742,19 @@
   "passages": [
    {
     "rank": 1,
-    "chunk": "R32-s02",
-    "score": 0.0365,
-    "lex": 3,
-    "den": 3,
-    "sim": 0.885
-   },
-   {
-    "rank": 2,
     "chunk": "R32-s01",
     "score": 0.0362,
     "lex": 2,
     "den": 5,
     "sim": 0.882
+   },
+   {
+    "rank": 2,
+    "chunk": "R32-s02",
+    "score": 0.0362,
+    "lex": 3,
+    "den": 4,
+    "sim": 0.885
    },
    {
     "rank": 3,
@@ -13791,9 +13791,9 @@
    {
     "rank": 7,
     "chunk": "R30-s10",
-    "score": 0.0237,
+    "score": 0.0235,
     "lex": 27,
-    "den": 22,
+    "den": 23,
     "sim": 0.836
    },
    {
@@ -13806,18 +13806,18 @@
    },
    {
     "rank": 9,
-    "chunk": "R33-p01",
-    "score": 0.0216,
-    "lex": 22,
-    "den": 46,
-    "sim": 0.824
+    "chunk": "R33-p03",
+    "score": 0.0206,
+    "lex": 36,
+    "den": 38,
+    "sim": 0.827
    },
    {
     "rank": 10,
     "chunk": "R31-p04",
-    "score": 0.0203,
+    "score": 0.0204,
     "lex": 44,
-    "den": 34,
+    "den": 33,
     "sim": 0.83
    }
   ],
@@ -13829,7 +13829,7 @@
     "note": "R32 in top 3 (rank 1)"
    }
   ],
-  "topSim": 0.885
+  "topSim": 0.882
  },
  {
   "id": "Q24",
@@ -13938,7 +13938,7 @@
     "college": "COL-MGT",
     "matches": 1,
     "why": {
-     "sim": 0.843,
+     "sim": 0.84,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -13947,7 +13947,7 @@
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.024
+    "score": 0.023
    },
    {
     "rank": 5,
@@ -14010,21 +14010,13 @@
    {
     "rank": 5,
     "chunk": "R31-p01",
-    "score": 0.0256,
+    "score": 0.0255,
     "lex": 8,
-    "den": 32,
+    "den": 33,
     "sim": 0.84
    },
    {
     "rank": 6,
-    "chunk": "R34-s07",
-    "score": 0.0244,
-    "lex": 18,
-    "den": 26,
-    "sim": 0.843
-   },
-   {
-    "rank": 7,
     "chunk": "R30-s07",
     "score": 0.0241,
     "lex": 17,
@@ -14032,27 +14024,35 @@
     "sim": 0.841
    },
    {
-    "rank": 8,
+    "rank": 7,
     "chunk": "R32-s04",
-    "score": 0.0237,
+    "score": 0.0235,
     "lex": 26,
-    "den": 23,
+    "den": 24,
     "sim": 0.846
+   },
+   {
+    "rank": 8,
+    "chunk": "R34-s07",
+    "score": 0.0235,
+    "lex": 18,
+    "den": 34,
+    "sim": 0.84
    },
    {
     "rank": 9,
     "chunk": "R32-s03",
-    "score": 0.0211,
+    "score": 0.0209,
     "lex": 34,
-    "den": 36,
+    "den": 37,
     "sim": 0.84
    },
    {
     "rank": 10,
     "chunk": "R07-p03",
-    "score": 0.0202,
+    "score": 0.0201,
     "lex": 37,
-    "den": 41,
+    "den": 42,
     "sim": 0.837
    }
   ],
@@ -14371,7 +14371,7 @@
     "college": "COL-MGT",
     "matches": 5,
     "why": {
-     "sim": 0.902,
+     "sim": 0.9,
      "concepts": [
       "直方圖 (Histogram)"
      ],
@@ -14448,7 +14448,7 @@
     "score": 0.0355,
     "lex": 9,
     "den": 1,
-    "sim": 0.902
+    "sim": 0.9
    },
    {
     "rank": 3,
@@ -14468,27 +14468,27 @@
    },
    {
     "rank": 5,
-    "chunk": "R31-p01",
+    "chunk": "R34-s09",
     "score": 0.0311,
-    "lex": 13,
-    "den": 15,
-    "sim": 0.863
+    "lex": 12,
+    "den": 16,
+    "sim": 0.866
    },
    {
     "rank": 6,
     "chunk": "R29-s10",
-    "score": 0.031,
+    "score": 0.0308,
     "lex": 6,
-    "den": 25,
+    "den": 26,
     "sim": 0.847
    },
    {
     "rank": 7,
-    "chunk": "R34-s09",
-    "score": 0.0309,
-    "lex": 12,
+    "chunk": "R31-p01",
+    "score": 0.0307,
+    "lex": 13,
     "den": 17,
-    "sim": 0.862
+    "sim": 0.863
    },
    {
     "rank": 8,
@@ -14508,11 +14508,11 @@
    },
    {
     "rank": 10,
-    "chunk": "R32-s04",
-    "score": 0.012,
-    "lex": null,
-    "den": 23,
-    "sim": 0.847
+    "chunk": "R01-s04",
+    "score": 0.0119,
+    "lex": 24,
+    "den": null,
+    "sim": 0.806
    }
   ],
   "excerpts": [
@@ -14554,11 +14554,11 @@
     ]
    },
    {
-    "rid": "R31",
-    "ref": "page 1",
-    "text": "這週老師用一張晚上拍的街景示範：整張照片太暗，直方圖的長條幾乎都擠在最左邊。",
+    "rid": "R34",
+    "ref": "slide 5",
+    "text": "成績分布、等候時間與每月支出，都適合用直方圖呈現。",
     "score": 3.5858596485882233,
-    "chunk": "R31-p01",
+    "chunk": "R34-s05",
     "matched": [
      "直方",
      "直方圖"
@@ -15328,7 +15328,7 @@
     "score": 0.0145,
     "lex": null,
     "den": 9,
-    "sim": 0.788
+    "sim": 0.787
    },
    {
     "rank": 10,
@@ -15378,7 +15378,7 @@
     "college": "COL-MGT",
     "matches": 9,
     "why": {
-     "sim": 0.887,
+     "sim": 0.883,
      "concepts": [
       "敘述統計 (Descriptive statistics)"
      ],
@@ -15561,7 +15561,7 @@
     "score": 0.0377,
     "lex": 1,
     "den": 1,
-    "sim": 0.887
+    "sim": 0.883
    },
    {
     "rank": 2,
@@ -15569,22 +15569,22 @@
     "score": 0.0371,
     "lex": 2,
     "den": 2,
-    "sim": 0.876
+    "sim": 0.874
    },
    {
     "rank": 3,
     "chunk": "R29-s07",
-    "score": 0.0349,
+    "score": 0.0346,
     "lex": 4,
-    "den": 8,
+    "den": 9,
     "sim": 0.837
    },
    {
     "rank": 4,
     "chunk": "R29-s09",
-    "score": 0.0284,
+    "score": 0.0287,
     "lex": 14,
-    "den": 7,
+    "den": 6,
     "sim": 0.839
    },
    {
@@ -15598,9 +15598,9 @@
    {
     "rank": 6,
     "chunk": "R18-s03",
-    "score": 0.025,
+    "score": 0.0252,
     "lex": 20,
-    "den": 20,
+    "den": 19,
     "sim": 0.827
    },
    {
@@ -15689,7 +15689,7 @@
     "note": "R34 best passage in 2/7 (got 2)"
    }
   ],
-  "topSim": 0.887
+  "topSim": 0.883
  },
  {
   "id": "E-DATA1",
@@ -15970,7 +15970,7 @@
     "college": "COL-DA",
     "matches": 3,
     "why": {
-     "sim": 0.89,
+     "sim": 0.887,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -15993,7 +15993,7 @@
     "college": "COL-DA",
     "matches": 10,
     "why": {
-     "sim": 0.858,
+     "sim": 0.859,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -16101,7 +16101,7 @@
     "score": 0.0328,
     "lex": 1,
     "den": 1,
-    "sim": 0.89
+    "sim": 0.887
    },
    {
     "rank": 2,
@@ -16109,7 +16109,7 @@
     "score": 0.0323,
     "lex": 2,
     "den": 2,
-    "sim": 0.883
+    "sim": 0.886
    },
    {
     "rank": 3,
@@ -16117,7 +16117,7 @@
     "score": 0.0308,
     "lex": 4,
     "den": 6,
-    "sim": 0.858
+    "sim": 0.859
    },
    {
     "rank": 4,
@@ -16146,9 +16146,9 @@
    {
     "rank": 7,
     "chunk": "R20-s08",
-    "score": 0.0237,
+    "score": 0.0235,
     "lex": 14,
-    "den": 38,
+    "den": 40,
     "sim": 0.83
    },
    {
@@ -16188,7 +16188,7 @@
     "note": "R33 in top 1 (rank 1)"
    }
   ],
-  "topSim": 0.89
+  "topSim": 0.887
  },
  {
   "id": "E-ACC5",
@@ -16500,7 +16500,7 @@
     "college": "COL-DA",
     "matches": 3,
     "why": {
-     "sim": 0.881,
+     "sim": 0.886,
      "concepts": [
       "可用性原則 (Usability heuristics)"
      ],
@@ -16589,7 +16589,7 @@
     "score": 0.0371,
     "lex": 1,
     "den": 3,
-    "sim": 0.881
+    "sim": 0.886
    },
    {
     "rank": 2,
@@ -16597,7 +16597,7 @@
     "score": 0.0323,
     "lex": 3,
     "den": 1,
-    "sim": 0.897
+    "sim": 0.902
    },
    {
     "rank": 3,
@@ -16626,17 +16626,17 @@
    {
     "rank": 6,
     "chunk": "R09-s03",
-    "score": 0.0234,
+    "score": 0.0233,
     "lex": 13,
-    "den": 43,
+    "den": 44,
     "sim": 0.829
    },
    {
     "rank": 7,
     "chunk": "R30-s01",
-    "score": 0.022,
+    "score": 0.0219,
     "lex": 21,
-    "den": 44,
+    "den": 45,
     "sim": 0.828
    },
    {
@@ -16676,7 +16676,7 @@
     "note": "R33 in top 1 (rank 1)"
    }
   ],
-  "topSim": 0.881
+  "topSim": 0.886
  },
  {
   "id": "E-UX3",
@@ -16707,7 +16707,7 @@
     "college": "COL-DA",
     "matches": 3,
     "why": {
-     "sim": 0.881,
+     "sim": 0.886,
      "concepts": [
       "可用性原則 (Usability heuristics)"
      ],
@@ -16796,7 +16796,7 @@
     "score": 0.0371,
     "lex": 1,
     "den": 3,
-    "sim": 0.881
+    "sim": 0.886
    },
    {
     "rank": 2,
@@ -16804,7 +16804,7 @@
     "score": 0.0323,
     "lex": 3,
     "den": 1,
-    "sim": 0.897
+    "sim": 0.902
    },
    {
     "rank": 3,
@@ -16833,9 +16833,9 @@
    {
     "rank": 6,
     "chunk": "R09-s03",
-    "score": 0.0236,
+    "score": 0.0235,
     "lex": 13,
-    "den": 41,
+    "den": 42,
     "sim": 0.829
    },
    {
@@ -16843,7 +16843,7 @@
     "chunk": "R30-s01",
     "score": 0.0221,
     "lex": 21,
-    "den": 42,
+    "den": 43,
     "sim": 0.828
    },
    {
@@ -16887,7 +16887,7 @@
     "note": "≥ 1 cross-language results in top 1 (got 1)"
    }
   ],
-  "topSim": 0.881
+  "topSim": 0.886
  },
  {
   "id": "D-N5",
@@ -17069,15 +17069,15 @@
    },
    {
     "rank": 2,
-    "chunk": "R34-s04",
+    "chunk": "R33-p02",
     "score": 0.0161,
     "lex": null,
     "den": 2,
-    "sim": 0.833
+    "sim": 0.835
    },
    {
     "rank": 3,
-    "chunk": "R33-p02",
+    "chunk": "R32-s04",
     "score": 0.0159,
     "lex": null,
     "den": 3,
@@ -17085,7 +17085,7 @@
    },
    {
     "rank": 4,
-    "chunk": "R32-s04",
+    "chunk": "R34-s04",
     "score": 0.0156,
     "lex": null,
     "den": 4,
@@ -17117,15 +17117,15 @@
    },
    {
     "rank": 8,
-    "chunk": "R15-p02",
+    "chunk": "R34-s09",
     "score": 0.0147,
     "lex": null,
     "den": 8,
-    "sim": 0.829
+    "sim": 0.83
    },
    {
     "rank": 9,
-    "chunk": "R33-p03",
+    "chunk": "R15-p02",
     "score": 0.0145,
     "lex": null,
     "den": 9,
@@ -17133,7 +17133,7 @@
    },
    {
     "rank": 10,
-    "chunk": "R34-s06",
+    "chunk": "R12-p02",
     "score": 0.0143,
     "lex": null,
     "den": 10,
@@ -17186,7 +17186,7 @@
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.03
+    "score": 0.029
    },
    {
     "rank": 2,
@@ -17208,40 +17208,40 @@
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.029
+    "score": 0.028
    }
   ],
   "passages": [
    {
     "rank": 1,
     "chunk": "R29-s10",
-    "score": 0.0302,
+    "score": 0.0295,
     "lex": 2,
-    "den": 11,
+    "den": 15,
     "sim": 0.816
    },
    {
     "rank": 2,
     "chunk": "R15-p04",
-    "score": 0.0287,
+    "score": 0.0284,
     "lex": 14,
-    "den": 6,
+    "den": 7,
     "sim": 0.818
    },
    {
     "rank": 3,
     "chunk": "R29-s05",
-    "score": 0.0279,
+    "score": 0.0278,
     "lex": 1,
-    "den": 27,
+    "den": 28,
     "sim": 0.813
    },
    {
     "rank": 4,
     "chunk": "R18-s07",
-    "score": 0.0239,
+    "score": 0.024,
     "lex": 8,
-    "den": 49,
+    "den": 48,
     "sim": 0.807
    },
    {
@@ -17249,7 +17249,7 @@
     "chunk": "R18-s01",
     "score": 0.0238,
     "lex": 9,
-    "den": 48,
+    "den": 47,
     "sim": 0.807
    },
    {
@@ -17286,11 +17286,11 @@
    },
    {
     "rank": 10,
-    "chunk": "R03-p03",
-    "score": 0.0149,
-    "lex": 7,
-    "den": null,
-    "sim": 0.792
+    "chunk": "R34-s10",
+    "score": 0.0154,
+    "lex": null,
+    "den": 5,
+    "sim": 0.821
    }
   ],
   "excerpts": [],
@@ -17343,6 +17343,28 @@
    },
    {
     "rank": 2,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "sim": 0.814,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "設計"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 0.028
+   },
+   {
+    "rank": 3,
     "rid": "R09",
     "unit": "slide",
     "number": 12,
@@ -17362,28 +17384,6 @@
      "boosts": []
     },
     "score": 0.028
-   },
-   {
-    "rank": 3,
-    "rid": "R32",
-    "unit": "slide",
-    "number": 9,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIID-GENAI",
-    "college": "COL-DA",
-    "matches": 1,
-    "why": {
-     "sim": 0.809,
-     "concepts": [],
-     "parts": [],
-     "terms": [
-      "設計"
-     ],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.026
    },
    {
     "rank": 4,
@@ -17515,14 +17515,22 @@
    },
    {
     "rank": 3,
-    "chunk": "R09-s12",
-    "score": 0.0282,
-    "lex": 10,
-    "den": 12,
-    "sim": 0.817
+    "chunk": "R32-s09",
+    "score": 0.0283,
+    "lex": 2,
+    "den": 22,
+    "sim": 0.814
    },
    {
     "rank": 4,
+    "chunk": "R09-s12",
+    "score": 0.0278,
+    "lex": 10,
+    "den": 14,
+    "sim": 0.817
+   },
+   {
+    "rank": 5,
     "chunk": "R09-s03",
     "score": 0.0259,
     "lex": 7,
@@ -17530,19 +17538,11 @@
     "sim": 0.811
    },
    {
-    "rank": 5,
-    "chunk": "R32-s09",
-    "score": 0.0258,
-    "lex": 2,
-    "den": 43,
-    "sim": 0.809
-   },
-   {
     "rank": 6,
     "chunk": "R29-s08",
-    "score": 0.0247,
+    "score": 0.0245,
     "lex": 23,
-    "den": 19,
+    "den": 20,
     "sim": 0.815
    },
    {
@@ -17556,9 +17556,9 @@
    {
     "rank": 8,
     "chunk": "R13-p05",
-    "score": 0.0229,
+    "score": 0.0228,
     "lex": 21,
-    "den": 35,
+    "den": 36,
     "sim": 0.81
    },
    {

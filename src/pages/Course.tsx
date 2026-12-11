@@ -16,7 +16,7 @@ export default function CoursePage() {
   const d = useData(); const engine = d.engine;
   if (d.status !== 'ready' || !engine) return <main id="main" className="nv-container" style={{ padding: 32 }}><div className="nv-skel" style={{ height: 240 }} /></main>;
   const c = engine.meta.courseById[id];
-  if (!c) return <main id="main" className="nv-container" style={{ padding: 32 }}><div className="nv-empty"><p className="nv-empty__title">{t('concept.notFound')}</p></div></main>;
+  if (!c) return <main id="main" className="nv-container" style={{ padding: 32 }}><div className="nv-empty"><p className="nv-empty__title">{t('course.notFound')}</p></div></main>;
   const nm = (x: any) => (x ? (ui === 'zh' ? x.name_zh : x.name_en) : '');
   const unit = engine.meta.unitById[c.unit_id]; const college = unit?.college_id ? engine.meta.collegeById[unit.college_id] : null;
   const K = engine.meta.conceptById;

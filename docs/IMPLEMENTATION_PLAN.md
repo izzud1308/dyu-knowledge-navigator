@@ -265,7 +265,7 @@ Phase 3 `CLAUDE.md` rules (superseded):
 ```
 DYU-Knowledge-Navigator.zip
 ├─ README.md               # 1-page guide: what's inside, how to run, demo URL, real vs simulated
-├─ LICENSES.md             # third-party content attributions (MIT OCW, Wikipedia, OpenStax links), team content license
+├─ LICENSES.md             # content licenses, OpenStax and textbook records, public DYU sources, model, packages, fonts (in source/ too)
 ├─ presentation/DYU-Knowledge-Navigator.pdf
 ├─ video/DYU-Knowledge-Navigator-demo.mp4
 └─ source/                 # repository from the allow-list, including docs/

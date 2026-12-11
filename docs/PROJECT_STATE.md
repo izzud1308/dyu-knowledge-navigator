@@ -1,7 +1,7 @@
 # PROJECT_STATE: DYU Knowledge Navigator 大葉知識導航
 
 **Read this first.** It is the entry point and source of truth for the project, for people and for Claude Code.
-Last updated: 2026-12-12 (consistency pass, D-73)
+Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
 
 ---
 
@@ -18,9 +18,9 @@ Last updated: 2026-12-12 (consistency pass, D-73)
 | Interface | Traditional Chinese (zh-TW) by default, with a complete English interface (D-44) |
 | Demo | English narration with burned-in zh-TW subtitles (D-52). Public static deployment approved (D-54). |
 | Problem description | Option C (D-53): 課程教材與學習資源缺乏全校統一的管理、授權與檢索機制，跨課跨學期查找困難。 (37 characters) |
-| Phase | Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · **Phase 4 ✅ (UX/UI design, plus the demo revision, 11 Dec)** · build next |
+| Phase | Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ (design, 11 Dec) · **Build ✅ (12 Dec) · submission preparation: deck, source ZIP, site and QA report done; video postponed (D-74)** |
 | Main demo (D-57) | 陳同學 asks 「照片太暗、對比度很低，怎麼讓細節變清楚？」 → 數位影像處理 and 色彩學 material; the Concept Atlas connects it to 統計學(一) and 工程數學 (three colleges). Semiconductor and accounting material remain as examples and regression tests. |
-| Code | **No app yet.** A tested reference search harness and the drafted demo text exist (`harness/`, `content/`). The build starts from `docs/design/CLAUDE_CODE_HANDOFF.md`. |
+| Code | **App built and deployed** (repository izzud1308/dyu-knowledge-navigator, GitHub Pages: https://izzud1308.github.io/dyu-knowledge-navigator/). Every P0 feature and P1 Collections, Insights and Settings are built (build status below). Final QA: `docs/FINAL_QA_REPORT.md`. |
 
 **Phase documents and design artifacts:**
 - Phase 1, institutional research and system audit: https://claude.ai/artifact/U6ECyHPqHY3GKHgf2NF5mP
@@ -178,6 +178,8 @@ Last updated: 2026-12-12 (consistency pass, D-73)
 | D-71 | The semantic model downloads only after the user agrees (「啟用語意搜尋？」 card on Home and Search, or Settings). A model already in the browser cache loads by itself; keyword + concept search works the whole time. Model status separates downloading (real bytes) from preparing (loading from the cache). UI_COPY.md gains a 'Build additions (D-71)' table (viewer fields, citation format, consent, singular excerpt notes, passage 'show more', all-rights badge) | 135 MB is a large unasked download on metered or phone connections, and the loaded model needs about 1 GB of tab memory (DEMO_STRATEGY.md §7.7); live QA on 11 Dec showed 「下載中 100%」 while loading from the cache. Supersedes UI_SPEC.md §2 'the download starts when the first page is idle' | Adopted |
 | D-72 | Contribution and review built: R38 is created from the real sample PDF (pdf.js in the browser), suggestions are dictionary aliases and shared course concepts, the reviewer approves with the six-item checklist, and approval rebuilds the index (and embeds the new passages one per call when the model is ready). The semantic duplicate threshold is 0.97, not 0.92; the TF-IDF placeholder keeps 0.92. The explorer lists all 45 units from DYU's overview (`content/atlas/units_overview.json`); course relations and unit sources are written from DEMO_DATA_SPEC.md §3–4 | e5 scores are compressed: different notes on the same topic score 0.91–0.93 and would all be flagged at 0.92, while a copy missing a line scores 0.98 (measured 11 Dec). End-to-end run: after approval the note is first for Q23 and second for Q24 in keyword mode, first for Q24 in hybrid mode (`eval/e2e-contribute*.json`) | Adopted |
 | D-73 | Consistency pass against MVP_SCOPE and UI_SPEC (12 Dec): My Space renames collections and changes or clears due dates (UI_SPEC §11); Insights filters by unit, semester and access, and every count and gap follows the filters (§12); Settings adds the result-language preference (a stable reordering of results, not a filter), text size and clearing history and collections (§13); About explains the five search steps; each Explore unit shows where its course names come from (§6). The browser hybrid regression is reproducible from committed files: `eval/browser-query-vectors.json` + `public/data/vectors.bin` → `scripts/assemble-vectors.mjs` → `npm run eval:hybrid` (116 / 124, also in `npm test`). An approved note's passage vectors are saved with the submission, and hybrid searches wait until every passage has a vector, so a new note is never ranked without one (Q23 and Q24 list the note first in both modes). | 12 Dec |
+| D-74 | The explanatory video is postponed to a separate stage (12 Dec). This stage delivers the presentation (12 slides, PPTX with speaker notes and PDF ≤ 1.8 MB), the source ZIP, the deployed site and `docs/FINAL_QA_REPORT.md` as separate files. The final submission ZIP (presentation, video, source, ≤ 10 MB, IMPLEMENTATION_PLAN.md §7) is assembled once the video exists. DEMO_PLAN.md keeps the video script and production specification. | 12 Dec |
+| D-75 | Content and copyright review (12 Dec). The open-licensed excerpts R05 (MIT OCW) and R08, R11 (Wikipedia) were never assembled, so the demo holds no third-party text: only team-written content plus four records (R16, R17 textbooks; R27, R36 OpenStax links). R36's book is CC BY-NC-SA 4.0 (OpenStax page checked), not CC BY 4.0; R27 and R36 now link to openstax.org. About's source list and its real-or-simulated rows match the build (AI-inferred concept relations: not enabled; contribution suggestions come from the glossary). `LICENSES.md` lists content, records, public sources, the model, packages and fonts. The review page no longer says the build will switch to vectors. | 12 Dec |
 
 ---
 
@@ -216,18 +218,17 @@ Last updated: 2026-12-12 (consistency pass, D-73)
 | P1-02 | Related resources | Built by shared concepts (not by embeddings) | Viewer |
 | P1-03 | Search history and suggestions | History built; type-ahead suggestions not built | My Space |
 | P1-04 | Collections | Built (3 seeded): save, rename, due date (change or clear), checklist, export | `#/me` |
-| P1-05 | Library hand-off | Partial: link-only records show their note; the records hold no catalogue URLs yet | Viewer |
+| P1-05 | Library hand-off | Partial: OpenStax records open the book on openstax.org (D-75); the two textbook records have no library catalogue link yet | Viewer |
 | P1-06 | Curriculum coverage | Built (coordinator): unit, semester and access filters drive the totals, tables, gaps and pending list; restricted resources are counted only as 「另有 n 份修課限定資源，不計入」 | `#/insights` |
 | P1-08 | Settings | Built: language, result-language preference (reorders, does not filter), semantic model, low-memory and data-saver, text size, clear history and collections, demo reset | `#/settings` |
 | P1-09 | Responsive baseline | Built for every screen; checked at 1280 × 720 and 390 × 844 (emulated) | — |
 
-**Still to do:** a real-phone test (memory with the model), Safari and Firefox, team names on About, a demo reset in the recording browser before filming. Not built and left out of scope for this round (P1 polish): the full command palette, type-ahead suggestions, catalogue URLs for link-only records, AI-inferred concept edges.
+**Still to do (before the final ZIP):** team names on About and slide 1; the video (D-74) with a demo reset in the recording browser first; a real-phone check, Safari and Firefox; the human technical review of `content/`; the team's choice of a license for the project code (LICENSES.md §1). Not built and out of scope for this round (P1 polish): the full command palette, type-ahead suggestions, library catalogue links for textbook records, AI-inferred concept edges.
 
 **Still open (not blocking the build):**
 - Human technical review of the drafted demo text (`content/`), by subject.
 - Team member names and departments for the About page and the slides (placeholders are in place).
 - The Chinese product name: 大葉知識導航 is used throughout the design. Say if you want a different name before the build reaches the About page.
-- Whether a prize competition counts as commercial use for the MIT OCW excerpt (D-36). If yes, R05 becomes a link record.
 - Results of the Phase 2 quick tests (D-18), if you ran any.
 - One verified International College course name, if you want content there.
 

@@ -317,8 +317,8 @@ A small **neighborhood graph** on each Concept page, drawn with a fixed-slot HTM
 | BM25 keyword retrieval, concept expansion, fusion | **Real** |
 | Query understanding chips | **Real** (rule-based plus dictionary; the About page says so) |
 | Why-matched explanations | **Real** (computed signals) |
-| Contribution suggestions and duplicate check | **Real** (alias plus embedding similarity) |
-| AI-inferred concept links | **Real** (offline embedding script, labeled with scores) |
+| Contribution suggestions and duplicate check | **Real** (glossary aliases and shared course concepts; duplicate check by embedding similarity ≥ 0.97 when the model is ready, otherwise a labeled TF-IDF placeholder) |
+| AI-inferred concept links | **Designed, not in the demo data** (every edge in `concept_edges.json` is curated; the UI shows the dashed style only when such edges exist) |
 | Source excerpts (extractive) | **Real** |
 | LLM explanations | **Not enabled** in the competition build (D-55); Settings and About say so |
 | Lecturer publishing, TronClass connector, accounts | **Simulated** (labeled) |

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11T17:32:35.601Z",
+ "date": "2026-12-11T19:13:51.087Z",
  "base": "http://localhost:4173/",
  "hybrid": true,
  "model": "ready",
@@ -43,7 +43,7 @@
  "Q23afterApproval": {
   "mode": "混合檢索：語意＋關鍵字",
   "rows": [
-   "SMXJ9K8OV 1",
+   "SMXJD6HC2 1",
    "R37 1",
    "R31 1",
    "R29 3",
@@ -54,7 +54,7 @@
  "Q24afterApproval": {
   "mode": "混合檢索：語意＋關鍵字",
   "rows": [
-   "SMXJ9K8OV 3",
+   "SMXJD6HC2 3",
    "R37 2",
    "R31 4",
    "R30 6",
@@ -67,7 +67,7 @@
    3
   ],
   "rows": [
-   "SMXJ9K8OV page1 0.914",
+   "SMXJD6HC2 page1 0.914",
    "R37 slide1 0.896",
    "R31 page1 0.891",
    "R29 slide3 0.875",

@@ -11,7 +11,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, '..', 'DYU-Knowledge-Navigator.zip'));
 const TOP = 'DYU-Knowledge-Navigator';
 const LIMIT = 9.5 * 1024 * 1024;
-const ALLOW = ['README.md', 'CLAUDE.md', 'package.json', 'package-lock.json', 'index.html', 'vite.config.ts', 'vitest.config.ts', 'tsconfig.json', '.gitignore',
+const ALLOW = ['README.md', 'LICENSES.md', 'CLAUDE.md', 'package.json', 'package-lock.json', 'index.html', 'vite.config.ts', 'vitest.config.ts', 'tsconfig.json', '.gitignore',
   '.github', 'src', 'scripts', 'harness', 'tests', 'content', 'public/favicon.svg', 'public/data', 'docs', 'eval'];
 const DENY = [/^docs\/design\/(screens|assets|tokens)\//, /^eval\/vectors.*\.json$/, /^eval\/results-test-/, /(^|\/)\.env/, /(^|\/)node_modules\//, /\.DS_Store$/];
 

@@ -47,7 +47,7 @@ Checks: ✅ R01 in top 3 (rank 2) · ❌ R01 best passage in 8/9/10 (got 14) · 
 | 8 | R04 臨界電壓練習題 | 第 2 頁 / 3 「Problems 3–4」 | en | 電子學(二)｜電機工程學系｜工學院 | 1 | 概念 摻雜 (Doping) |
 
 Source excerpts:
-- 「Open textbook section on semiconductors and doping (book licence CC BY 4.0).」 — R36 record 0
+- 「Open textbook section on semiconductors and doping (book licence CC BY-NC-SA 4.0).」 — R36 record 0
 - 「Commercial textbook on semiconductor physics: energy bands, carrier statistics, doping and pn junctions.」 — R17 record 0
 - 「以施體摻雜的矽是 n 型半導體，電子為多數載子。」 — R06 slide 3
 - 「說明摻雜如何改變半導體的載子濃度，並計算 n 型與 p 型半導體的電子與電洞濃度。」 — R06 slide 1
@@ -726,7 +726,7 @@ Checks: ✅ R30 in top 3 (rank 1)
 
 | # | Resource | Best passage | Lang | Where | Matches | Why |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 2 / 10 「什麼是生成式 AI」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 10 | 概念 生成式 AI (Generative AI)；詞 ai、產生 |
+| 1 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 1 / 10 「本週目標」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 10 | 概念 生成式 AI (Generative AI)；詞 ai、產生 |
 | 2 | R33 AI 介面可用性檢查清單 | 第 2 頁 / 3 「Checklist」 | en | AI UI/UX設計｜AI創新設計學士學位學程｜設計暨藝術學院 | 3 | 詞 ai；跨語言 |
 | 3 | R28 會計資訊系統｜交易循環與內部控制 | 投影片 9 / 10 「從日記簿到報表」 | zh-Hant | 會計資訊系統｜會計與資訊管理學系｜管理學院 | 3 | 詞 產生 |
 | 4 | R06 半導體物理｜摻雜與載子濃度 | 投影片 4 / 10 「受體與 p 型半導體」 | zh-Hant | 半導體物理｜電機工程學系｜工學院 | 1 | 詞 產生 |
@@ -882,7 +882,7 @@ Source excerpts:
 - 「直方圖（histogram）以長條高度表示各組次數，長條之間不留空隙。」 — R34 slide 5
 - 「用直方圖等化（histogram equalization）自動拉開亮度分布。」 — R37 slide 1
 - 「`df["金額"].plot.hist(bins=20)` 畫出直方圖。」 — R29 slide 8
-- 「這週老師用一張晚上拍的街景示範：整張照片太暗，直方圖的長條幾乎都擠在最左邊。」 — R31 page 1
+- 「成績分布、等候時間與每月支出，都適合用直方圖呈現。」 — R34 slide 5
 
 Checks: ✅ R34 in top 3 (rank 2) · ✅ ≥ 2 colleges in top 5 (got 2: COL-MGT, COL-DA)
 
@@ -1081,7 +1081,7 @@ Checks: ✅ R01 in top 3 (rank 2)
 
 | # | Resource | Best passage | Lang | Where | Matches | Why |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 2 / 10 「什麼是生成式 AI」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 10 | 概念 生成式 AI (Generative AI)；詞 ai、產生 |
+| 1 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 1 / 10 「本週目標」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 10 | 概念 生成式 AI (Generative AI)；詞 ai、產生 |
 | 2 | R33 AI 介面可用性檢查清單 | 第 2 頁 / 3 「Checklist」 | en | AI UI/UX設計｜AI創新設計學士學位學程｜設計暨藝術學院 | 3 | 詞 ai；跨語言 |
 | 3 | R28 會計資訊系統｜交易循環與內部控制 | 投影片 9 / 10 「從日記簿到報表」 | zh-Hant | 會計資訊系統｜會計與資訊管理學系｜管理學院 | 3 | 詞 產生 |
 | 4 | R06 半導體物理｜摻雜與載子濃度 | 投影片 4 / 10 「受體與 p 型半導體」 | zh-Hant | 半導體物理｜電機工程學系｜工學院 | 1 | 詞 產生 |
@@ -1146,7 +1146,7 @@ Source excerpts:
 - 「直方圖（histogram）以長條高度表示各組次數，長條之間不留空隙。」 — R34 slide 5
 - 「用直方圖等化（histogram equalization）自動拉開亮度分布。」 — R37 slide 1
 - 「`df["金額"].plot.hist(bins=20)` 畫出直方圖。」 — R29 slide 8
-- 「這週老師用一張晚上拍的街景示範：整張照片太暗，直方圖的長條幾乎都擠在最左邊。」 — R31 page 1
+- 「成績分布、等候時間與每月支出，都適合用直方圖呈現。」 — R34 slide 5
 
 Checks: ✅ R34 in top 3 (rank 2) · ✅ ≥ 2 colleges in top 5 (got 2: COL-MGT, COL-DA)
 
@@ -1385,8 +1385,8 @@ Checks: ✅ gate shows insufficient evidence
 | # | Resource | Best passage | Lang | Where | Matches | Why |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | R30 色彩學｜色彩模型 RGB、CMYK 與 HSV | 投影片 9 / 10 「設計實務」 | zh-Hant | 色彩學｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 3 | 詞 設計 |
-| 2 | R09 薄膜工程與實務｜PVD、CVD 與 ALD 比較 | 投影片 12 / 12 「本週重點」 | zh-Hant | 薄膜工程與實務｜半導體學士學位學程｜工學院 | 12 | 詞 比較 |
-| 3 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 9 / 10 「設計上的應用」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 1 | 詞 設計 |
+| 2 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 9 / 10 「設計上的應用」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 1 | 詞 設計 |
+| 3 | R09 薄膜工程與實務｜PVD、CVD 與 ALD 比較 | 投影片 12 / 12 「本週重點」 | zh-Hant | 薄膜工程與實務｜半導體學士學位學程｜工學院 | 12 | 詞 比較 |
 | 4 | R29 人工智慧與Python｜用 pandas 整理會計資料 | 投影片 8 / 10 「用直方圖看金額分布」 | zh-Hant | 人工智慧與Python｜會計與資訊管理學系｜管理學院 | 1 | 詞 比較 |
 | 5 | R34 統計學(一)｜敘述統計與資料視覺化 | 投影片 2 / 10 「平均數、中位數與眾數」 | zh-Hant | 統計學(一)｜會計與資訊管理學系｜管理學院 | 1 | 詞 比較 |
 | 6 | R13 電子電路學實驗｜MOSFET 特性曲線量測 | 第 5 頁 / 5 「報告問題」 | zh-Hant | 電子電路學實驗｜電機工程學系｜工學院 | 1 | 詞 比較 |

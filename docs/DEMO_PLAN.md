@@ -1,6 +1,8 @@
 # Competition Demo Plan
 
-Status: Phase 3, updated in Phase 4 · Date: 2026-12-11
+Status: Phase 3, updated in Phase 4 and on 12 Dec · Date: 2026-12-12
+
+**12 Dec (D-74):** video production is postponed to a separate stage. The script (§2), subtitles and production specification (§5) stay here for that stage. The presentation is built (§4) and delivered on its own; the final submission ZIP is assembled after the video.
 **Confirmed:**
 - English narration with burned-in Traditional Chinese subtitles (D-52).
 - No LLM in the build or the video (D-55).
@@ -103,6 +105,8 @@ Narration is English. Subtitles are Traditional Chinese translations of the narr
 ---
 
 ## 4. Presentation outline (PDF, ≤ 12 slides, ≤ 1.8 MB)
+
+**Built 12 Dec:** `DYU-Knowledge-Navigator-presentation.pptx` (12 slides, speaker notes, theme fonts Cambria and Calibri with Microsoft JhengHei for Chinese) and its PDF (1.46 MB). Screenshots come from the production build in a clean browser with semantic search on. Changes from the outline below: slides 6–7 split the deep dive from the supporting demonstrations, slide 11 combines evaluation and feasibility, and slide 12 closes with the roadmap and links. Slide 1 has a team placeholder to fill in.
 
 | # | Slide | Content source |
 | --- | --- | --- |

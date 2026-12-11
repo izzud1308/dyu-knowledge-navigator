@@ -49,7 +49,7 @@ Checks: ✅ R01 in top 3 (rank 2) · ❌ R01 best passage in 8/9/10 (got 14) · 
 
 Source excerpts:
 - 「Commercial textbook on semiconductor physics: energy bands, carrier statistics, doping and pn junctions.」 — R17 record 0
-- 「Open textbook section on semiconductors and doping (book licence CC BY 4.0).」 — R36 record 0
+- 「Open textbook section on semiconductors and doping (book licence CC BY-NC-SA 4.0).」 — R36 record 0
 - 「以施體摻雜的矽是 n 型半導體，電子為多數載子。」 — R06 slide 3
 - 「以受體摻雜的矽是 p 型半導體，電洞為多數載子。」 — R06 slide 4
 

@@ -471,7 +471,8 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | review.meta.none | 無（學生填寫） | None (student entered) |
 | review.similar | 相似內容檢查 | Similarity check |
 | review.similar.passage / where / score / verdict | 最相似的段落／位置／相似度／判斷 | Most similar passage / Location / Similarity / Verdict |
-| review.similar.placeholder | 示意：這裡的相似度以 TF-IDF 計算，建置版改用語意向量。0.92 以上才標示為疑似重複；最後由你判斷。 | Illustrative: similarity here is TF-IDF; the build uses semantic vectors. Only 0.92 or more is flagged as a possible duplicate; you decide. |
+| review.similar.placeholder | 語意模型未就緒，所以這裡的相似度以 TF-IDF 計算；0.92 以上標示為疑似重複，最後由你判斷。 | The semantic model was not ready, so similarity here is TF-IDF; 0.92 or more is flagged as a possible duplicate. You make the final call. |
+| review.similar.notRun | 這份示範投稿是預先放入的，沒有執行相似內容檢查。 | This demo submission was preloaded, so no similarity check was run. |
 | review.queue.topSim | 最高相似 {score}（示意） | Top similarity {score} (illustrative) |
 | review.checklist | 審核清單 | Review checklist |
 | review.check.1 | 描述資料正確，AI 建議已確認 | Details are correct; AI suggestions confirmed |
@@ -613,8 +614,8 @@ Seeded collections (P-CHEN, demo reset):
 | 關鍵字搜尋、概念擴充與融合排序 / Keyword search, concept expansion and rank fusion | Real | BM25 加上中英概念詞表，結果以融合排序合併 / BM25 plus the bilingual concept glossary, merged by rank fusion |
 | 「理解為」與「為何符合」 / "Understood as" and "Why it matched" | Real | 依規則與計算結果顯示，不是 AI 生成的文字 / Shown from rules and scores, not AI-generated text |
 | 來源摘錄 / Source excerpts | Real | 只擷取原文句子，並標示來源與頁碼 / Quotes original sentences only, with source and page |
-| 投稿的文字擷取、AI 建議與相似內容檢查 / Text extraction, AI suggestions and similarity check for submissions | Real | 在瀏覽器內完成，檔案不會上傳 / Done in the browser; files are not uploaded |
-| AI 推論的概念關聯 / AI-inferred concept relations | Real | 建置資料時以語意相似度計算，一律標示為待確認 / Computed from semantic similarity when the data is built; always marked unconfirmed |
+| 投稿的文字擷取、概念建議與相似內容檢查 / Text extraction, concept suggestions and similarity check for submissions | Real | 在瀏覽器內完成，檔案不會上傳；概念建議來自中英概念詞表，模型就緒時以語意相似度檢查重複 / Done in the browser; files are not uploaded. Suggestions come from the bilingual concept glossary; the duplicate check uses the semantic model when it is ready |
+| AI 推論的概念關聯 / AI-inferred concept relations | Not enabled | 已設計，但示範資料中沒有；畫面上的概念關聯都由團隊整理 / Designed, but not in the demo data; every concept relation shown was curated by the team |
 | 登入、角色與身分 / Sign-in, roles and identity | Simulated | 以虛構身分切換，不連接學校帳號 / Switch between fictional personas; no university accounts |
 | 教學平台串接與教師分享 / LMS connection and instructor sharing | Simulated | 以「模擬串接」標示，沒有連接任何學校系統 / Labeled "simulated connection"; not connected to any DYU system |
 | 申請閱讀與通知 / Access requests and notifications | Simulated | 只顯示流程，不會送出任何申請 / Shows the flow only; nothing is sent |
@@ -718,6 +719,7 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | course.rel.basis.year_order | 官方課程地圖的年級順序（非先修規定） | Year order in the official course map (not a stated prerequisite) |
 | course.rel.none | 還沒有可顯示的課程關係。 | No course relations to show yet. |
 | concept.notFound | 找不到這個概念。 | This concept could not be found. |
+| course.notFound | 找不到這門課程。 | This course could not be found. |
 | concept.symbols | 符號 | Symbols |
 | graph.more | 另外 {n} 個 | {n} more |
 | graph.related | 相關 | Related |
