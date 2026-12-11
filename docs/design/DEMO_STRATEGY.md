@@ -481,7 +481,9 @@ All changes are general fixes, logged for transparency. Every run is kept in `ev
 | Failures | Host blocked → 「關鍵字＋概念（語意模型無法載入）」 and About row 1 「未啟用」; a wrong file → refused before caching; switch on → 「關鍵字＋概念（已關閉語意模型）」 and no download |
 | Phone layout (emulated 390 × 844) | No horizontal overflow; bottom tab bar; stacked rows |
 
-**Still pending:** the deployed site (GitHub Pages; the push needs the Claude GitHub App on the repository), real phones (iPhone Safari and a mid-range Android, especially memory), Safari and Firefox on desktop, and a slow network.
+**Deployed site (11 Dec, 23:00, GitHub Pages, the team's Chrome 158, 8 cores):** after consent (D-71) the 135 MB model downloaded and was checked in 14 s and was ready in 21 s; the main query gave the same list and excerpts as above; the whole contribution demo ran through the interface (sample PDF → suggestions → license → submit → reviewer checklist → approve) and the new note was then first for Q23 and for the main query in hybrid mode, with no console errors. `scripts/route-check.mjs` visits all 23 routes in both languages at 1280 × 720 and 390 × 844 with no untranslated key, overflow or page error.
+
+**Still pending:** real phones (iPhone Safari and a mid-range Android, especially memory), Safari and Firefox on desktop, and a slow network.
 
 ## 8. Remaining limitations
 1. **Semantic retrieval is tested in Node, not yet in the browser** (§7.4). Browser speed, caching and the ≈ 135 MB first download need checking in the build. Without the model, plain-language questions without a dictionary word fail in keyword mode.

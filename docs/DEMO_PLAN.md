@@ -38,12 +38,12 @@ Status: Phase 3, updated in Phase 4 · Date: 2026-12-11
 
 **Setup before recording:**
 - Run the demo reset.
-- Pre-warm the semantic model: run one search and wait for 混合檢索.
+- Turn on semantic search once (「啟用語意搜尋？」 → 下載並啟用, or Settings; D-71), then pre-warm it: run one search and wait for 混合檢索. The model stays cached in that browser; the demo reset keeps it.
 - Browser viewport exactly **1280 × 720 at 100% zoom** (D-50). This is the layout the design was drawn for; browser zoom would switch to the narrower tablet layout. For sharper text, record on a display with 150–200% OS scaling and let the recorder downscale, then use zoom-ins in the editor.
 - Notifications off; bookmarks bar hidden.
 - Use the hosted build or `npm run preview`.
 - **Record in hybrid mode:** wait until the mode chip shows 混合檢索. The results below follow `eval/results-hybrid.md` (DEMO_STRATEGY.md §7.4, §9.7).
-- **Check before recording.** Run Q24, Q25, E-ACC1 and E-UX3 and compare the top results with `eval/results-hybrid.md`. If the model is not ready, record the fallback business question 「怎麼找出帳上金額異常的交易？」 instead of E-ACC1. Approve R38 only before the re-run at 1:48.
+- **Check before recording.** Run Q24, Q25, E-ACC1 and E-UX3 and compare the top results with `eval/results-hybrid.md`. If the model is not ready, record the fallback business question 「怎麼找出帳上金額異常的交易？」 instead of E-ACC1. Approve R38 only before the re-run at 1:48. In the build, R38 is the note the contribution scene creates from the sample PDF (「使用範例檔案」); it gets its own id, and after approval it is first for the main query in hybrid mode (DEMO_STRATEGY.md §7.7).
   - The narration names the kinds of material (slides, a student note, colour-theory slides), not ranks.
   - If hybrid ranking changes them, adjust the line before recording.
 
