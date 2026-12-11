@@ -16,7 +16,7 @@ Status: Phase 4 · Date: 2026-12-11 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan t
 1. `docs/PROJECT_STATE.md`: decisions, scope, IDs.
 2. `docs/MVP_SCOPE.md`: P0/P1 features and the definition of done.
 3. This file.
-4. `docs/design/DEMO_STRATEGY.md`: which demonstration, why, and what was tested. Keyword + concept mode: tested (§7.5). Hybrid mode: tested in Node on 11 Dec (§7.4), then in the browser build in headless Chrome against a local production build (§7.7). Still pending: the deployed site, real phones, Safari and Firefox.
+4. `docs/design/DEMO_STRATEGY.md`: which demonstration, why, and what was tested. Keyword + concept mode: tested (§7.5). Hybrid mode: tested in Node on 11 Dec (§7.4), then in the browser build in headless Chrome against a local production build (§7.7). Browser validation is done in headless Chrome and on the deployed site in Chrome; still pending: real phones, Safari and Firefox. **Build status:** every P0 screen and P1 Collections and Insights are built (PROJECT_STATE.md, build status table); work from the repository, not from this handoff's schedule.
 5. `docs/design/UI_SPEC.md`: read the section for each screen before building it.
 6. `docs/design/DESIGN_SYSTEM.md`: tokens, components, states.
 7. `docs/design/UI_COPY.md`: every visible string, in both languages.

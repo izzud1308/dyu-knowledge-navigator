@@ -191,7 +191,36 @@ Last updated: 2026-12-11 (end of Phase 4)
 
 **Resolved 11 Dec:** the embedding model now downloads (huggingface.co → us.aws.cdn.hf.co, both allowed). Size and sha256 verified; hybrid retrieval tested in Node with τ = 0.86 (DEMO_STRATEGY.md §7.4), then in the app's worker in headless Chrome: first download, cache, failures, τ recalibrated on browser vectors (§7.7).
 
-**Blocked, needs you:** pushing to `izzud1308/dyu-knowledge-navigator` (GitHub refuses: the Claude GitHub App has no access to the repository yet). Until then the site cannot be deployed or tested live. Also still to test: real phones, Safari and Firefox.
+**Build status against MVP_SCOPE.md (11 Dec, 23:00; repository izzud1308/dyu-knowledge-navigator, deployed by GitHub Actions to GitHub Pages):**
+
+| Id | Feature | State | Where |
+| --- | --- | --- | --- |
+| P0-01 | Global search, `/` and Ctrl/⌘ K from any page | Built (the full command palette is P1 polish, not built) | Home, Search, App shortcut |
+| P0-02 | Understanding chips | Built: concept chips can be removed and restored (core option `exclude`, harness unchanged) | Search |
+| P0-03 | Hybrid retrieval with filters | Built; tested in Node and Chrome (DEMO_STRATEGY.md §7.4, §7.7) | Search |
+| P0-04 | Passage results, exact unit, why matched | Built; Save, Cite, Similar work | Search |
+| P0-05 | Cross-language retrieval | Built | Search |
+| P0-06 | Resource viewer | Built: slide/page, match bar, figures, zoom, find, citation, info/rights/related, restricted and link-only variants | `#/r/:id` |
+| P0-07 | Repository browse with facets | Built (type, semester, language, source type; unit from Explore) | Search, empty query |
+| P0-08 | Contribution wizard | Built; sample PDF extracted in the browser | `#/contribute/:step` |
+| P0-09 | Review → approve → indexed | Built; end-to-end test `scripts/e2e-contribute.mjs` | `#/review` |
+| P0-10 | Explore hierarchy | Built: all 7 colleges and 45 units (official overview) | `#/explore` |
+| P0-11 | Course page | Built | `#/course/:id` |
+| P0-12 | Concept page and graph | Built (fixed slots; no AI-inferred concept edges exist in the data yet) | `#/concept/:id` |
+| P0-13 | Permissions and restricted stubs | Built in search, viewer, course, coverage; leak tests pass | — |
+| P0-14 | Labels and About | Built | `#/about` |
+| P0-15 | Persona switcher and demo reset | Built | Top bar, Settings |
+| P0-16 | Source excerpts | Built | Search |
+| P0-17 | zh-TW and English | Built for every screen; 645 keys in both dictionaries (test) | — |
+| P1-02 | Related resources | Built by shared concepts (not by embeddings) | Viewer |
+| P1-03 | Search history and suggestions | History built; type-ahead suggestions not built | My Space |
+| P1-04 | Collections | Built (3 seeded) | `#/me` |
+| P1-05 | Library hand-off | Partial: link-only records show their note; the records hold no catalogue URLs yet | Viewer |
+| P1-06 | Curriculum coverage | Built (coordinator) | `#/insights` |
+| P1-08 | Settings | Built | `#/settings` |
+| P1-09 | Responsive baseline | Built for every screen; checked at 1280 × 720 and 390 × 844 (emulated) | — |
+
+**Still to do:** a real-phone test (memory with the model), Safari and Firefox, the command palette, type-ahead suggestions, team names on About, catalogue URLs for link-only records.
 
 **Still open (not blocking the build):**
 - Human technical review of the drafted demo text (`content/`), by subject.

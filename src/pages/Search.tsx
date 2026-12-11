@@ -301,10 +301,31 @@ function FilterBar({ view, params, setParam, post, rows, clearAll }: { view: Sea
 function Browse() {
   const t = useT(); const ui = useSettings((s) => s.ui);
   const d = useData(); const persona = useSettings((s) => s.persona);
-  const [bp] = useSearchParams(); const unitF = bp.get('unit');
+  const [bp, setBp] = useSearchParams(); const unitF = bp.get('unit');
   const inUnit = (r: (typeof d.resourceList)[number]) => !unitF || r.meta.unit_scope === unitF || d.engine!.meta.courseById[r.meta.course_id]?.unit_id === unitF;
-  const list = d.resourceList.filter((r) => d.engine!.allowedFor(r.meta, persona) && inUnit(r)).sort((a, b) => String(b.meta.semester || '').localeCompare(String(a.meta.semester || '')));
+  // P0-07: browse facets (single choice each), counted over the resources this persona may read
+  const FACETS: [string, string, (r: (typeof d.resourceList)[number]) => string | null, (v: string) => string][] = [
+    ['type', 'filter.type', (r) => r.meta.type, (v) => (t(`type.${v}`) !== `type.${v}` ? t(`type.${v}`) : v)],
+    ['sem', 'filter.semester', (r) => r.meta.semester || null, (v) => v],
+    ['lang', 'filter.language', (r) => r.meta.lang, (v) => t(v === 'en' ? 'lang.content.en' : v === 'mixed' ? 'lang.content.mixed' : 'lang.content.zh')],
+    ['prov', 'filter.provenance', (r) => r.meta.provenance, (v) => t(`prov.${v}`)],
+  ];
+  const permitted = d.resourceList.filter((r) => d.engine!.allowedFor(r.meta, persona) && inUnit(r));
+  const passes = (r: (typeof d.resourceList)[number], skip?: string) => FACETS.every(([k, , get]) => k === skip || !bp.get(k) || get(r) === bp.get(k));
+  const setF = (k: string, v: string | null) => { const x = new URLSearchParams(bp); if (v) x.set(k, v); else x.delete(k); setBp(x, { replace: true }); };
+  const facets = <div className="nv-filterbar" role="group" aria-label={t('filter.sheet')} style={{ marginBottom: 14 }}>
+    {FACETS.map(([k, label, get, show]) => { const counts = new Map<string, number>(); for (const r of permitted) if (passes(r, k)) { const v = get(r); if (v) counts.set(v, (counts.get(v) || 0) + 1); } const cur = bp.get(k); return (
+      <Menu.Root key={k}><Menu.Trigger asChild><button type="button" className={`nv-filter${cur ? ' is-active' : ''}`}>{t(label)}{cur && <span className="nv-filter__value">{show(cur)}</span>}<Icon name="ChevronDown" size={14} /></button></Menu.Trigger>
+        <Menu.Portal><Menu.Content className="nv-menu" align="start" sideOffset={6} style={{ zIndex: 50, minWidth: 220 }}>
+          <Menu.RadioGroup value={cur || ''} onValueChange={(v) => setF(k, v || null)}>
+            <Menu.RadioItem value="" className="nv-menu__item">{t('set.lang.any')}</Menu.RadioItem>
+            {[...counts.entries()].sort((a, b) => b[1] - a[1]).map(([v, n]) => <Menu.RadioItem key={v} value={v} className="nv-menu__item">{show(v)}<span className="nv-menu__count">{n}</span></Menu.RadioItem>)}
+          </Menu.RadioGroup></Menu.Content></Menu.Portal></Menu.Root>); })}
+    {FACETS.some(([k]) => bp.get(k)) && <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => { const x = new URLSearchParams(bp); FACETS.forEach(([k]) => x.delete(k)); setBp(x, { replace: true }); }}>{t('filter.clearAll')}</button>}
+  </div>;
+  const list = permitted.filter((r) => passes(r)).sort((a, b) => String(b.meta.semester || '').localeCompare(String(a.meta.semester || '')));
   return (<div style={{ maxWidth: 760 }}>
+    {facets}
     <p className="body" style={{ margin: '0 0 14px' }}>{t('results.browseCount', { r: list.length })}</p>
     <div className="nv-results">{list.map((r) => (
       <article key={r.meta.id} className="nv-result">
