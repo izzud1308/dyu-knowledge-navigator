@@ -15,6 +15,7 @@ import { ResultItem } from '../components/search/ResultItem';
 import { EvidencePanel } from '../components/search/EvidencePanel';
 import { tpl } from '../components/common/tpl';
 import { ConsentCard } from '../components/search/ConsentCard';
+import { useCollections } from '../store/collections';
 import { TYPE_ICON } from '../components/ui/Icon';
 import { ProvenanceBadge, LicenseBadge, AccessBadge } from '../components/common/Badges';
 
@@ -51,7 +52,8 @@ export default function SearchPage() {
     return f;
   }, [params]);
   const key = `${q}\u0000${persona}\u0000${coreFilters.lang ?? '~'}\u0000${coreFilters.semester ?? '~'}\u0000${(coreFilters.exclude || []).join(',')}`;
-  useEffect(() => { setDraft(q); setShowAll(false); setSelected(-1); }, [q]);
+  const addHistory = useCollections((s) => s.addHistory);
+  useEffect(() => { setDraft(q); setShowAll(false); setSelected(-1); if (q.trim()) addHistory(q.trim()); }, [q]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // run: lexical at once; hybrid once when the model is (or becomes) ready
   const viewKey = useRef('');

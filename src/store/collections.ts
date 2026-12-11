@@ -14,12 +14,16 @@ interface CollState {
   addTodo: (collectionId: string, text: string) => void;
   setNote: (collectionId: string, rid: string, number: number, note: string) => void;
   reset: () => void;
+  history: { q: string; at: string }[];
+  addHistory: (q: string) => void;
 }
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 // Seed: the main story's passages (UI_SPEC.md §11). Names and to-dos come from UI_COPY.md (me.seed.*).
 export const SEED: Collection[] = [
   { id: 'C-FINAL', nameKey: 'me.seed.final', due: '2027-01-11', todos: [1, 2, 3].map((n) => ({ id: `T${n}`, text: `me.seed.todo.${n}`, done: n === 1 })),
     items: [{ rid: 'R37', unit: 'slide', number: 8, addedAt: '2026-12-10' }, { rid: 'R31', unit: 'page', number: 4, addedAt: '2026-12-10' }, { rid: 'R30', unit: 'slide', number: 6, addedAt: '2026-12-10' }, { rid: 'R34', unit: 'slide', number: 6, addedAt: '2026-12-10' }] },
+  { id: 'C-STATS', nameKey: 'me.seed.stats', due: null, todos: [], items: [{ rid: 'R34', unit: 'slide', number: 2, addedAt: '2026-12-08' }, { rid: 'R29', unit: 'slide', number: 3, addedAt: '2026-12-08' }] },
+  { id: 'C-ACCT', nameKey: 'me.seed.acct', due: null, todos: [], items: [{ rid: 'R23', unit: 'slide', number: 8, addedAt: '2026-12-05' }, { rid: 'R24', unit: 'page', number: 2, addedAt: '2026-12-05' }] },
 ];
 const store = createJSONStorage(() => { try { localStorage.setItem('__t', '1'); localStorage.removeItem('__t'); return localStorage; } catch { return sessionStorage; } });
 export const useCollections = create<CollState>()(persist((set, get) => ({
@@ -34,5 +38,7 @@ export const useCollections = create<CollState>()(persist((set, get) => ({
   toggleTodo: (cid, tid) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, todos: c.todos.map((x) => (x.id === tid ? { ...x, done: !x.done } : x)) } : c)) }),
   addTodo: (cid, text) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, todos: [...c.todos, { id: `T${Date.now()}`, text, done: false }] } : c)) }),
   setNote: (cid, rid, number, note) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, items: c.items.map((x) => (x.rid === rid && x.number === number ? { ...x, note } : x)) } : c)) }),
-  reset: () => set({ collections: SEED }),
+  reset: () => set({ collections: SEED, history: [] }),
+  history: [],
+  addHistory: (q) => { const h = get().history.filter((x) => x.q !== q); set({ history: [{ q, at: new Date().toISOString() }, ...h].slice(0, 20) }); },
 }), { name: 'dyu-nav-collections', storage: store, version: 1 }));

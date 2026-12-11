@@ -23,7 +23,7 @@ export function TopBar() {
     <header className="nv-topbar">
       <Link className="nv-wordmark" to="/"><span className="nv-seal">知</span><span className="nv-wordmark__text"><span className="nv-wordmark__zh">大葉知識導航</span><span className="nv-wordmark__en">DYU Knowledge Navigator</span></span></Link>
       <nav className="nv-nav" aria-label={t('nav.label')}>
-        {nav.map(([to, k]) => <NavLink key={to} to={to} className={({ isActive }) => `nv-nav__item${isActive || (to === '/search' && loc.pathname.startsWith('/r/')) || (to === '/contribute/1' && loc.pathname.startsWith('/contribute')) || (to === '/explore' && /^\/(explore|course|concept)/.test(loc.pathname)) ? ' is-active' : ''}`}>{t(k)}{k === 'nav.review' && pendingN > 0 && <span className="nv-nav__count">{pendingN}</span>}</NavLink>)}
+        {nav.map(([to, k]) => <NavLink key={to} to={to} className={({ isActive }) => `nv-nav__item${isActive || (to === '/search' && loc.pathname.startsWith('/r/')) || (to === '/contribute/1' && loc.pathname.startsWith('/contribute')) || (to === '/me/collections' && loc.pathname.startsWith('/me')) || (to === '/explore' && /^\/(explore|course|concept)/.test(loc.pathname)) ? ' is-active' : ''}`}>{t(k)}{k === 'nav.review' && pendingN > 0 && <span className="nv-nav__count">{pendingN}</span>}</NavLink>)}
       </nav>
       <div className="nv-topbar__right">
         {showQuick && <Link className="nv-quicksearch" to="/search"><Icon name="Search" />{t('quick.label')}<kbd className="nv-kbd">{t('quick.kbd')}</kbd></Link>}

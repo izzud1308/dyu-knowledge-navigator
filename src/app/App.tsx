@@ -13,6 +13,8 @@ import CoursePage from '../pages/Course';
 import ExplorePage from '../pages/Explore';
 import ContributePage, { ContributeDone } from '../pages/Contribute';
 import ReviewPage from '../pages/Review';
+import MySpace from '../pages/MySpace';
+import Insights from '../pages/Insights';
 import { ToastRegion } from '../components/ui/Toast';
 
 function Layout() {
@@ -45,9 +47,9 @@ function Layout() {
     <ToastRegion />
   </div>);
 }
-function NotBuilt() {
+function NotFound() {
   const t = useT();
-  return <main id="main" className="nv-container" style={{ padding: '48px var(--space-8)' }}><div className="nv-empty"><p className="nv-empty__title">{t('dev.notBuilt')}</p></div></main>;
+  return <main id="main" className="nv-container" style={{ padding: '48px var(--space-8)' }}><div className="nv-empty"><p className="nv-empty__title">{t('app.notFound')}</p><a className="nv-btn nv-btn--secondary" href="#/">{t('app.toHome')}</a></div></main>;
 }
 export default function App() {
   return (<HashRouter><Routes><Route element={<Layout />}>
@@ -62,9 +64,13 @@ export default function App() {
     <Route path="contribute/:step" element={<ContributePage />} />
     <Route path="contribute" element={<ContributePage />} />
     <Route path="review" element={<ReviewPage />} />
+    <Route path="insights" element={<Insights />} />
+    <Route path="me" element={<MySpace />} />
+    <Route path="me/:section" element={<MySpace />} />
+    <Route path="me/:section/:id" element={<MySpace />} />
     <Route path="explore" element={<ExplorePage />} />
     <Route path="explore/:college" element={<ExplorePage />} />
     <Route path="explore/:college/:unit" element={<ExplorePage />} />
-    <Route path="*" element={<NotBuilt />} />
+    <Route path="*" element={<NotFound />} />
   </Route></Routes></HashRouter>);
 }

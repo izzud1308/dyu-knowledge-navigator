@@ -663,14 +663,6 @@ The permission rule (applied before retrieval, in the browser for this demo) is 
 
 ---
 
-## Build placeholders (remove before submission)
-
-Screens that are not built yet show this line, so the shell can be walked while the build continues (D-70).
-
-| Key | zh-TW | en |
-| --- | --- | --- |
-| dev.notBuilt | 這個畫面還在製作中。 | This screen is still being built. |
-
 ## Build additions (D-71)
 
 Strings the build needed that the Phase 4 tables did not have. Same voice rules as §1.
@@ -766,3 +758,15 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | home.collegeRow | {u} 個單位・{c} 門課有示範資源 | {u} units · {c} courses with demo resources |
 | understand.removed | 已移除：{names} | Removed: {names} |
 | understand.restore | 還原 | Restore |
+| me.seed.final | 期末專題：照片前處理 | Final project: preparing the photos |
+| me.seed.stats | 統計學(一) 複習 | Statistics I review |
+| me.seed.acct | 會計：調整分錄 | Accounting: adjusting entries |
+| me.seed.todo.1–3 | 讀完直方圖等化的投影片／用 Python 跑一次直方圖等化／比較 RGB 與 HSV 等化的結果 | Read the histogram-equalization slides / Run histogram equalization once in Python / Compare equalizing RGB and HSV |
+| me.noteSave | 儲存筆記 | Save note |
+| me.historyEmpty | 還沒有搜尋紀錄。 | No searches yet. |
+| me.subEmpty | 你還沒有投稿。 | You have not shared anything yet. |
+| me.newName | 新的收藏 | New collection |
+| cov.notCoordinator | 只有課程協調人員可以使用這個頁面。請在設定切換成「協調人員（虛構）」。 | Only the coordinator can use this page. Switch to "Coordinator (fictional)" in Settings. |
+| cov.cellList | {course} × {concept}：{n} 份 | {course} × {concept}: {n} |
+| app.notFound | 找不到這個頁面。 | This page could not be found. |
+| app.toHome | 回到首頁 | Back to home |
