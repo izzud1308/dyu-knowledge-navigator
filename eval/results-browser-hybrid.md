@@ -48,7 +48,7 @@ Checks: ✅ R01 in top 3 (rank 3) · ❌ R01 best passage in 8/9/10 (got 14) · 
 | 8 | R01 半導體元件物理｜MOS 電容與臨界電壓推導 | 投影片 5 / 14 「空乏」 | zh-Hant | 半導體元件物理｜半導體學士學位學程｜工學院 | 6 | 概念 摻雜 (Doping)；跨語言 |
 
 Source excerpts:
-- 「Open textbook section on semiconductors and doping (book licence CC BY 4.0).」 — R36 record 0
+- 「Open textbook section on semiconductors and doping (book licence CC BY-NC-SA 4.0).」 — R36 record 0
 - 「Commercial textbook on semiconductor physics: energy bands, carrier statistics, doping and pn junctions.」 — R17 record 0
 - 「以施體摻雜的矽是 n 型半導體，電子為多數載子。」 — R06 slide 3
 - 「以受體摻雜的矽是 p 型半導體，電洞為多數載子。」 — R06 slide 4

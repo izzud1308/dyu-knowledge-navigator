@@ -722,7 +722,7 @@
    {
     "rid": "R36",
     "ref": "record 0",
-    "text": "Open textbook section on semiconductors and doping (book licence CC BY 4.0).",
+    "text": "Open textbook section on semiconductors and doping (book licence CC BY-NC-SA 4.0).",
     "score": 6.177851567223715,
     "chunk": "R36-record",
     "matched": [
@@ -3056,17 +3056,17 @@
    {
     "rank": 1,
     "chunk": "R37-s01",
-    "score": 0.0336,
+    "score": 0.0338,
     "lex": 1,
-    "den": 18,
+    "den": 17,
     "sim": 0.77
    },
    {
     "rank": 2,
     "chunk": "R37-s07",
-    "score": 0.0326,
+    "score": 0.0328,
     "lex": 3,
-    "den": 20,
+    "den": 19,
     "sim": 0.769
    },
    {
@@ -3096,9 +3096,9 @@
    {
     "rank": 6,
     "chunk": "R34-s10",
-    "score": 0.0255,
+    "score": 0.0257,
     "lex": 20,
-    "den": 17,
+    "den": 16,
     "sim": 0.771
    },
    {
@@ -3528,17 +3528,17 @@
    {
     "rank": 5,
     "chunk": "R30-s09",
-    "score": 0.0242,
+    "score": 0.0243,
     "lex": 15,
-    "den": 32,
+    "den": 31,
     "sim": 0.773
    },
    {
     "rank": 6,
     "chunk": "R30-s01",
-    "score": 0.0231,
+    "score": 0.0232,
     "lex": 19,
-    "den": 36,
+    "den": 35,
     "sim": 0.769
    },
    {
@@ -3901,15 +3901,15 @@
    },
    {
     "rank": 6,
-    "chunk": "R17-record",
+    "chunk": "R36-record",
     "score": 0.0156,
     "lex": null,
     "den": 4,
-    "sim": 0.786
+    "sim": 0.787
    },
    {
     "rank": 7,
-    "chunk": "R36-record",
+    "chunk": "R17-record",
     "score": 0.0154,
     "lex": null,
     "den": 5,
@@ -4619,9 +4619,9 @@
    {
     "rank": 10,
     "chunk": "R13-p04",
-    "score": 0.0315,
+    "score": 0.0317,
     "lex": 13,
-    "den": 13,
+    "den": 12,
     "sim": 0.792
    }
   ],
@@ -5697,19 +5697,19 @@
    },
    {
     "rank": 5,
-    "chunk": "R36-record",
+    "chunk": "R22-p01",
     "score": 0.0152,
     "lex": null,
     "den": 6,
-    "sim": 0.783
+    "sim": 0.782
    },
    {
     "rank": 6,
-    "chunk": "R22-p01",
+    "chunk": "R36-record",
     "score": 0.0149,
     "lex": null,
     "den": 7,
-    "sim": 0.782
+    "sim": 0.778
    },
    {
     "rank": 7,
@@ -5773,15 +5773,15 @@
   "passages": [
    {
     "rank": 1,
-    "chunk": "R36-record",
+    "chunk": "R17-record",
     "score": 0.0164,
     "lex": null,
     "den": 1,
-    "sim": 0.808
+    "sim": 0.805
    },
    {
     "rank": 2,
-    "chunk": "R17-record",
+    "chunk": "R36-record",
     "score": 0.0161,
     "lex": null,
     "den": 2,
@@ -5860,7 +5860,7 @@
     "note": "gate shows insufficient evidence"
    }
   ],
-  "topSim": 0.808
+  "topSim": 0.805
  },
  {
   "id": "Q22",
@@ -7161,9 +7161,9 @@
    {
     "rank": 7,
     "chunk": "R10-p03",
-    "score": 0.021,
+    "score": 0.0212,
     "lex": 48,
-    "den": 25,
+    "den": 24,
     "sim": 0.753
    },
    {
@@ -9712,9 +9712,9 @@
    {
     "rank": 7,
     "chunk": "R03-p03",
-    "score": 0.0278,
+    "score": 0.028,
     "lex": 18,
-    "den": 28,
+    "den": 27,
     "sim": 0.8
    },
    {
@@ -10417,7 +10417,7 @@
     "score": 0.0156,
     "lex": null,
     "den": 4,
-    "sim": 0.802
+    "sim": 0.8
    }
   ],
   "excerpts": [],
@@ -10453,7 +10453,7 @@
     "score": 0.0164,
     "lex": null,
     "den": 1,
-    "sim": 0.78
+    "sim": 0.777
    },
    {
     "rank": 2,
@@ -10536,7 +10536,7 @@
     "note": "gate shows insufficient evidence"
    }
   ],
-  "topSim": 0.78
+  "topSim": 0.777
  },
  {
   "id": "D-N2",
@@ -10748,7 +10748,7 @@
     "score": 0.0156,
     "lex": null,
     "den": 4,
-    "sim": 0.779
+    "sim": 0.781
    },
    {
     "rank": 9,
@@ -10804,7 +10804,7 @@
    },
    {
     "rank": 2,
-    "chunk": "R36-record",
+    "chunk": "R22-p01",
     "score": 0.0161,
     "lex": null,
     "den": 2,
@@ -10812,11 +10812,11 @@
    },
    {
     "rank": 3,
-    "chunk": "R22-p01",
+    "chunk": "R36-record",
     "score": 0.0159,
     "lex": null,
     "den": 3,
-    "sim": 0.794
+    "sim": 0.791
    },
    {
     "rank": 4,
@@ -13068,9 +13068,9 @@
    {
     "rank": 7,
     "chunk": "R10-p03",
-    "score": 0.021,
+    "score": 0.0212,
     "lex": 48,
-    "den": 25,
+    "den": 24,
     "sim": 0.753
    },
    {
@@ -13236,9 +13236,9 @@
    {
     "rank": 4,
     "chunk": "R26-p02",
-    "score": 0.0287,
+    "score": 0.0289,
     "lex": 14,
-    "den": 6,
+    "den": 5,
     "sim": 0.786
    },
    {
@@ -15378,23 +15378,23 @@
    },
    {
     "rank": 7,
-    "chunk": "R36-record",
+    "chunk": "R29-s06",
     "score": 0.0149,
     "lex": null,
     "den": 7,
-    "sim": 0.796
-   },
-   {
-    "rank": 8,
-    "chunk": "R29-s06",
-    "score": 0.0147,
-    "lex": null,
-    "den": 8,
     "sim": 0.795
    },
    {
-    "rank": 9,
+    "rank": 8,
     "chunk": "R23-s09",
+    "score": 0.0147,
+    "lex": null,
+    "den": 8,
+    "sim": 0.791
+   },
+   {
+    "rank": 9,
+    "chunk": "R25-p03",
     "score": 0.0145,
     "lex": null,
     "den": 9,
@@ -15402,11 +15402,11 @@
    },
    {
     "rank": 10,
-    "chunk": "R25-p03",
+    "chunk": "R29-s07",
     "score": 0.0143,
     "lex": null,
     "den": 10,
-    "sim": 0.791
+    "sim": 0.79
    }
   ],
   "excerpts": [],
