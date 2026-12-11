@@ -18,9 +18,11 @@
 8. Mode indicator strings are exactly UI_COPY.md mode.*; never call keyword matching semantic.
 8a. Normalize extracted PDF text (NFC, then NFKC on CJK radical blocks) before indexing (D-64). Only Markdown, text and
     born-digital PDF are supported; other formats show "not supported yet". Port harness/search.mjs; keep its tests passing.
-8b. Hybrid search was tested in Node on 11 Dec (τ = 0.86, 117 / 124 checks; DEMO_STRATEGY.md §7.4). In the browser build,
-    re-run the 74 queries through the real worker, re-calibrate τ on D-P1–P4 and D-N1–N8, and measure load time. If the
-    model cannot be served, ship keyword + concept mode: mode.failed, and About's 多語言語意搜尋 row shows 未啟用.
+8b. Hybrid search: tested in Node (117 / 124) and in Chrome through the app's worker (116 / 124 on browser-made query
+    vectors; DEMO_STRATEGY.md §7.4, §7.7). τ = 0.86 (src/search/config.ts), recalibrated on browser vectors with
+    scripts/calibrate.mjs. Embed one text per call everywhere (q8 vectors depend on their batch). Re-run
+    scripts/browser-test.mjs and scripts/calibrate.mjs after any content or model change. If the model cannot be served,
+    ship keyword + concept mode: mode.failed, and About's 多語言語意搜尋 row shows 未啟用.
 8c. List a result only if it can show why it matched (concept, curated part, query word, or hybrid sim ≥ τ), and count
     passages with the viewer's match rule. Never show index bigrams as matched words (AI_ARCHITECTURE.md §5.2a).
     Index a record's `description` only; never index `record_note`.

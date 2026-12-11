@@ -2,7 +2,7 @@
 
 Status: Phase 4 revision · Date: 2026-12-11
 
-**Decision record:** D-57 to D-69 in PROJECT_STATE.md.
+**Decision record:** D-57 to D-70 in PROJECT_STATE.md.
 
 **Evidence:**
 - Text, harness and test outputs: `content/`, `harness/`, `eval/` in the Phase 4 pack.
@@ -457,6 +457,31 @@ All changes are general fixes, logged for transparency. Every run is kept in `ev
 | OER that forbids AI ingestion | Link record only | R27, R36 |
 
 ---
+
+### 7.7 Browser validation (11 Dec): the app's worker in Chrome
+
+**What ran:** the production build (`npm run build`, served by `vite preview`) in headless Chrome 158 on the 2-CPU build machine, driven by `scripts/browser-test.mjs`. The page runs `src/search/core.mjs`, the same file the harness runs (the split reproduced `results-final`, `results-hybrid` and `results-hybrid-approved` exactly). Reports: `eval/browser-test.md`, `eval/browser-calibration.md`, `eval/results-browser-hybrid.md`.
+
+**Findings that changed the build:**
+- **Vectors depend on their batch.** The q8 model quantizes activations over the whole batch, so a passage embedded with 15 others differs from the same passage embedded alone (cosine 0.995–0.998). The browser embeds one query at a time, so `npm run data:embed` now embeds one passage at a time too.
+- **Browser and Node differ slightly.** Query vectors from the worker (WebAssembly) and from Node, both one per call: mean cosine 0.99985, lowest 0.998. τ was therefore recalibrated on the browser's own query vectors.
+- **τ stays 0.86.** On browser vectors the 8 negatives top out at 0.837 (D-N6), and the everyday questions that need meaning start at 0.863 (C-SEMI1), then 0.869 (C-IMG1). Every τ from 0.845 to 0.86 passes the same 116 checks. 0.85 was rejected because τ also decides what is listed on similarity alone: it adds R20 投影片 5 (lithography overlay, similarity 0.854) to the main demo query. At 0.86 the main demo list is the Node-tested one. Margins: 0.023 below, 0.003 above C-SEMI1 (whose results do not answer the question anyway; §7.4), 0.009 above C-IMG1.
+- **Memory.** The renderer (page and worker) grows from about 0.3 GB to about 1.1 GB once the model is loaded, from the network or from the cache. The tokenizer alone takes about 170 MB of JavaScript heap (Node measurement). Phones that report under 4 GB of memory, or ask to save data, therefore start in keyword + concept mode; Settings turns the model on.
+
+**Results with τ = 0.86 on browser-made query vectors:**
+
+| Check | Result |
+| --- | --- |
+| Harness, 74 queries | 116 / 124 checks; 104 / 104 excerpts verbatim; 0 leaks. Differs from Node hybrid (117) in one check: Q17 「V_T body effect」 R03 ranks 4th, not 3rd |
+| After approval (Q22–Q24) | R35 and R38 first, as in Node; 10 / 10 excerpts verbatim; 0 leaks |
+| Main demo query in the app | 投影片 3 first while the model loads; one re-rank to R37 投影片 2, R31 第 4 頁, R30 投影片 6, R34 投影片 7, R18 投影片 10 |
+| First visit | Keyword results about 1 s after navigation; 135.4 MB downloaded and checked; model ready and the list re-ranked about 13 s after navigation on this machine and link |
+| Second visit | Model from the cache, no request to Hugging Face, re-ranked about 4.6 s after reload |
+| Query embedding | 66 queries: median 30 ms, slowest 120 ms |
+| Failures | Host blocked → 「關鍵字＋概念（語意模型無法載入）」 and About row 1 「未啟用」; a wrong file → refused before caching; switch on → 「關鍵字＋概念（已關閉語意模型）」 and no download |
+| Phone layout (emulated 390 × 844) | No horizontal overflow; bottom tab bar; stacked rows |
+
+**Still pending:** the deployed site (GitHub Pages; the push needs the Claude GitHub App on the repository), real phones (iPhone Safari and a mid-range Android, especially memory), Safari and Firefox on desktop, and a slow network.
 
 ## 8. Remaining limitations
 1. **Semantic retrieval is tested in Node, not yet in the browser** (§7.4). Browser speed, caching and the ≈ 135 MB first download need checking in the build. Without the model, plain-language questions without a dictionary word fail in keyword mode.

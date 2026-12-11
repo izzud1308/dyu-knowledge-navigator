@@ -16,7 +16,7 @@ Status: Phase 4 · Date: 2026-12-11 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan t
 1. `docs/PROJECT_STATE.md`: decisions, scope, IDs.
 2. `docs/MVP_SCOPE.md`: P0/P1 features and the definition of done.
 3. This file.
-4. `docs/design/DEMO_STRATEGY.md`: which demonstration, why, and what was tested (keyword + concept mode; embeddings pending).
+4. `docs/design/DEMO_STRATEGY.md`: which demonstration, why, and what was tested. Keyword + concept mode: tested (§7.5). Hybrid mode: tested in Node on 11 Dec (§7.4), then in the browser build in headless Chrome against a local production build (§7.7). Still pending: the deployed site, real phones, Safari and Firefox.
 5. `docs/design/UI_SPEC.md`: read the section for each screen before building it.
 6. `docs/design/DESIGN_SYSTEM.md`: tokens, components, states.
 7. `docs/design/UI_COPY.md`: every visible string, in both languages.
@@ -460,9 +460,11 @@ Screenshots taken during QA go in `qa/`, which is git-ignored and never zipped.
 8. Mode indicator strings are exactly UI_COPY.md mode.*; never call keyword matching semantic.
 8a. Normalize extracted PDF text (NFC, then NFKC on CJK radical blocks) before indexing (D-64). Only Markdown, text and
     born-digital PDF are supported; other formats show "not supported yet". Port harness/search.mjs; keep its tests passing.
-8b. Hybrid search was tested in Node on 11 Dec (τ = 0.86, 117 / 124 checks; DEMO_STRATEGY.md §7.4). In the browser build,
-    re-run the 74 queries through the real worker, re-calibrate τ on D-P1–P4 and D-N1–N8, and measure load time. If the
-    model cannot be served, ship keyword + concept mode: mode.failed, and About's 多語言語意搜尋 row shows 未啟用.
+8b. Hybrid search: tested in Node (117 / 124) and in Chrome through the app's worker (116 / 124 on browser-made query
+    vectors; DEMO_STRATEGY.md §7.4, §7.7). τ = 0.86 (src/search/config.ts), recalibrated on browser vectors with
+    scripts/calibrate.mjs. Embed one text per call everywhere (q8 vectors depend on their batch). Re-run
+    scripts/browser-test.mjs and scripts/calibrate.mjs after any content or model change. If the model cannot be served,
+    ship keyword + concept mode: mode.failed, and About's 多語言語意搜尋 row shows 未啟用.
 8c. List a result only if it can show why it matched (concept, curated part, query word, or hybrid sim ≥ τ), and count
     passages with the viewer's match rule. Never show index bigrams as matched words (AI_ARCHITECTURE.md §5.2a).
     Index a record's `description` only; never index `record_note`.

@@ -17,7 +17,9 @@
     "i18n": "node scripts/i18n-from-copy.mjs",
     "test": "vitest run",
     "eval": "node harness/run.mjs --tag final && node harness/verify.mjs eval/results-final.json",
-    "eval:hybrid": "node harness/run.mjs --tag hybrid --vectors eval/vectors.json --tau 0.86 && node harness/verify.mjs eval/results-hybrid.json"
+    "eval:hybrid": "node harness/run.mjs --tag hybrid --vectors eval/vectors.json --tau 0.86 && node harness/verify.mjs eval/results-hybrid.json",
+    "package": "node scripts/package-zip.mjs",
+    "test:browser": "node scripts/browser-test.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "3.8.1",

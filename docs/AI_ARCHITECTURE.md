@@ -156,6 +156,8 @@ AI may only raise *flags* for these: for example, "contains words like 期中考
 - **Programme-wide resources** (the glossary R21, `course_id: null`) take their unit and college from `unit_scope`.
 - **Records** index only `description` (subject matter). Rights and admin notes live in `record_note`, which is not indexed (DATA_SCHEMA.md).
 
+**Browser test (11 Dec, Chrome):** the q8 model quantizes activations over the whole batch, so vectors depend on their batch-mates; the app and `npm run data:embed` embed one text per call. τ = 0.86 holds on browser-made query vectors (DEMO_STRATEGY.md §7.7).
+
 **Hybrid test (11 Dec, Node):** e5 scores cluster between 0.7 and 1.0, as the model card warns, and Chinese questions score 0.03–0.05 higher than English ones. τ = 0.86 separates the development positives from the negatives with margins under 0.02. Hybrid passes 117 / 124 checks (keyword + concept: 110); embeddings alone find Chinese sources for English sentences but not for short English terms, which the concept dictionary handles. Details: DEMO_STRATEGY.md §7.4; results: `eval/results-hybrid.md`.
 - **Coverage counts** (Insights) include only resources the viewer may read; course-restricted R14 is not counted for the coordinator.
 

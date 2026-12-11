@@ -306,7 +306,7 @@ Main column max 760; side column max 400; gap `space-8`.
   - Bottom tab bar.
 
 **Acceptance:**
-- The main query (Q24) shows R37 投影片 3, R31 第 4 頁 and R30 投影片 6 first, with the three verbatim excerpts in DEMO_STRATEGY.md §4.
+- The main query (Q24) shows R37 投影片 3, R31 第 4 頁 and R30 投影片 6 first in keyword + concept mode, and R37 投影片 2, R31 第 4 頁, R30 投影片 6 once re-ranked in hybrid mode (DEMO_STRATEGY.md §7.7), with verbatim excerpts.
 - Q01–Q04 and the other regression queries in EVALUATION_PLAN.md keep their expected results.
 - Facet counts never include restricted items for personas without access.
 - The count and mode changes are announced.

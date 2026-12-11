@@ -23,6 +23,30 @@ const zh = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/zh-TW.json'), 'u
 const result = { date: new Date().toISOString(), url: BASE, chrome: null, machine: { cpus: (await import('node:os')).cpus().length, platform: process.platform }, phases: {} };
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
+// --md-only: rewrite eval/browser-test.md from the saved JSON without running the browser
+if (args.includes('--md-only')) { writeMd(JSON.parse(fs.readFileSync(OUT, 'utf8'))); process.exit(0); }
+function writeMd(r) {
+  const P = r.phases; const s = (ms) => (ms == null ? '—' : `${(ms / 1000).toFixed(1)} s`); const L = [];
+  L.push(`# Browser test (${r.date.slice(0, 10)})`, '', `Written by scripts/browser-test.mjs. Chrome ${r.chrome}, headless, on a ${r.machine.cpus}-CPU ${r.machine.platform} build machine without a GPU, served by \`vite preview\` (production build). Timings depend on the machine and the network; they show the sequence, not phone or classroom performance.`, '');
+  if (P.cold) L.push('## First visit (empty cache)', '', '| Step | Result |', '| --- | --- |',
+    `| Keyword + concept results on screen | ${s(P.cold.firstResultsMs)} after navigation; mode: ${P.cold.firstMode.replace(/\n/g, ' ')} |`,
+    `| Model files downloaded and checked | ${(P.cold.timings?.downloaded / 1e6).toFixed(1)} MB in ${s(P.cold.timings?.downloadMs)} (sha256 and size of each file) |`,
+    `| Model loaded / warm-up | ${s(P.cold.timings?.loadMs)} / ${s(P.cold.timings?.warmupMs)} (${P.cold.timings?.threads} thread: no cross-origin isolation on a static host) |`,
+    `| List re-ranked once, mode 混合檢索 | ${s(P.cold.rerankMs)} after navigation |`,
+    `| Top rows before → after | ${P.cold.firstRows.join(', ')} → ${P.cold.rowsAfter.join(', ')} |`,
+    `| Hosts contacted | ${P.cold.hosts.join(', ')} |`,
+    `| Renderer memory (RSS, page + worker) | ${P.cold.rendererRssMB.beforeModel} MB before the model, ${P.cold.rendererRssMB.afterModel} MB after |`, '');
+  if (P.queries) L.push('## Query embedding in the worker', '', `${P.queries.count} test queries, one per call: median ${P.queries.embedMs.median} ms, 90th percentile ${P.queries.embedMs.p90} ms, max ${P.queries.embedMs.max} ms. Vectors saved to eval/vectors-browser.json for the τ calibration (eval/browser-calibration.md).`, '',
+    '| Demo query | Mode | Top rows (similarity) | Source excerpts |', '| --- | --- | --- | --- |',
+    ...Object.entries(P.queries.demo).map(([k, v]) => `| ${k} | ${v.mode} | ${v.rows.map((x) => `${x.rid} ${x.unit[0]}${x.n} (${x.sim})`).join(', ')} | ${v.evidence.map((e) => `${e.rid} ${e.ref}`).join('; ') || 'not shown (gate or fewer than 2 sentences)'} |`), '');
+  if (P.warm) L.push('## Second visit (model from the browser cache)', '', `Results on screen ${s(P.warm.firstResultsMs)}; model ready and list re-ranked ${s(P.warm.rerankMs)} after reload (load ${s(P.warm.timings?.loadMs)}, warm-up ${s(P.warm.timings?.warmupMs)}). Requests to Hugging Face during the reload: ${P.warm.hfResponsesDuringReload}. Renderer memory: ${P.warm.rendererRssMB} MB.`, '');
+  if (P.mobile) L.push('## Phone layout (emulated)', '', `${P.mobile.note} 390 × 844: horizontal overflow ${P.mobile.horizontalOverflowPx} px; first results ${s(P.mobile.firstResultsMs)}; a keyword search on the 4× slower main thread took ${P.mobile.lexicalSearchMs} ms; final mode: ${P.mobile.mode}. Screenshots: qa/ (not committed).`, '');
+  if (P.fallback) L.push('## Model host blocked', '', `Status ${P.fallback.status} (${P.fallback.error?.code}); mode reads 「${P.fallback.mode}」 (expected 「${P.fallback.expected}」); results still shown: ${P.fallback.rows.join(', ')}. About, row 1: ${P.fallback.aboutRow1.replace(/\t/g, ' · ')}.`, '');
+  if (P.integrity) L.push('## Corrupted model file', '', `tokenizer.json served with the right size and wrong bytes: status ${P.integrity.status}, ${P.integrity.error?.message}. Files in the cache afterwards: ${P.integrity.cachedFiles.join(', ')} (the bad file was not stored). Mode: 「${P.integrity.mode}」.`, '');
+  if (P.off) L.push('## 只用關鍵字＋概念 switched on', '', `Status ${P.off.status}; mode 「${P.off.mode}」; requests to Hugging Face: ${P.off.hfResponses}.`, '');
+  fs.writeFileSync(OUT.replace(/\.json$/, '.md'), L.join('\n'));
+}
+
 const browser = await chromium.launch({ executablePath: exe, channel: exe ? undefined : 'chrome', headless: true, args: proxy ? [`--proxy-server=${proxy}`] : [] });
 result.chrome = browser.version();
 const rendererRssMB = () => {
@@ -175,4 +199,5 @@ if (PHASES.includes('off')) {
 
 await browser.close();
 fs.writeFileSync(OUT, JSON.stringify(result, null, 1));
+writeMd(result);
 log('saved', path.relative(ROOT, OUT));

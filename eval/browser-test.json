@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11T11:08:25.178Z",
+ "date": "2026-12-11T11:18:15.818Z",
  "url": "http://localhost:4173/",
  "chrome": "158.0.8127.107",
  "machine": {
@@ -8,7 +8,7 @@
  },
  "phases": {
   "cold": {
-   "firstResultsMs": 698,
+   "firstResultsMs": 1027,
    "firstMode": "語意模型下載中 0%\n目前使用關鍵字＋概念",
    "firstRows": [
     "R37 3",
@@ -17,8 +17,8 @@
     "R18 10",
     "R34 7"
    ],
-   "modelReadyMs": 15282,
-   "rerankMs": 15545,
+   "modelReadyMs": 13392,
+   "rerankMs": 13683,
    "modeAfter": "混合檢索：語意＋關鍵字",
    "rowsAfter": [
     "R37 2",
@@ -29,14 +29,14 @@
    ],
    "timings": {
     "downloaded": 135392016,
-    "downloadMs": 8709,
-    "loadMs": 5244,
-    "warmupMs": 346,
+    "downloadMs": 7557,
+    "loadMs": 4095,
+    "warmupMs": 443,
     "threads": 1
    },
    "dataTimings": {
-    "fetch": 109,
-    "index": 137
+    "fetch": 214,
+    "index": 198
    },
    "error": null,
    "hfResponses": 16,
@@ -46,8 +46,8 @@
     "us.aws.cdn.hf.co"
    ],
    "rendererRssMB": {
-    "beforeModel": 303,
-    "afterModel": 1136
+    "beforeModel": 300,
+    "afterModel": 1046
    },
    "progressSamples": [
     [
@@ -56,30 +56,26 @@
     ],
     [
      2.1,
-     26142698
+     17796520
     ],
     [
      4.1,
-     84812776
+     71443774
     ],
     [
-     6.2,
-     132083471
+     6.1,
+     126098350
     ],
     [
-     8.4,
-     132083471
-    ],
-    [
-     10.4,
+     8.2,
      135392016
     ],
     [
-     12.4,
+     10.2,
      135392016
     ],
     [
-     14.5,
+     12.2,
      135392016
     ]
    ],
@@ -90,14 +86,14 @@
   "queries": {
    "count": 66,
    "embedMs": {
-    "median": 40,
-    "p90": 74,
-    "max": 162
+    "median": 34,
+    "p90": 69,
+    "max": 140
    },
    "demo": {
     "Q24": {
      "mode": "hybrid",
-     "ms": 44.0999999998603,
+     "ms": 30,
      "gateOk": true,
      "counts": {
       "resources": 5,
@@ -150,7 +146,7 @@
     },
     "Q25": {
      "mode": "hybrid",
-     "ms": 18.399999999906868,
+     "ms": 13.300000000046566,
      "gateOk": true,
      "counts": {
       "resources": 3,
@@ -191,7 +187,7 @@
     },
     "E-ACC1": {
      "mode": "hybrid",
-     "ms": 9.899999999906868,
+     "ms": 6.899999999906868,
      "gateOk": true,
      "counts": {
       "resources": 3,
@@ -221,7 +217,7 @@
     },
     "E-DATA1": {
      "mode": "hybrid",
-     "ms": 12.399999999906868,
+     "ms": 10.600000000093132,
      "gateOk": true,
      "counts": {
       "resources": 6,
@@ -270,19 +266,19 @@
    }
   },
   "warm": {
-   "firstResultsMs": 528,
-   "modelReadyMs": 5508,
-   "readyAfterMs": 5231,
-   "rerankMs": 5508,
+   "firstResultsMs": 352,
+   "modelReadyMs": 4649,
+   "readyAfterMs": 4585,
+   "rerankMs": 4649,
    "timings": {
     "downloaded": 0,
     "downloadMs": 5,
-    "loadMs": 3907,
-    "warmupMs": 531,
+    "loadMs": 3643,
+    "warmupMs": 307,
     "threads": 1
    },
    "hfResponsesDuringReload": 0,
-   "rendererRssMB": 1133,
+   "rendererRssMB": 1118,
    "rows": [
     "R37 2",
     "R31 4",
@@ -290,6 +286,57 @@
     "R34 7",
     "R18 10"
    ]
+  },
+  "mobile": {
+   "note": "Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings.",
+   "firstResultsMs": 2271,
+   "horizontalOverflowPx": 0,
+   "lexicalSearchMs": 120,
+   "model": "ready",
+   "modelReadyMs": 15485,
+   "mode": "混合檢索：語意＋關鍵字",
+   "rows": [
+    "R37 2",
+    "R31 4",
+    "R30 6",
+    "R34 7",
+    "R18 10"
+   ]
+  },
+  "fallback": {
+   "status": "failed",
+   "error": {
+    "code": "network",
+    "message": "config.json: Failed to fetch"
+   },
+   "mode": "關鍵字＋概念（語意模型無法載入）",
+   "expected": "關鍵字＋概念（語意模型無法載入）",
+   "rows": [
+    "R37 3",
+    "R31 4",
+    "R30 6",
+    "R18 10",
+    "R34 7"
+   ],
+   "aboutRow1": "多語言語意搜尋\t未啟用\t瀏覽器內的 multilingual-e5-small 模型，查詢不會離開你的裝置"
+  },
+  "integrity": {
+   "status": "failed",
+   "error": {
+    "code": "integrity",
+    "message": "tokenizer.json: sha256 480124bf808b…, expected 0b44a9d7b51c…"
+   },
+   "cachedFiles": [
+    "config.json",
+    "tokenizer_config.json"
+   ],
+   "mode": "關鍵字＋概念（語意模型無法載入）"
+  },
+  "off": {
+   "status": "off",
+   "mode": "關鍵字＋概念（已關閉語意模型）",
+   "expected": "關鍵字＋概念（已關閉語意模型）",
+   "hfResponses": 0
   }
  }
 }

@@ -1,6 +1,6 @@
 # Retrieval test results (browser-hybrid-approved)
 
-Corpus: 35 resources, 226 passages, including submissions R38, R35. Mode: **hybrid** (BM25 + alias expansion + Xenova/multilingual-e5-small q8 embeddings, RRF k = 60, τ = 0.85)
+Corpus: 35 resources, 226 passages, including submissions R38, R35. Mode: **hybrid** (BM25 + alias expansion + Xenova/multilingual-e5-small q8 embeddings, RRF k = 60, τ = 0.86)
 
 Checks passed: **4 / 4**
 
@@ -41,9 +41,7 @@ Source excerpts:
 | 3 | R31 數位影像處理｜直方圖等化與頻域濾波筆記 | 第 1 頁 / 4 「直方圖等化」 | zh-Hant | 數位影像處理｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 4 | 概念 直方圖等化 (Histogram equalization)；詞 照片 |
 | 4 | R29 人工智慧與Python｜用 pandas 整理會計資料 | 投影片 3 / 10 「資料清理」 | zh-Hant | 人工智慧與Python｜會計與資訊管理學系｜管理學院 | 10 | 概念 Python 資料處理 (Data processing with Python) |
 | 5 | R34 統計學(一)｜敘述統計與資料視覺化 | 投影片 5 / 10 「直方圖」 | zh-Hant | 統計學(一)｜會計與資訊管理學系｜管理學院 | 3 | 詞 直方 |
-| 6 | R30 色彩學｜色彩模型 RGB、CMYK 與 HSV | 投影片 6 / 10 「只調亮度、不改變顏色」 | zh-Hant | 色彩學｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 3 | 詞 照片 |
-| 7 | R32 生成式AI原理與應用｜擴散模型與 Transformer 入門 | 投影片 7 / 10 「限制」 | zh-Hant | 生成式AI原理與應用｜AI創新設計學士學位學程｜設計暨藝術學院 | 3 |  |
-| 8 | R20 半導體製程與量測技術｜微影與蝕刻 | 投影片 5 / 12 「對準與疊對」 | zh-Hant | 半導體製程與量測技術｜電機工程學系｜工學院 | 1 |  |
+| 6 | R30 色彩學｜色彩模型 RGB、CMYK 與 HSV | 投影片 6 / 10 「只調亮度、不改變顏色」 | zh-Hant | 色彩學｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 1 | 詞 照片 |
 
 Source excerpts:
 - 「用 Python 讓太暗的照片變清楚：直方圖等化實作筆記」 — R38 page 1
@@ -61,11 +59,10 @@ Source excerpts:
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | R38 用 Python 讓太暗的照片變清楚：直方圖等化實作筆記 | 第 3 頁 / 3 「結果與注意事項」 | zh-Hant | 人工智慧與Python｜會計與資訊管理學系｜管理學院 | 3 | 概念 影像增強 (Image enhancement)；詞 清楚、對比、照片 |
 | 2 | R37 數位影像處理｜影像增強：直方圖與直方圖等化 | 投影片 2 / 12 「為什麼照片會灰灰暗暗？」 | zh-Hant | 數位影像處理｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 11 | 概念 影像增強 (Image enhancement)；詞 對比、照片、細節 |
-| 3 | R31 數位影像處理｜直方圖等化與頻域濾波筆記 | 第 4 頁 / 4 「什麼時候用哪一種？」 | zh-Hant | 數位影像處理｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 4 | 概念 影像增強 (Image enhancement)；詞 對比、照片 |
+| 3 | R31 數位影像處理｜直方圖等化與頻域濾波筆記 | 第 4 頁 / 4 「什麼時候用哪一種？」 | zh-Hant | 數位影像處理｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 3 | 概念 影像增強 (Image enhancement)；詞 對比、照片 |
 | 4 | R30 色彩學｜色彩模型 RGB、CMYK 與 HSV | 投影片 6 / 10 「只調亮度、不改變顏色」 | zh-Hant | 色彩學｜多媒體數位內容學士學位學程｜設計暨藝術學院 | 2 | 詞 照片、對比 |
 | 5 | R34 統計學(一)｜敘述統計與資料視覺化 | 投影片 7 / 10 「分布的形狀」 | zh-Hant | 統計學(一)｜會計與資訊管理學系｜管理學院 | 1 | 詞 清楚 |
-| 6 | R20 半導體製程與量測技術｜微影與蝕刻 | 投影片 5 / 12 「對準與疊對」 | zh-Hant | 半導體製程與量測技術｜電機工程學系｜工學院 | 1 |  |
-| 7 | R18 工程數學｜傅立葉級數與傅立葉轉換 | 投影片 10 / 12 「應用：訊號與影像處理中的濾波」 | zh-Hant | 工程數學｜半導體學士學位學程｜工學院 | 1 | 詞 細節 |
+| 6 | R18 工程數學｜傅立葉級數與傅立葉轉換 | 投影片 10 / 12 「應用：訊號與影像處理中的濾波」 | zh-Hant | 工程數學｜半導體學士學位學程｜工學院 | 1 | 詞 細節 |
 
 Source excerpts:
 - 「相鄰區域的亮度差太小，人眼就分辨不出細節，這種情況稱為對比度不足。」 — R37 slide 2

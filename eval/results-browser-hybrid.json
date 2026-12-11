@@ -2262,26 +2262,6 @@
    },
    {
     "rank": 6,
-    "rid": "R29",
-    "unit": "slide",
-    "number": 6,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIM-AIPY",
-    "college": "COL-MGT",
-    "matches": 5,
-    "why": {
-     "sim": 0.855,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.025
-   },
-   {
-    "rank": 7,
     "rid": "R37",
     "unit": "slide",
     "number": 7,
@@ -2301,7 +2281,7 @@
     "score": 0.014
    },
    {
-    "rank": 8,
+    "rank": 7,
     "rid": "R15",
     "unit": "page",
     "number": 4,
@@ -2309,7 +2289,7 @@
     "lang": "zh-Hant",
     "course": "EE-ELEC2",
     "college": "COL-ENG",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.86,
      "concepts": [],
@@ -2319,6 +2299,28 @@
      "boosts": []
     },
     "score": 0.014
+   },
+   {
+    "rank": 8,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 10,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "sim": 0.821,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 0.012
    }
   ],
   "passages": [
@@ -2596,26 +2598,6 @@
      ]
     },
     "score": 0.033
-   },
-   {
-    "rank": 5,
-    "rid": "R13",
-    "unit": "page",
-    "number": 4,
-    "total": 5,
-    "lang": "zh-Hant",
-    "course": "EE-ELAB",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.855,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
    }
   ],
   "passages": [
@@ -3213,7 +3195,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 3,
+    "matches": 2,
     "why": {
      "sim": 0.867,
      "concepts": [
@@ -3283,7 +3265,7 @@
     "lang": "zh-Hant",
     "course": "EE-ELEC2",
     "college": "COL-ENG",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.844,
      "concepts": [],
@@ -3295,46 +3277,6 @@
      "boosts": []
     },
     "score": 0.023
-   },
-   {
-    "rank": 6,
-    "rid": "R20",
-    "unit": "slide",
-    "number": 1,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "EE-SEMIPROC",
-    "college": "COL-ENG",
-    "matches": 2,
-    "why": {
-     "sim": 0.856,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 7,
-    "rid": "R18",
-    "unit": "slide",
-    "number": 6,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "SEMI-EMATH",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.852,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.013
    }
   ],
   "passages": [
@@ -4998,7 +4940,7 @@
     "lang": "zh-Hant",
     "course": "SEMI-DEVPHY",
     "college": "COL-ENG",
-    "matches": 5,
+    "matches": 3,
     "why": {
      "sim": 0.848,
      "concepts": [],
@@ -5015,25 +4957,27 @@
    },
    {
     "rank": 8,
-    "rid": "R37",
+    "rid": "R20",
     "unit": "slide",
-    "number": 7,
+    "number": 9,
     "total": 12,
     "lang": "zh-Hant",
-    "course": "MDC-DIP",
-    "college": "COL-DA",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
     "matches": 1,
     "why": {
-     "sim": 0.851,
+     "sim": 0.824,
      "concepts": [],
      "parts": [],
-     "terms": [],
+     "terms": [
+      "電子"
+     ],
      "crossLang": false,
      "boosts": [
       "type"
      ]
     },
-    "score": 0.015
+    "score": 0.012
    }
   ],
   "passages": [
@@ -5321,7 +5265,7 @@
     "lang": "zh-Hant",
     "course": "SEMI-DEVPHY",
     "college": "COL-ENG",
-    "matches": 5,
+    "matches": 3,
     "why": {
      "sim": 0.848,
      "concepts": [],
@@ -5570,7 +5514,7 @@
     "lang": "zh-Hant",
     "course": "SEMI-DEVPHY",
     "college": "COL-ENG",
-    "matches": 5,
+    "matches": 3,
     "why": {
      "sim": 0.848,
      "concepts": [],
@@ -5587,45 +5531,27 @@
    },
    {
     "rank": 7,
-    "rid": "R37",
+    "rid": "R20",
     "unit": "slide",
-    "number": 7,
+    "number": 9,
     "total": 12,
     "lang": "zh-Hant",
-    "course": "MDC-DIP",
-    "college": "COL-DA",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
     "matches": 1,
     "why": {
-     "sim": 0.851,
+     "sim": 0.824,
      "concepts": [],
      "parts": [],
-     "terms": [],
+     "terms": [
+      "電子"
+     ],
      "crossLang": false,
      "boosts": [
       "type"
      ]
     },
-    "score": 0.016
-   },
-   {
-    "rank": 8,
-    "rid": "R21",
-    "unit": "page",
-    "number": 2,
-    "total": 4,
-    "lang": "mixed",
-    "course": null,
-    "college": "COL-ENG",
-    "matches": 2,
-    "why": {
-     "sim": 0.859,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.016
+    "score": 0.013
    }
   ],
   "passages": [
@@ -6148,23 +6074,27 @@
    },
    {
     "rank": 8,
-    "rid": "R02",
-    "unit": "slide",
-    "number": 10,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "SEMI-DEVPHY",
-    "college": "COL-ENG",
-    "matches": 2,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
     "why": {
-     "sim": 0.851,
-     "concepts": [],
+     "sim": 0.82,
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)"
+     ],
      "parts": [],
      "terms": [],
-     "crossLang": false,
-     "boosts": []
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
     },
-    "score": 0.021
+    "score": 0.015
    }
   ],
   "passages": [
@@ -6333,7 +6263,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 10,
+    "matches": 7,
     "why": {
      "sim": 0.869,
      "concepts": [],
@@ -6653,7 +6583,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 4,
+    "matches": 3,
     "why": {
      "sim": 0.872,
      "concepts": [
@@ -6718,26 +6648,6 @@
    },
    {
     "rank": 5,
-    "rid": "R20",
-    "unit": "slide",
-    "number": 5,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "EE-SEMIPROC",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.854,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 6,
     "rid": "R18",
     "unit": "slide",
     "number": 10,
@@ -6907,7 +6817,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 12,
+    "matches": 11,
     "why": {
      "sim": 0.892,
      "concepts": [],
@@ -6930,7 +6840,7 @@
     "lang": "zh-Hant",
     "course": "MDC-COLOR",
     "college": "COL-DA",
-    "matches": 6,
+    "matches": 1,
     "why": {
      "sim": 0.878,
      "concepts": [],
@@ -6986,46 +6896,6 @@
      "boosts": []
     },
     "score": 0.015
-   },
-   {
-    "rank": 5,
-    "rid": "R20",
-    "unit": "slide",
-    "number": 5,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "EE-SEMIPROC",
-    "college": "COL-ENG",
-    "matches": 3,
-    "why": {
-     "sim": 0.855,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.013
-   },
-   {
-    "rank": 6,
-    "rid": "R32",
-    "unit": "slide",
-    "number": 4,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIID-GENAI",
-    "college": "COL-DA",
-    "matches": 1,
-    "why": {
-     "sim": 0.851,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.012
    }
   ],
   "passages": [
@@ -7410,7 +7280,7 @@
     "lang": "zh-Hant",
     "course": "AIM-STAT1",
     "college": "COL-MGT",
-    "matches": 4,
+    "matches": 3,
     "why": {
      "sim": 0.881,
      "concepts": [],
@@ -7444,46 +7314,6 @@
      "boosts": []
     },
     "score": 0.026
-   },
-   {
-    "rank": 5,
-    "rid": "R23",
-    "unit": "slide",
-    "number": 7,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "AIM-ACC1",
-    "college": "COL-MGT",
-    "matches": 3,
-    "why": {
-     "sim": 0.854,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.012
-   },
-   {
-    "rank": 6,
-    "rid": "R32",
-    "unit": "slide",
-    "number": 9,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIID-GENAI",
-    "college": "COL-DA",
-    "matches": 1,
-    "why": {
-     "sim": 0.851,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.012
    }
   ],
   "passages": [
@@ -8026,61 +7856,43 @@
     "rank": 6,
     "rid": "R29",
     "unit": "slide",
-    "number": 6,
+    "number": 5,
     "total": 10,
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 5,
+    "matches": 1,
     "why": {
-     "sim": 0.851,
+     "sim": 0.863,
      "concepts": [],
      "parts": [],
      "terms": [],
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.024
+    "score": 0.015
    },
    {
     "rank": 7,
-    "rid": "R15",
-    "unit": "page",
-    "number": 4,
-    "total": 4,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 10,
+    "total": 10,
     "lang": "zh-Hant",
-    "course": "EE-ELEC2",
-    "college": "COL-ENG",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
     "matches": 2,
     "why": {
-     "sim": 0.86,
+     "sim": 0.816,
      "concepts": [],
      "parts": [],
-     "terms": [],
+     "terms": [
+      "調整"
+     ],
      "crossLang": false,
      "boosts": []
     },
-    "score": 0.014
-   },
-   {
-    "rank": 8,
-    "rid": "R10",
-    "unit": "page",
-    "number": 2,
-    "total": 3,
-    "lang": "zh-Hant",
-    "course": "SEMI-TFE",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.852,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.013
+    "score": 0.012
    }
   ],
   "passages": [
@@ -8386,7 +8198,7 @@
     "lang": "zh-Hant",
     "course": "SEMI-DEVPHY",
     "college": "COL-ENG",
-    "matches": 8,
+    "matches": 3,
     "why": {
      "sim": 0.863,
      "concepts": [],
@@ -8399,50 +8211,6 @@
    },
    {
     "rank": 2,
-    "rid": "R01",
-    "unit": "slide",
-    "number": 14,
-    "total": 14,
-    "lang": "zh-Hant",
-    "course": "SEMI-DEVPHY",
-    "college": "COL-ENG",
-    "matches": 13,
-    "why": {
-     "sim": 0.858,
-     "concepts": [],
-     "parts": [],
-     "terms": [
-      "電晶體"
-     ],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.027
-   },
-   {
-    "rank": 3,
-    "rid": "R15",
-    "unit": "page",
-    "number": 4,
-    "total": 4,
-    "lang": "zh-Hant",
-    "course": "EE-ELEC2",
-    "college": "COL-ENG",
-    "matches": 2,
-    "why": {
-     "sim": 0.853,
-     "concepts": [],
-     "parts": [],
-     "terms": [
-      "電晶體"
-     ],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.027
-   },
-   {
-    "rank": 4,
     "rid": "R21",
     "unit": "page",
     "number": 2,
@@ -8464,7 +8232,27 @@
     "score": 0.025
    },
    {
-    "rank": 5,
+    "rank": 3,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 7,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "sim": 0.872,
+     "concepts": [],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 0.016
+   },
+   {
+    "rank": 4,
     "rid": "R06",
     "unit": "slide",
     "number": 7,
@@ -8472,7 +8260,7 @@
     "lang": "zh-Hant",
     "course": "EE-SEMIPHYS",
     "college": "COL-ENG",
-    "matches": 4,
+    "matches": 1,
     "why": {
      "sim": 0.861,
      "concepts": [],
@@ -8482,66 +8270,6 @@
      "boosts": []
     },
     "score": 0.014
-   },
-   {
-    "rank": 6,
-    "rid": "R03",
-    "unit": "page",
-    "number": 3,
-    "total": 4,
-    "lang": "zh-Hant",
-    "course": "EE-ELEC2",
-    "college": "COL-ENG",
-    "matches": 3,
-    "why": {
-     "sim": 0.859,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.013
-   },
-   {
-    "rank": 7,
-    "rid": "R13",
-    "unit": "page",
-    "number": 4,
-    "total": 5,
-    "lang": "zh-Hant",
-    "course": "EE-ELAB",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.856,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.012
-   },
-   {
-    "rank": 8,
-    "rid": "R07",
-    "unit": "page",
-    "number": 2,
-    "total": 3,
-    "lang": "zh-Hant",
-    "course": "EE-SSE",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.854,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.011
    }
   ],
   "passages": [
@@ -8684,7 +8412,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 9,
+    "matches": 5,
     "why": {
      "sim": 0.884,
      "concepts": [],
@@ -8706,7 +8434,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 8,
+    "matches": 7,
     "why": {
      "sim": 0.865,
      "concepts": [],
@@ -9341,7 +9069,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.865,
      "concepts": [
@@ -9594,26 +9322,6 @@
    },
    {
     "rank": 3,
-    "rid": "R37",
-    "unit": "slide",
-    "number": 7,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "MDC-DIP",
-    "college": "COL-DA",
-    "matches": 1,
-    "why": {
-     "sim": 0.854,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 4,
     "rid": "R28",
     "unit": "slide",
     "number": 9,
@@ -9635,7 +9343,7 @@
     "score": 0.012
    },
    {
-    "rank": 5,
+    "rank": 4,
     "rid": "R06",
     "unit": "slide",
     "number": 4,
@@ -9657,7 +9365,7 @@
     "score": 0.01
    },
    {
-    "rank": 6,
+    "rank": 5,
     "rid": "R09",
     "unit": "slide",
     "number": 5,
@@ -10402,7 +10110,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIS",
     "college": "COL-MGT",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.854,
      "concepts": [],
@@ -10424,7 +10132,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC2",
     "college": "COL-MGT",
-    "matches": 4,
+    "matches": 3,
     "why": {
      "sim": 0.869,
      "concepts": [],
@@ -11490,7 +11198,7 @@
     "lang": "zh-Hant",
     "course": "AIM-STAT1",
     "college": "COL-MGT",
-    "matches": 7,
+    "matches": 6,
     "why": {
      "sim": 0.898,
      "concepts": [
@@ -11546,7 +11254,7 @@
     "lang": "zh-Hant",
     "course": "EE-SSE",
     "college": "COL-ENG",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.842,
      "concepts": [],
@@ -11589,26 +11297,6 @@
    },
    {
     "rank": 6,
-    "rid": "R18",
-    "unit": "slide",
-    "number": 2,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "SEMI-EMATH",
-    "college": "COL-ENG",
-    "matches": 2,
-    "why": {
-     "sim": 0.85,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 7,
     "rid": "R01",
     "unit": "slide",
     "number": 4,
@@ -11902,7 +11590,7 @@
     "lang": "zh-Hant",
     "course": "MDC-COLOR",
     "college": "COL-DA",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.864,
      "concepts": [],
@@ -11914,46 +11602,6 @@
      "boosts": []
     },
     "score": 0.023
-   },
-   {
-    "rank": 6,
-    "rid": "R32",
-    "unit": "slide",
-    "number": 7,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIID-GENAI",
-    "college": "COL-DA",
-    "matches": 3,
-    "why": {
-     "sim": 0.853,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.021
-   },
-   {
-    "rank": 7,
-    "rid": "R20",
-    "unit": "slide",
-    "number": 5,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "EE-SEMIPROC",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.85,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.011
    }
   ],
   "passages": [
@@ -12134,7 +11782,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 4,
+    "matches": 3,
     "why": {
      "sim": 0.868,
      "concepts": [
@@ -12161,7 +11809,7 @@
     "lang": "zh-Hant",
     "course": "MDC-COLOR",
     "college": "COL-DA",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.863,
      "concepts": [],
@@ -12177,46 +11825,6 @@
    },
    {
     "rank": 4,
-    "rid": "R29",
-    "unit": "slide",
-    "number": 3,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIM-AIPY",
-    "college": "COL-MGT",
-    "matches": 1,
-    "why": {
-     "sim": 0.852,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 5,
-    "rid": "R20",
-    "unit": "slide",
-    "number": 4,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "EE-SEMIPROC",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.852,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 6,
     "rid": "R18",
     "unit": "slide",
     "number": 10,
@@ -12520,26 +12128,6 @@
    },
    {
     "rank": 6,
-    "rid": "R29",
-    "unit": "slide",
-    "number": 6,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIM-AIPY",
-    "college": "COL-MGT",
-    "matches": 5,
-    "why": {
-     "sim": 0.855,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.025
-   },
-   {
-    "rank": 7,
     "rid": "R37",
     "unit": "slide",
     "number": 7,
@@ -12559,7 +12147,7 @@
     "score": 0.014
    },
    {
-    "rank": 8,
+    "rank": 7,
     "rid": "R15",
     "unit": "page",
     "number": 4,
@@ -12567,7 +12155,7 @@
     "lang": "zh-Hant",
     "course": "EE-ELEC2",
     "college": "COL-ENG",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.86,
      "concepts": [],
@@ -12577,6 +12165,28 @@
      "boosts": []
     },
     "score": 0.014
+   },
+   {
+    "rank": 8,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 10,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "sim": 0.821,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 0.012
    }
   ],
   "passages": [
@@ -12910,7 +12520,7 @@
     "lang": "mixed",
     "course": null,
     "college": "COL-ENG",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.884,
      "concepts": [
@@ -14136,26 +13746,6 @@
    },
    {
     "rank": 3,
-    "rid": "R37",
-    "unit": "slide",
-    "number": 7,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "MDC-DIP",
-    "college": "COL-DA",
-    "matches": 1,
-    "why": {
-     "sim": 0.854,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 4,
     "rid": "R28",
     "unit": "slide",
     "number": 9,
@@ -14177,7 +13767,7 @@
     "score": 0.012
    },
    {
-    "rank": 5,
+    "rank": 4,
     "rid": "R06",
     "unit": "slide",
     "number": 4,
@@ -14199,7 +13789,7 @@
     "score": 0.01
    },
    {
-    "rank": 6,
+    "rank": 5,
     "rid": "R09",
     "unit": "slide",
     "number": 5,
@@ -14368,7 +13958,7 @@
     "lang": "zh-Hant",
     "course": "MDC-DIP",
     "college": "COL-DA",
-    "matches": 4,
+    "matches": 3,
     "why": {
      "sim": 0.872,
      "concepts": [
@@ -14433,26 +14023,6 @@
    },
    {
     "rank": 5,
-    "rid": "R20",
-    "unit": "slide",
-    "number": 5,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "EE-SEMIPROC",
-    "college": "COL-ENG",
-    "matches": 1,
-    "why": {
-     "sim": 0.854,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 6,
     "rid": "R18",
     "unit": "slide",
     "number": 10,
@@ -15145,7 +14715,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC1",
     "college": "COL-MGT",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.861,
      "concepts": [],
@@ -15155,66 +14725,6 @@
      "boosts": []
     },
     "score": 0.015
-   },
-   {
-    "rank": 4,
-    "rid": "R28",
-    "unit": "slide",
-    "number": 4,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIM-AIS",
-    "college": "COL-MGT",
-    "matches": 2,
-    "why": {
-     "sim": 0.858,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.015
-   },
-   {
-    "rank": 5,
-    "rid": "R29",
-    "unit": "slide",
-    "number": 3,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIM-AIPY",
-    "college": "COL-MGT",
-    "matches": 5,
-    "why": {
-     "sim": 0.856,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.014
-   },
-   {
-    "rank": 6,
-    "rid": "R26",
-    "unit": "page",
-    "number": 3,
-    "total": 6,
-    "lang": "en",
-    "course": "AIM-ACC1",
-    "college": "COL-MGT",
-    "matches": 1,
-    "why": {
-     "sim": 0.852,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": true,
-     "boosts": []
-    },
-    "score": 0.014
    }
   ],
   "passages": [
@@ -15350,7 +14860,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC1",
     "college": "COL-MGT",
-    "matches": 10,
+    "matches": 5,
     "why": {
      "sim": 0.89,
      "concepts": [],
@@ -15373,7 +14883,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC1",
     "college": "COL-MGT",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.868,
      "concepts": [],
@@ -15388,26 +14898,6 @@
    },
    {
     "rank": 3,
-    "rid": "R28",
-    "unit": "slide",
-    "number": 3,
-    "total": 10,
-    "lang": "zh-Hant",
-    "course": "AIM-AIS",
-    "college": "COL-MGT",
-    "matches": 4,
-    "why": {
-     "sim": 0.86,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.03
-   },
-   {
-    "rank": 4,
     "rid": "R25",
     "unit": "page",
     "number": 3,
@@ -15415,7 +14905,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC2",
     "college": "COL-MGT",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.853,
      "concepts": [],
@@ -15429,7 +14919,7 @@
     "score": 0.027
    },
    {
-    "rank": 5,
+    "rank": 4,
     "rid": "R12",
     "unit": "page",
     "number": 2,
@@ -15451,7 +14941,7 @@
     "score": 0.026
    },
    {
-    "rank": 6,
+    "rank": 5,
     "rid": "R29",
     "unit": "slide",
     "number": 3,
@@ -15459,7 +14949,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 4,
+    "matches": 1,
     "why": {
      "sim": 0.864,
      "concepts": [],
@@ -15469,6 +14959,26 @@
      "boosts": []
     },
     "score": 0.016
+   },
+   {
+    "rank": 6,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 4,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "sim": 0.861,
+     "concepts": [],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 0.015
    },
    {
     "rank": 7,
@@ -15641,7 +15151,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIS",
     "college": "COL-MGT",
-    "matches": 2,
+    "matches": 1,
     "why": {
      "sim": 0.873,
      "concepts": [],
@@ -15676,26 +15186,6 @@
      "boosts": []
     },
     "score": 0.027
-   },
-   {
-    "rank": 3,
-    "rid": "R23",
-    "unit": "slide",
-    "number": 7,
-    "total": 12,
-    "lang": "zh-Hant",
-    "course": "AIM-ACC1",
-    "college": "COL-MGT",
-    "matches": 1,
-    "why": {
-     "sim": 0.858,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.016
    }
   ],
   "passages": [
@@ -16365,7 +15855,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC1",
     "college": "COL-MGT",
-    "matches": 5,
+    "matches": 4,
     "why": {
      "sim": 0.856,
      "concepts": [],
@@ -16594,7 +16084,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.867,
      "concepts": [],
@@ -16823,7 +16313,7 @@
     "lang": "zh-Hant",
     "course": "AIM-ACC1",
     "college": "COL-MGT",
-    "matches": 4,
+    "matches": 3,
     "why": {
      "sim": 0.852,
      "concepts": [
@@ -16875,7 +16365,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.839,
      "concepts": [
@@ -16894,26 +16384,6 @@
    },
    {
     "rank": 5,
-    "rid": "R25",
-    "unit": "page",
-    "number": 3,
-    "total": 5,
-    "lang": "zh-Hant",
-    "course": "AIM-ACC2",
-    "college": "COL-MGT",
-    "matches": 3,
-    "why": {
-     "sim": 0.853,
-     "concepts": [],
-     "parts": [],
-     "terms": [],
-     "crossLang": false,
-     "boosts": []
-    },
-    "score": 0.028
-   },
-   {
-    "rank": 6,
     "rid": "R26",
     "unit": "page",
     "number": 2,
@@ -17170,7 +16640,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.865,
      "concepts": [],
@@ -17377,7 +16847,7 @@
     "lang": "zh-Hant",
     "course": "AIM-AIPY",
     "college": "COL-MGT",
-    "matches": 3,
+    "matches": 1,
     "why": {
      "sim": 0.865,
      "concepts": [],
