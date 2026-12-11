@@ -8,3 +8,4 @@ eval/vectors*.json
 !.env.example
 *.log
 .DS_Store
+eval/results-test-*

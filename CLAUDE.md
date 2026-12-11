@@ -23,6 +23,7 @@
     scripts/calibrate.mjs. Embed one text per call everywhere (q8 vectors depend on their batch). Re-run
     scripts/browser-test.mjs and scripts/calibrate.mjs after any content or model change. If the model cannot be served,
     ship keyword + concept mode: mode.failed, and About's 多語言語意搜尋 row shows 未啟用.
+    `npm run eval:hybrid` (and `npm test`) re-checks the browser result from committed vectors, without the model.
 8c. List a result only if it can show why it matched (concept, curated part, query word, or hybrid sim ≥ τ), and count
     passages with the viewer's match rule. Never show index bigrams as matched words (AI_ARCHITECTURE.md §5.2a).
     Index a record's `description` only; never index `record_note`.

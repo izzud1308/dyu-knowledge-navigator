@@ -60,6 +60,7 @@ async function loadVectors() {
     const pv: Record<string, Float32Array> = {};
     meta.ids.forEach((id: string, i: number) => { pv[id] = f.subarray(i * meta.dims, (i + 1) * meta.dims); });
     useData.setState({ pv });
+    mergeStoredVectors();
   } catch { /* hybrid stays off; keyword + concept search still works */ }
 }
 
@@ -85,12 +86,44 @@ export function syncApproved() {
   useData.setState({ resourceList, resources: Object.fromEntries(resourceList.map((r) => [r.meta.id, r])), index: st.engine.buildIndex(resourceList) });
   void embedApproved();
 }
-async function embedApproved() {
+const toB64 = (v: Float32Array) => { let s = ''; const u = new Uint8Array(v.buffer, v.byteOffset, v.byteLength); for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); };
+const fromB64 = (b: string) => { const s = atob(b); const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return new Float32Array(u.buffer); };
+// Vectors kept with approved submissions (same model revision only) join the passage vectors as soon as both exist.
+function mergeStoredVectors() {
+  const st = useData.getState();
+  if (!st.pv) return;
+  let pv: Record<string, Float32Array> | null = null;
+  for (const s of useSubmissions.getState().items) {
+    if (s.status !== 'approved' || s.vectors?.revision !== manifest.revision) continue;
+    for (const [id, b] of Object.entries(s.vectors.byChunk)) if (!st.pv[id]) { pv ||= { ...st.pv }; pv[id] = fromB64(b); }
+  }
+  if (pv) useData.setState({ pv });
+}
+// Hybrid searches wait for this, so an approved note is never ranked without its vectors (one shared run at a time).
+let embedding: Promise<void> | null = null;
+export function ensureVectors(): Promise<void> {
+  const st = useData.getState();
+  if (!st.index || !st.pv || useModel.getState().status !== 'ready') return Promise.resolve();
+  if (st.index.chunks.every((c) => st.pv![c.id])) return Promise.resolve();
+  embedding ||= embedApprovedOnce().finally(() => { embedding = null; });
+  return embedding;
+}
+function embedApproved() { return ensureVectors(); }
+async function embedApprovedOnce() {
+  mergeStoredVectors();
   const st = useData.getState();
   if (!st.index || !st.pv || useModel.getState().status !== 'ready') return;
   const missing = st.index.chunks.filter((c) => !st.pv![c.id]);
   if (!missing.length) return;
   const pv = { ...st.pv };
-  for (const c of missing) { const v = await embedRaw(passageText(c)); if (v) pv[c.id] = v; }
+  const bySub: Record<string, Record<string, string>> = {};
+  for (const c of missing) {
+    const v = await embedRaw(passageText(c));
+    if (v) { pv[c.id] = v; (bySub[c.rid] ||= {})[c.id] = toB64(v); }
+  }
   useData.setState({ pv });
+  for (const [rid, byChunk] of Object.entries(bySub)) {
+    const sub = useSubmissions.getState().items.find((x) => x.id === rid);
+    if (sub) useSubmissions.getState().setVectors(rid, { revision: manifest.revision, byChunk: { ...(sub.vectors?.revision === manifest.revision ? sub.vectors.byChunk : {}), ...byChunk } });
+  }
 }

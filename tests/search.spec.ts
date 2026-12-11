@@ -16,7 +16,9 @@ describe('harness on the shared core', () => {
     expect(tally(fs.readFileSync('eval/results-test-keyword.md', 'utf8'))).toEqual({ pass: 110, fail: 14 });
     expect(run(['harness/verify.mjs', 'eval/results-test-keyword.json'])).toMatch(/\((\d+) verbatim, 0 not\) · leaks 0/);
   });
-  it.runIf(fs.existsSync('eval/vectors-browser.json'))('hybrid mode on browser-made query vectors, τ 0.86: 116 / 124, no leaks', () => {
+  it('hybrid mode on browser-made query vectors, τ 0.86: 116 / 124, no leaks', () => {
+    // rebuilt from committed files (public/data/vectors.bin, eval/browser-query-vectors.json); no model needed
+    run(['scripts/assemble-vectors.mjs']);
     run(['harness/run.mjs', '--tag', 'test-hybrid', '--vectors', 'eval/vectors-browser.json', '--tau', '0.86']);
     expect(tally(fs.readFileSync('eval/results-test-hybrid.md', 'utf8'))).toEqual({ pass: 116, fail: 8 });
     expect(run(['harness/verify.mjs', 'eval/results-test-hybrid.json'])).toMatch(/\((\d+) verbatim, 0 not\) · leaks 0/);

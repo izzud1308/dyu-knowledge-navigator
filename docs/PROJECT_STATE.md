@@ -1,7 +1,7 @@
 # PROJECT_STATE: DYU Knowledge Navigator 大葉知識導航
 
 **Read this first.** It is the entry point and source of truth for the project, for people and for Claude Code.
-Last updated: 2026-12-11 (end of Phase 4)
+Last updated: 2026-12-12 (consistency pass, D-73)
 
 ---
 
@@ -177,6 +177,7 @@ Last updated: 2026-12-11 (end of Phase 4)
 | D-70 | App build started (repository `dyu-knowledge-navigator`): `harness/search.mjs` split into `src/search/core.mjs`, run unchanged by the app and the harness; embedding Web Worker that downloads the pinned model files itself, checks size and sha256, caches them and loads Transformers.js with remote downloads off; ONNX Runtime served with the site (no CDN); every text embedded one per call; τ kept at 0.86 after recalibration on browser vectors (0.85 rejected: it lists R20 投影片 5 for the main demo); phones reporting under 4 GB of memory, or Save-Data, start in keyword + concept mode. Copy: `ref.slide`/`ref.page` without the total, new `ref.of`, `lang.content.*`, `concept.card.parts`, `dev.notBuilt` (placeholder, remove before submission); About privacy text no longer names jsDelivr | Browser validation (DEMO_STRATEGY.md §7.7): q8 vectors depend on their batch; browser and Node vectors differ slightly; the tab reaches about 1.1 GB with the model loaded | Adopted |
 | D-71 | The semantic model downloads only after the user agrees (「啟用語意搜尋？」 card on Home and Search, or Settings). A model already in the browser cache loads by itself; keyword + concept search works the whole time. Model status separates downloading (real bytes) from preparing (loading from the cache). UI_COPY.md gains a 'Build additions (D-71)' table (viewer fields, citation format, consent, singular excerpt notes, passage 'show more', all-rights badge) | 135 MB is a large unasked download on metered or phone connections, and the loaded model needs about 1 GB of tab memory (DEMO_STRATEGY.md §7.7); live QA on 11 Dec showed 「下載中 100%」 while loading from the cache. Supersedes UI_SPEC.md §2 'the download starts when the first page is idle' | Adopted |
 | D-72 | Contribution and review built: R38 is created from the real sample PDF (pdf.js in the browser), suggestions are dictionary aliases and shared course concepts, the reviewer approves with the six-item checklist, and approval rebuilds the index (and embeds the new passages one per call when the model is ready). The semantic duplicate threshold is 0.97, not 0.92; the TF-IDF placeholder keeps 0.92. The explorer lists all 45 units from DYU's overview (`content/atlas/units_overview.json`); course relations and unit sources are written from DEMO_DATA_SPEC.md §3–4 | e5 scores are compressed: different notes on the same topic score 0.91–0.93 and would all be flagged at 0.92, while a copy missing a line scores 0.98 (measured 11 Dec). End-to-end run: after approval the note is first for Q23 and second for Q24 in keyword mode, first for Q24 in hybrid mode (`eval/e2e-contribute*.json`) | Adopted |
+| D-73 | Consistency pass against MVP_SCOPE and UI_SPEC (12 Dec): My Space renames collections and changes or clears due dates (UI_SPEC §11); Insights filters by unit, semester and access, and every count and gap follows the filters (§12); Settings adds the result-language preference (a stable reordering of results, not a filter), text size and clearing history and collections (§13); About explains the five search steps; each Explore unit shows where its course names come from (§6). The browser hybrid regression is reproducible from committed files: `eval/browser-query-vectors.json` + `public/data/vectors.bin` → `scripts/assemble-vectors.mjs` → `npm run eval:hybrid` (116 / 124, also in `npm test`). An approved note's passage vectors are saved with the submission, and hybrid searches wait until every passage has a vector, so a new note is never ranked without one (Q23 and Q24 list the note first in both modes). | 12 Dec |
 
 ---
 
@@ -191,7 +192,7 @@ Last updated: 2026-12-11 (end of Phase 4)
 
 **Resolved 11 Dec:** the embedding model now downloads (huggingface.co → us.aws.cdn.hf.co, both allowed). Size and sha256 verified; hybrid retrieval tested in Node with τ = 0.86 (DEMO_STRATEGY.md §7.4), then in the app's worker in headless Chrome: first download, cache, failures, τ recalibrated on browser vectors (§7.7).
 
-**Build status against MVP_SCOPE.md (11 Dec, 23:00; repository izzud1308/dyu-knowledge-navigator, deployed by GitHub Actions to GitHub Pages):**
+**Build status against MVP_SCOPE.md (12 Dec, after the consistency pass D-73; repository izzud1308/dyu-knowledge-navigator, deployed by GitHub Actions to GitHub Pages):**
 
 | Id | Feature | State | Where |
 | --- | --- | --- | --- |
@@ -203,24 +204,24 @@ Last updated: 2026-12-11 (end of Phase 4)
 | P0-06 | Resource viewer | Built: slide/page, match bar, figures, zoom, find, citation, info/rights/related, restricted and link-only variants | `#/r/:id` |
 | P0-07 | Repository browse with facets | Built (type, semester, language, source type; unit from Explore) | Search, empty query |
 | P0-08 | Contribution wizard | Built; sample PDF extracted in the browser | `#/contribute/:step` |
-| P0-09 | Review → approve → indexed | Built; end-to-end test `scripts/e2e-contribute.mjs` | `#/review` |
-| P0-10 | Explore hierarchy | Built: all 7 colleges and 45 units (official overview) | `#/explore` |
+| P0-09 | Review → approve → indexed | Built; end-to-end test `npm run test:e2e` (keyword) and `--hybrid`: the approved note is first for Q23 in both modes and for Q24 in hybrid (second in keyword mode, as UI_SPEC expects) | `#/review` |
+| P0-10 | Explore hierarchy | Built: all 7 colleges and 45 units (official overview); each unit shows the source of its course names | `#/explore` |
 | P0-11 | Course page | Built | `#/course/:id` |
 | P0-12 | Concept page and graph | Built (fixed slots; no AI-inferred concept edges exist in the data yet) | `#/concept/:id` |
 | P0-13 | Permissions and restricted stubs | Built in search, viewer, course, coverage; leak tests pass | — |
 | P0-14 | Labels and About | Built | `#/about` |
 | P0-15 | Persona switcher and demo reset | Built | Top bar, Settings |
 | P0-16 | Source excerpts | Built | Search |
-| P0-17 | zh-TW and English | Built for every screen; 645 keys in both dictionaries (test) | — |
+| P0-17 | zh-TW and English | Built for every screen; 664 keys in both dictionaries (test) | — |
 | P1-02 | Related resources | Built by shared concepts (not by embeddings) | Viewer |
 | P1-03 | Search history and suggestions | History built; type-ahead suggestions not built | My Space |
-| P1-04 | Collections | Built (3 seeded) | `#/me` |
+| P1-04 | Collections | Built (3 seeded): save, rename, due date (change or clear), checklist, export | `#/me` |
 | P1-05 | Library hand-off | Partial: link-only records show their note; the records hold no catalogue URLs yet | Viewer |
-| P1-06 | Curriculum coverage | Built (coordinator) | `#/insights` |
-| P1-08 | Settings | Built | `#/settings` |
+| P1-06 | Curriculum coverage | Built (coordinator): unit, semester and access filters drive the totals, tables, gaps and pending list; restricted resources are counted only as 「另有 n 份修課限定資源，不計入」 | `#/insights` |
+| P1-08 | Settings | Built: language, result-language preference (reorders, does not filter), semantic model, low-memory and data-saver, text size, clear history and collections, demo reset | `#/settings` |
 | P1-09 | Responsive baseline | Built for every screen; checked at 1280 × 720 and 390 × 844 (emulated) | — |
 
-**Still to do:** a real-phone test (memory with the model), Safari and Firefox, the command palette, type-ahead suggestions, team names on About, catalogue URLs for link-only records.
+**Still to do:** a real-phone test (memory with the model), Safari and Firefox, team names on About, a demo reset in the recording browser before filming. Not built and left out of scope for this round (P1 polish): the full command palette, type-ahead suggestions, catalogue URLs for link-only records, AI-inferred concept edges.
 
 **Still open (not blocking the build):**
 - Human technical review of the drafted demo text (`content/`), by subject.

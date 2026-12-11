@@ -14,6 +14,10 @@ interface CollState {
   addTodo: (collectionId: string, text: string) => void;
   setNote: (collectionId: string, rid: string, number: number, note: string) => void;
   reset: () => void;
+  rename: (collectionId: string, name: string) => void;
+  setDue: (collectionId: string, due: string | null) => void;
+  clearCollections: () => void;
+  clearHistory: () => void;
   history: { q: string; at: string }[];
   addHistory: (q: string) => void;
 }
@@ -39,6 +43,10 @@ export const useCollections = create<CollState>()(persist((set, get) => ({
   addTodo: (cid, text) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, todos: [...c.todos, { id: `T${Date.now()}`, text, done: false }] } : c)) }),
   setNote: (cid, rid, number, note) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, items: c.items.map((x) => (x.rid === rid && x.number === number ? { ...x, note } : x)) } : c)) }),
   reset: () => set({ collections: SEED, history: [] }),
+  rename: (cid, name) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, name, nameKey: undefined } : c)) }),
+  setDue: (cid, due) => set({ collections: get().collections.map((c) => (c.id === cid ? { ...c, due } : c)) }),
+  clearCollections: () => set({ collections: [] }),
+  clearHistory: () => set({ history: [] }),
   history: [],
   addHistory: (q) => { const h = get().history.filter((x) => x.q !== q); set({ history: [{ q, at: new Date().toISOString() }, ...h].slice(0, 20) }); },
 }), { name: 'dyu-nav-collections', storage: store, version: 1 }));

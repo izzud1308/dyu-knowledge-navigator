@@ -770,3 +770,17 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | cov.cellList | {course} × {concept}：{n} 份 | {course} × {concept}: {n} |
 | app.notFound | 找不到這個頁面。 | This page could not be found. |
 | app.toHome | 回到首頁 | Back to home |
+| action.cancel | 取消 | Cancel |
+| access.public | 公開 | Public |
+| cov.access.all | 全部可見資源 | All visible resources |
+| cov.scopeUnit | 範圍：{unit} | Scope: {unit} |
+| cov.scopeAll | 全校 | Whole university |
+| cov.noColumns | 這個範圍內沒有這張表的課程。 | No course in this table belongs to this scope. |
+| me.name | 收藏名稱 | Collection name |
+| me.noDue | 沒有到期日 | No due date |
+| me.clearDue | 清除到期日 | Clear due date |
+| set.a11y.sizeLabel | 文字大小 | Text size |
+| set.a11y.sizeStd / sizeLarge | 標準／大 | Standard / Large |
+| set.data.confirm | 確定要清除？無法復原。 | Clear it? This cannot be undone. |
+| set.data.cleared | 已清除 | Cleared |
+| about.how.1–5 | 理解問題：連結概念、判斷語言與學期／先依你的權限篩選資源／關鍵字（BM25）與語意向量各找一次，再融合排序（RRF）／證據門檻：沒有概念、詞或足夠相近的段落就不列出／摘錄來源原句，不生成文字 | Understand the question: link concepts, detect language and semester / Filter resources by your permissions first / Search once by keywords (BM25) and once by meaning, then fuse the rankings (RRF) / Evidence check: nothing is listed without a concept, a word or a close enough passage / Quote source sentences; nothing is generated |

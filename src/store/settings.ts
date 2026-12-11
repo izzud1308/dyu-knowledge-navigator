@@ -17,6 +17,10 @@ interface SettingsState {
   lexicalOnly: boolean; // Settings → 只用關鍵字＋概念 (also on by default when the browser asks to save data)
   reduceMotion: boolean;
   semanticConsent: boolean; // the user allowed the first model download (D-71)
+  resultLang: '' | 'zh-Hant' | 'en'; // Settings → 結果語言偏好: listed first, others still shown
+  largeText: boolean; // Settings → 文字大小 大 (root scaled by 112.5%)
+  setResultLang: (v: '' | 'zh-Hant' | 'en') => void;
+  setLargeText: (v: boolean) => void;
   setSemanticConsent: (v: boolean) => void;
   setUi: (ui: Lang) => void;
   setPersona: (id: string) => void;
@@ -29,7 +33,8 @@ const safeStorage = createJSONStorage(() => {
 });
 
 export const useSettings = create<SettingsState>()(persist((set) => ({
-  ui: 'zh', persona: 'P-CHEN', lexicalOnly: saveData || lowMemory, reduceMotion: false, semanticConsent: false,
+  ui: 'zh', persona: 'P-CHEN', lexicalOnly: saveData || lowMemory, reduceMotion: false, semanticConsent: false, resultLang: '', largeText: false,
+  setResultLang: (resultLang) => set({ resultLang }), setLargeText: (largeText) => set({ largeText }),
   setSemanticConsent: (semanticConsent) => set({ semanticConsent }),
   setUi: (ui) => set({ ui }), setPersona: (persona) => set({ persona }),
   setLexicalOnly: (lexicalOnly) => set({ lexicalOnly }), setReduceMotion: (reduceMotion) => set({ reduceMotion }),

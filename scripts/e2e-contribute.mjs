@@ -66,10 +66,18 @@ await page.getByText(zh['review.toast.approved']).waitFor();
 // student searches again
 await setPersona('P-CHEN'); await page.reload();
 for (const [id, q] of [['Q23', 'Python 直方圖等化 照片太暗'], ['Q24', '照片太暗、對比度很低，怎麼讓細節變清楚？']]) {
-  await page.goto(`${BASE}#/search?q=${encodeURIComponent(q)}`); await page.waitForSelector('.nv-result[data-rid]'); await page.waitForTimeout(hybrid ? 3000 : 400);
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(q)}`); await page.waitForSelector('.nv-result[data-rid]'); await page.waitForTimeout(400);
+  // hybrid: wait for the one re-rank (the model reloads after the persona switch)
+  for (let i = 0; hybrid && i < 60 && !(await page.locator('.nv-mode').first().innerText()).includes(zh['mode.hybrid']); i++) await page.waitForTimeout(250);
+  await page.waitForTimeout(hybrid ? 600 : 0);
   step(`${id}afterApproval`, { mode: await page.locator('.nv-mode').first().innerText(), rows: await rows() });
 }
 await page.screenshot({ path: path.join(ROOT, 'qa/e2e-after-approval.png') });
+if (hybrid) step('diagnostics', await page.evaluate(async () => {
+  const subs = JSON.parse(localStorage.getItem('dyu-nav-submissions')).state.items.filter((x) => x.status === 'approved');
+  const r = await window.__navTest.search('Python 直方圖等化 照片太暗', 'P-CHEN', true);
+  return { storedVectors: subs.map((x) => Object.keys(x.vectors?.byChunk || {}).length), rows: r.rows.map((x) => `${x.rid} ${x.unit}${x.n} ${x.sim}`) };
+}));
 step('pageErrors', errs);
 await b.close();
 fs.writeFileSync(path.join(ROOT, `eval/e2e-contribute${hybrid ? '-hybrid' : ''}.json`), JSON.stringify({ date: new Date().toISOString(), base: BASE, hybrid, ...out }, null, 1));

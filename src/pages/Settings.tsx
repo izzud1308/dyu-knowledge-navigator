@@ -22,6 +22,7 @@ export default function Settings() {
   const personas = useData((d) => d.personaList);
   const [busy, setBusy] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [confirmData, setConfirmData] = useState<'history' | 'collections' | null>(null);
   const sections = t('set.sections').split(/／| \/ /);
   const ids = ['lang', 'persona', 'semantic', 'ai', 'data', 'a11y'];
   return (
@@ -33,6 +34,8 @@ export default function Settings() {
           <Row label={t('set.lang.ui')} hint={t('set.lang.uiHint')}><span className="nv-seg" role="group" aria-label={t('lang.label')}>
             <button type="button" className={`nv-seg__opt${s.ui === 'zh' ? ' is-active' : ''}`} aria-pressed={s.ui === 'zh'} onClick={() => s.setUi('zh')}>中文</button>
             <button type="button" className={`nv-seg__opt${s.ui === 'en' ? ' is-active' : ''}`} aria-pressed={s.ui === 'en'} onClick={() => s.setUi('en')}>English</button></span></Row>
+          <Row label={t('set.lang.results')} hint={t('set.lang.resultsHint')}><span className="nv-seg" role="group" aria-label={t('set.lang.results')}>
+            {([['', 'set.lang.any'], ['zh-Hant', 'lang.content.zh'], ['en', 'lang.content.en']] as const).map(([v, k]) => <button key={v} type="button" className={`nv-seg__opt${s.resultLang === v ? ' is-active' : ''}`} aria-pressed={s.resultLang === v} onClick={() => s.setResultLang(v)}>{t(k)}</button>)}</span></Row>
         </section>
         <section id="persona" className="nv-panel" style={{ padding: '8px 20px', marginBottom: 20 }}><h2 className="title-m">{sections[1]}</h2>
           <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('set.persona.hint')}</p>
@@ -71,8 +74,16 @@ export default function Settings() {
         </section>
         <section id="data" className="nv-panel" style={{ padding: '8px 20px', marginBottom: 20 }}><h2 className="title-m">{sections[4]}</h2>
           <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('set.data.hint')}</p>
+          {(['history', 'collections'] as const).map((k) => <Row key={k} label={t(`set.data.${k}`)}><button type="button" className="nv-btn nv-btn--secondary nv-btn--sm" onClick={() => {
+            if (confirmData !== k) { setConfirmData(k); return; }
+            if (k === 'history') useCollections.getState().clearHistory(); else useCollections.getState().clearCollections();
+            setConfirmData(null); toast(t('set.data.cleared'));
+          }}>{confirmData === k ? t('set.data.confirm') : t(`set.data.${k}`)}</button></Row>)}
         </section>
         <section id="a11y" className="nv-panel" style={{ padding: '8px 20px' }}><h2 className="title-m">{sections[5]}</h2>
+          <Row label={t('set.a11y.sizeLabel')}><span className="nv-seg" role="group" aria-label={t('set.a11y.sizeLabel')}>
+            <button type="button" className={`nv-seg__opt${!s.largeText ? ' is-active' : ''}`} aria-pressed={!s.largeText} onClick={() => s.setLargeText(false)}>{t('set.a11y.sizeStd')}</button>
+            <button type="button" className={`nv-seg__opt${s.largeText ? ' is-active' : ''}`} aria-pressed={s.largeText} onClick={() => s.setLargeText(true)}>{t('set.a11y.sizeLarge')}</button></span></Row>
           <Row label={t('set.a11y.motion')}><Switch.Root className={`nv-switch${s.reduceMotion ? ' is-on' : ''}`} checked={s.reduceMotion} onCheckedChange={s.setReduceMotion} aria-label={t('set.a11y.motion')}><Switch.Thumb /></Switch.Root></Row>
         </section>
       </div>

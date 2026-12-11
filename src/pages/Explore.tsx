@@ -51,6 +51,7 @@ export default function ExplorePage() {
             <tbody>{cs.map((c: any) => <tr key={c.id}><td><Link className="nv-link" to={`/course/${c.id}`}>{nm(c)}</Link></td><td>{c.year_level ?? t('explore.year.unlisted')}</td>
               <td className="nv-num">{resOf(c.id).length || '—'}</td><td className="nv-num">{d.courseConcepts.filter((x) => x.course_id === c.id).length || '—'}</td></tr>)}</tbody></table></div>
           <p className="body-s" style={{ margin: '8px 0 0', color: 'var(--text-tertiary)' }}>{t('explore.yearNote')}</p>
+          {(() => { const src = d.unitSources[rec.id]; if (!src) return null; const line = src.kind === 'collego' ? t('course.source', { code: src.code, date: src.date }) : src.kind === 'curriculum' ? t('course.sourceCurriculum', { unit: ui === 'zh' ? src.unit_zh : src.unit_en, year: src.year, host: src.host }) : t('course.sourceSyllabus', { semester: src.semester, host: src.host }); return <p className="body-s" style={{ margin: '4px 0 0', color: 'var(--text-tertiary)' }}>{line}</p>; })()}
           {shared.map((r) => <p key={r.meta.id} className="body-s" style={{ margin: '10px 0 0' }}><Icon name="Languages" size={14} /> <Link className="nv-link" to={`/r/${r.meta.id}`} lang="zh-Hant">{r.meta.title_zh}</Link></p>)}
         </>);
       })()}

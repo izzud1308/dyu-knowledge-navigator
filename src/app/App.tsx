@@ -25,6 +25,8 @@ function Layout() {
   useEffect(() => { document.documentElement.lang = ui === 'zh' ? 'zh-Hant-TW' : 'en'; }, [ui]);
   useEffect(() => { const u = params.get('ui'); if (u === 'en' || u === 'zh') setUi(u); }, [params, setUi]);
   useEffect(() => { document.documentElement.dataset.motion = reduce ? 'reduce' : ''; }, [reduce]);
+  const large = useSettings((s) => s.largeText);
+  useEffect(() => { document.documentElement.style.zoom = large ? '1.125' : ''; }, [large]);
   useEffect(() => { window.scrollTo(0, 0); }, [loc.pathname]);
   // P0-01: "/" or Ctrl/⌘ K reaches the search field from any page
   const nav = useNavigate();

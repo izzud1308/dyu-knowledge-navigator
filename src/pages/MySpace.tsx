@@ -23,7 +23,11 @@ export default function MySpace() {
   const withdraw = useSubmissions((s) => s.withdraw);
   const [noteEdit, setNoteEdit] = useState<string | null>(null); const [noteText, setNoteText] = useState('');
   const [todo, setTodo] = useState('');
+  const [editing, setEditing] = useState<'name' | 'due' | null>(null); const [draft, setDraft] = useState('');
   const name = (x: { nameKey?: string; name?: string }) => (x.nameKey ? t(x.nameKey) : x.name || t('me.newName'));
+  // close an open editor when another collection is opened
+  const [openId, setOpenId] = useState<string | undefined>(id);
+  if (openId !== id) { setOpenId(id); setEditing(null); }
   const open = section === 'collections' ? c.collections.find((x) => x.id === id) || c.collections[0] : undefined;
   const nm = (x: any) => (x ? (ui === 'zh' ? x.name_zh : x.name_en) : '');
   const steps = t('me.sub.status').split(/／| \/ /);
@@ -59,10 +63,20 @@ export default function MySpace() {
 
       <section style={{ minWidth: 0 }}>
         {section === 'collections' && (!open ? <div className="nv-empty"><p className="nv-empty__title">{t('me.empty')}</p><Link className="nv-btn nv-btn--primary" to="/search">{t('me.emptyAction')}</Link></div> : (<>
-          <h1 className="display-m" style={{ margin: 0 }}>{name(open)}</h1>
+          {editing === 'name' ? <form className="flex flex-wrap items-center gap-2" onSubmit={(e) => { e.preventDefault(); if (draft.trim()) c.rename(open.id, draft.trim()); setEditing(null); }}>
+            <input className="nv-input" style={{ flex: '1 1 260px', maxWidth: 420 }} value={draft} onChange={(e) => setDraft(e.target.value)} aria-label={t('me.name')} autoFocus />
+            <button type="submit" className="nv-btn nv-btn--primary nv-btn--sm">{t('action.save')}</button><button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => setEditing(null)}>{t('action.cancel')}</button></form>
+            : <h1 className="display-m" style={{ margin: 0 }}>{name(open)}</h1>}
+          {editing === 'due' && <form className="flex flex-wrap items-center gap-2" style={{ marginTop: 8 }} onSubmit={(e) => { e.preventDefault(); c.setDue(open.id, draft || null); setEditing(null); }}>
+            <input type="date" className="nv-input" value={draft} onChange={(e) => setDraft(e.target.value)} aria-label={t('me.changeDue')} autoFocus />
+            <button type="submit" className="nv-btn nv-btn--primary nv-btn--sm">{t('action.save')}</button>
+            {open.due && <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => { c.setDue(open.id, null); setEditing(null); }}>{t('me.clearDue')}</button>}
+            <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => setEditing(null)}>{t('action.cancel')}</button></form>}
           <p className="body-s flex flex-wrap items-center gap-3" style={{ margin: '6px 0 16px', color: 'var(--text-secondary)' }}>
             {open.due && <span style={{ color: open.due < today() ? 'var(--rust-700)' : undefined }}><Icon name="Calendar" size={14} /> {t('me.due', { date: open.due })}{open.due < today() ? ` · ${t('me.overdue')}` : ''}</span>}
-            <span>{t('me.items', { n: open.items.length })}</span><span><Icon name="Lock" size={14} /> {t('me.private')}</span></p>
+            {!open.due && <span>{t('me.noDue')}</span>}<span>{t('me.items', { n: open.items.length })}</span><span><Icon name="Lock" size={14} /> {t('me.private')}</span>
+            {!editing && <span className="flex gap-1"><button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => { setDraft(name(open)); setEditing('name'); }}><Icon name="PenLine" />{t('me.edit')}</button>
+              <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => { setDraft(open.due || ''); setEditing('due'); }}><Icon name="Calendar" />{t('me.changeDue')}</button></span>}</p>
           {(open.todos.length > 0 || open.due) && <section className="nv-panel" style={{ padding: 16, marginBottom: 16 }}>
             <p className="title-s" style={{ margin: '0 0 8px' }}>{t('me.todo')} <span className="body-s" style={{ color: 'var(--text-secondary)' }}>{open.todos.filter((x) => x.done).length} / {open.todos.length}</span></p>
             <div style={{ height: 4, background: 'var(--ink-100)', borderRadius: 2, marginBottom: 8 }}><div style={{ height: 4, borderRadius: 2, background: 'var(--action)', width: `${open.todos.length ? (100 * open.todos.filter((x) => x.done).length) / open.todos.length : 0}%` }} /></div>

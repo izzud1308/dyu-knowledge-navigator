@@ -9,6 +9,9 @@ export type Submission = {
   attestations: { original_work: boolean; no_exam_content: boolean; no_personal_data: boolean; agreed_policy_version: string };
   flags: string[]; similar: { chunk: string; rid: string; ref: string; score: number; method: 'semantic' | 'tfidf' }[];
   source: { kind: string; name: string }; createdAt: string; decidedAt?: string; reason?: string; seed?: boolean;
+  // passage vectors computed in this browser after approval (model revision + float32 in base64), so a reload can
+  // search the note by meaning at once instead of waiting for the model to embed it again
+  vectors?: { revision: string; byChunk: Record<string, string> };
 };
 interface SubState {
   items: Submission[]; seeded: boolean;
@@ -16,6 +19,7 @@ interface SubState {
   add: (s: Submission) => void;
   decide: (id: string, status: 'approved' | 'rejected', reason?: string) => void;
   withdraw: (id: string) => void;
+  setVectors: (id: string, v: Submission['vectors']) => void;
   reset: (seeds: Submission[]) => void;
 }
 const store = createJSONStorage(() => { try { localStorage.setItem('__t', '1'); localStorage.removeItem('__t'); return localStorage; } catch { return sessionStorage; } });
@@ -25,5 +29,6 @@ export const useSubmissions = create<SubState>()(persist((set, get) => ({
   add: (s) => set({ items: [s, ...get().items] }),
   decide: (id, status, reason) => set({ items: get().items.map((x) => (x.id === id ? { ...x, status, reason, decidedAt: new Date().toISOString(), meta: { ...x.meta, submission_status: status } } : x)) }),
   withdraw: (id) => set({ items: get().items.filter((x) => x.id !== id) }),
+  setVectors: (id, vectors) => set({ items: get().items.map((x) => (x.id === id ? { ...x, vectors } : x)) }),
   reset: (seeds) => set({ items: seeds, seeded: true }),
 }), { name: 'dyu-nav-submissions', storage: store, version: 1 }));

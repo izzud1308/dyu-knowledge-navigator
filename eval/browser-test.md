@@ -2,21 +2,25 @@
 
 Written by scripts/browser-test.mjs. Chrome 158.0.8127.107, headless, on a 2-CPU linux build machine without a GPU, served by `vite preview` (production build). Timings depend on the machine and the network; they show the sequence, not phone or classroom performance.
 
+## First visit without consent (D-71)
+
+Before consent: status consent, mode 「關鍵字＋概念」, consent card shown: yes, requests to Hugging Face: 0. After 「下載並啟用（約 135 MB）」: ready in 8.9 s.
+
 ## First visit (empty cache)
 
 | Step | Result |
 | --- | --- |
-| Keyword + concept results on screen | 1.0 s after navigation; mode: 語意模型下載中 0% 目前使用關鍵字＋概念 |
-| Model files downloaded and checked | 135.4 MB in 7.6 s (sha256 and size of each file) |
-| Model loaded / warm-up | 4.1 s / 0.4 s (1 thread: no cross-origin isolation on a static host) |
-| List re-ranked once, mode 混合檢索 | 13.7 s after navigation |
+| Keyword + concept results on screen | 0.5 s after navigation; mode: 關鍵字＋概念 |
+| Model files downloaded and checked | 135.4 MB in 6.8 s (sha256 and size of each file) |
+| Model loaded / warm-up | 2.2 s / 0.3 s (1 thread: no cross-origin isolation on a static host) |
+| List re-ranked once, mode 混合檢索 | 10.3 s after navigation |
 | Top rows before → after | R37 3, R31 4, R30 6, R18 10, R34 7 → R37 2, R31 4, R30 6, R34 7, R18 10 |
 | Hosts contacted | localhost:4173, huggingface.co, us.aws.cdn.hf.co |
-| Renderer memory (RSS, page + worker) | 300 MB before the model, 1046 MB after |
+| Renderer memory (RSS, page + worker) | 303 MB before the model, 1157 MB after |
 
 ## Query embedding in the worker
 
-66 test queries, one per call: median 34 ms, 90th percentile 69 ms, max 140 ms. Vectors saved to eval/vectors-browser.json for the τ calibration (eval/browser-calibration.md).
+66 test queries, one per call: median 28 ms, 90th percentile 56 ms, max 108 ms. Vectors saved to eval/vectors-browser.json for the τ calibration (eval/browser-calibration.md).
 
 | Demo query | Mode | Top rows (similarity) | Source excerpts |
 | --- | --- | --- | --- |
@@ -27,11 +31,11 @@ Written by scripts/browser-test.mjs. Chrome 158.0.8127.107, headless, on a 2-CPU
 
 ## Second visit (model from the browser cache)
 
-Results on screen 0.4 s; model ready and list re-ranked 4.6 s after reload (load 3.6 s, warm-up 0.3 s). Requests to Hugging Face during the reload: 0. Renderer memory: 1118 MB.
+Results on screen 0.6 s; model ready and list re-ranked 4.5 s after reload (load 3.0 s, warm-up 0.4 s). Requests to Hugging Face during the reload: 0. Renderer memory: 1155 MB.
 
 ## Phone layout (emulated)
 
-Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings. 390 × 844: horizontal overflow 0 px; first results 2.3 s; a keyword search on the 4× slower main thread took 120 ms; final mode: 混合檢索：語意＋關鍵字. Screenshots: qa/ (not committed).
+Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings. 390 × 844: horizontal overflow 0 px; first results 1.4 s; a keyword search on the 4× slower main thread took 88 ms; final mode: 混合檢索：語意＋關鍵字. Screenshots: qa/ (not committed).
 
 ## Model host blocked
 

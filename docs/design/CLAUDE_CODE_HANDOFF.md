@@ -1,6 +1,6 @@
 # Claude Code Handoff: building the Phase 4 design
 
-Status: Phase 4 · Date: 2026-12-11 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan time (22:00 Bangkok)
+Status: Phase 4 · Date: 2026-12-12 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan time (22:00 Bangkok)
 
 **For:** Claude Code and the team.
 
@@ -16,7 +16,7 @@ Status: Phase 4 · Date: 2026-12-11 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan t
 1. `docs/PROJECT_STATE.md`: decisions, scope, IDs.
 2. `docs/MVP_SCOPE.md`: P0/P1 features and the definition of done.
 3. This file.
-4. `docs/design/DEMO_STRATEGY.md`: which demonstration, why, and what was tested. Keyword + concept mode: tested (§7.5). Hybrid mode: tested in Node on 11 Dec (§7.4), then in the browser build in headless Chrome against a local production build (§7.7). Browser validation is done in headless Chrome and on the deployed site in Chrome; still pending: real phones, Safari and Firefox. **Build status:** every P0 screen and P1 Collections and Insights are built (PROJECT_STATE.md, build status table); work from the repository, not from this handoff's schedule.
+4. `docs/design/DEMO_STRATEGY.md`: which demonstration, why, and what was tested. Keyword + concept mode: tested (§7.5). Hybrid mode: tested in Node on 11 Dec (§7.4), then in the browser build in headless Chrome against a local production build (§7.7). Browser validation is done in headless Chrome and on the deployed site in Chrome; still pending: real phones, Safari and Firefox. **Build status:** every P0 screen and P1 Collections, Insights and Settings are built and checked against UI_SPEC (D-73; PROJECT_STATE.md, build status table); work from the repository, not from this handoff's schedule. Checks: `npm test`, `npm run eval:hybrid`, `npm run test:e2e` (add `-- --hybrid`), `npm run test:routes`, `node scripts/ui-check.mjs`, `node scripts/browser-test.mjs`.
 5. `docs/design/UI_SPEC.md`: read the section for each screen before building it.
 6. `docs/design/DESIGN_SYSTEM.md`: tokens, components, states.
 7. `docs/design/UI_COPY.md`: every visible string, in both languages.
@@ -465,6 +465,7 @@ Screenshots taken during QA go in `qa/`, which is git-ignored and never zipped.
     scripts/calibrate.mjs. Embed one text per call everywhere (q8 vectors depend on their batch). Re-run
     scripts/browser-test.mjs and scripts/calibrate.mjs after any content or model change. If the model cannot be served,
     ship keyword + concept mode: mode.failed, and About's 多語言語意搜尋 row shows 未啟用.
+    `npm run eval:hybrid` (and `npm test`) re-checks the browser result from committed vectors, without the model.
 8c. List a result only if it can show why it matched (concept, curated part, query word, or hybrid sim ≥ τ), and count
     passages with the viewer's match rule. Never show index bigrams as matched words (AI_ARCHITECTURE.md §5.2a).
     Index a record's `description` only; never index `record_note`.

@@ -122,10 +122,12 @@ if (PHASES.includes('cold')) {
     const uniq = [...new Set([...qs, ...extra])];
     const queries = {}; const ms = [];
     for (const q of uniq) { const r = await page.evaluate((x) => window.__navTest.embed(x), q); queries[q] = r.vec; ms.push(r.ms); }
+    // committed, compact: eval/browser-query-vectors.json (float32 in base64); scripts/assemble-vectors.mjs then rebuilds
+    // eval/vectors-browser.json (passages from public/data/vectors.bin) for the harness and the tests
     const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/vectors.meta.json'), 'utf8'));
-    const buf = fs.readFileSync(path.join(ROOT, 'public/data/vectors.bin')); const f = new Float32Array(buf.buffer, buf.byteOffset, buf.byteLength / 4);
-    const passages = Object.fromEntries(meta.ids.map((id, i) => [id, Array.from(f.subarray(i * meta.dims, (i + 1) * meta.dims))]));
-    fs.writeFileSync(path.join(ROOT, 'eval/vectors-browser.json'), JSON.stringify({ model: meta.model, revision: meta.revision, dtype: meta.dtype, dims: meta.dims, source: `passages: scripts/embed.mjs (Node, one per call); queries: the app's worker in Chrome ${result.chrome}`, passages, queries }));
+    const b64 = Object.fromEntries(Object.entries(queries).map(([q, v]) => [q, Buffer.from(Float32Array.from(v).buffer).toString('base64')]));
+    fs.writeFileSync(path.join(ROOT, 'eval/browser-query-vectors.json'), JSON.stringify({ model: meta.model, revision: meta.revision, dtype: meta.dtype, dims: meta.dims, source: `the app's embedding worker in Chrome ${result.chrome}, one query per call, ${result.date.slice(0, 10)}`, note: 'Float32 vectors in base64. Rebuild with scripts/browser-test.mjs (queries phase).', queries: b64 }));
+    execSync('node scripts/assemble-vectors.mjs', { cwd: ROOT });
     ms.sort((a, b) => a - b);
     // one full search per demo query through the real page code
     const demo = {};

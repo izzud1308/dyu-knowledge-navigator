@@ -6,7 +6,7 @@ import * as Menu from '@radix-ui/react-dropdown-menu';
 import { Icon } from '../components/ui/Icon';
 import { useT } from '../i18n/t';
 import { useSettings } from '../store/settings';
-import { useData } from '../data/store';
+import { useData, ensureVectors } from '../data/store';
 import { useModel, embedQuery, modelPct } from '../search/model';
 import { runSearch, type Row, type SearchView, type CoreFilters } from '../search/engine';
 import { RERANK_MS } from '../search/config';
@@ -63,10 +63,10 @@ export default function SearchPage() {
     const lexical = () => runSearch(data, q, persona, null, coreFilters);
     if (useModel.getState().status === 'ready' && data.pv) {
       const timer = setTimeout(() => { if (live) setView(lexical()); }, GRACE_MS);
-      embedQuery(q).then((qv) => {
+      Promise.all([embedQuery(q), ensureVectors()]).then(([qv]) => {
         if (!live || !qv) return;
         clearTimeout(timer);
-        applyHybrid(runSearch(data, q, persona, qv, coreFilters));
+        applyHybrid(runSearch(useData.getState(), q, persona, qv, coreFilters));
       });
       return () => { live = false; clearTimeout(timer); };
     }
@@ -79,7 +79,7 @@ export default function SearchPage() {
   useEffect(() => {
     if (modelStatus !== 'ready' || !view || view.mode !== 'lexical' || !data.pv || viewKey.current !== key) return;
     let live = true;
-    embedQuery(q).then((qv) => { if (live && qv && viewKey.current === key) applyHybrid(runSearch(data, q, persona, qv, coreFilters)); });
+    Promise.all([embedQuery(q), ensureVectors()]).then(([qv]) => { if (live && qv && viewKey.current === key) applyHybrid(runSearch(useData.getState(), q, persona, qv, coreFilters)); });
     return () => { live = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [modelStatus, view?.mode]);
@@ -107,7 +107,10 @@ export default function SearchPage() {
   }, [view]);
 
   const post: Record<PostKey, string[]> = useMemo(() => Object.fromEntries(POST.map((k) => [k, (params.get(k) || '').split(',').filter(Boolean)])) as Record<PostKey, string[]>, [params]);
-  const baseRows = view ? (group === 'passage' ? view.passages : view.rows) : [];
+  const pref = useSettings((s) => s.resultLang);
+  // 結果語言偏好: rows in the preferred language first, in their ranked order; the others follow, nothing is hidden
+  const prefer = (list: Row[]) => (!pref ? list : [...list.filter((r) => r.lang === pref), ...list.filter((r) => r.lang !== pref)]);
+  const baseRows = view ? prefer(group === 'passage' ? view.passages : view.rows) : [];
   const rows = baseRows.filter((r) => POST.every((k) => !post[k].length || post[k].includes(String(rowValue(r, k)))));
   const visible = showAll ? rows : rows.slice(0, 6);
   const anyFilter = POST.some((k) => post[k].length) || params.has('lang') || params.has('sem');

@@ -40,4 +40,14 @@ node harness/verify.mjs eval/results-hybrid.json
 node harness/run.mjs --tag hybrid-approved --with-submissions R38,R35 --only Q22,Q23,Q24 --vectors eval/vectors-with-R38-R35.json --tau 0.86
 ```
 
+## Browser hybrid regression (reproducible from the repository, no model needed)
+
+The Chrome run (DEMO_STRATEGY.md §7.7) is repeatable from two committed files: the passage vectors the app ships (`public/data/vectors.bin`, `vectors.meta.json`) and the 66 query vectors the app's worker made in Chrome, one query per call (`eval/browser-query-vectors.json`, float32 in base64, about 140 KB). `scripts/assemble-vectors.mjs` joins them into `eval/vectors-browser.json` (ignored by git and left out of the ZIP because it is rebuilt) after checking that both come from the same model and revision.
+
+```
+npm run eval:hybrid
+```
+
+Expected (2026-12-12): 116 / 124 checks at τ = 0.86, 104 / 104 excerpts verbatim, 0 leaks; `npm test` runs the same check. `scripts/browser-test.mjs` rewrites `eval/browser-query-vectors.json` whenever it runs (re-runs on 11 and 12 Dec gave bit-identical vectors). The Node baseline above (117 / 124, `eval/vectors.json`) still needs the model files and `embed.mjs`.
+
 Re-calibrate τ whenever the corpus changes: D-P1–D-P4 must pass and D-N1–D-N8 (English and Chinese) must fail. Chinese questions score 0.03–0.05 higher than English ones. Model files and `eval/vectors*.json` are not part of the ZIP.
