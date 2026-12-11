@@ -34,6 +34,11 @@ function cosineTfIdf(a: string, b: string, idf: (t: string) => number) {
   return nx && ny ? dot / Math.sqrt(nx * ny) : 0;
 }
 
+// Title suggestion: a Markdown page title if there is one; otherwise the longest of the first three lines (a PDF's first
+// line is often a section label such as 「為什麼要做」, and the note's title follows it)
+const suggestTitle = (ex: Extracted) => ex.pages[0]?.title && ex.kind !== 'pdf' ? ex.pages[0].title
+  : (ex.pages[0]?.text.split('\n').slice(0, 3).sort((a, b) => b.length - a.length)[0] || '').slice(0, 60);
+
 export default function ContributePage() {
   const t = useT(); const nav = useNavigate();
   const { step: stepParam = '1' } = useParams();
@@ -61,7 +66,7 @@ export default function ContributePage() {
     try {
       const ex = await extractFile(file);
       const s = suggest(engine, ex.pages, d.courseConcepts);
-      set({ ...empty(), name: dr.name, file: ex, concepts: Object.fromEntries(s.concepts.map((c) => [c.id, 'pencil'])), course: s.courses[0]?.id || null, type: s.type, lang: s.lang, title: ex.pages[0]?.title || '' });
+      set({ ...empty(), name: dr.name, file: ex, concepts: Object.fromEntries(s.concepts.map((c) => [c.id, 'pencil'])), course: s.courses[0]?.id || null, type: s.type, lang: s.lang, title: suggestTitle(ex) });
     } catch (e) { setErr(e instanceof ExtractError ? t(`upload.err.${e.code}`) : String((e as Error).message)); }
     setBusy(false);
   };

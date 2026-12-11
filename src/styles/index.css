@@ -96,3 +96,9 @@ input.nv-radio:checked { border: 5px solid var(--action); }
 .nv-myspace { display: grid; grid-template-columns: 236px minmax(0, 1fr) 300px; gap: var(--space-8); align-items: start; }
 @media (max-width: 1023.98px) { .nv-myspace { grid-template-columns: 200px minmax(0, 1fr); } .nv-myspace__side { grid-column: 1 / -1; } }
 @media (max-width: 767.98px) { .nv-myspace { grid-template-columns: minmax(0, 1fr); } }
+
+/* Route check 11 Dec: the English top bar overflowed at 1280 (longer labels and persona roles). Persona text is
+   truncated, and the quick-search label hides below 1440 (the icon and the / key stay). */
+.nv-persona__name, .nv-persona__role { display: block; max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 1439.98px) { .nv-quicksearch__label { display: none; } }
+@media (max-width: 1359.98px) { .nv-persona__role { display: none; } .nv-topbar .nv-wordmark__en { display: none; } .nv-persona__name { max-width: 120px; } }

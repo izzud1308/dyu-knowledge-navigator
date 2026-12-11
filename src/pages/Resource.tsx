@@ -96,7 +96,7 @@ export default function ResourcePage() {
         </div></div>}
       <div className="nv-container" style={{ padding: '20px var(--space-8) 48px' }}>
         {m.synthetic_banner && <div className="nv-banner" style={{ marginBottom: 20 }}><Icon name="FlaskConical" />
-          <span><strong>{t('viewer.banner.synthetic')}</strong>{course && t('viewer.banner.syntheticDetail', { course: nm(course), source: bannerSource })} <Link to="/about">{t('footer.about')}</Link></span></div>}
+          <span><strong>{t('viewer.banner.synthetic')}</strong>{ui === 'en' ? ' ' : ''}{course && t('viewer.banner.syntheticDetail', { course: nm(course), source: bannerSource })} <Link to="/about">{t('footer.about')}</Link></span></div>}
         <nav className="nv-crumbs" aria-label="breadcrumbs">
           {college && <><Link to={`/explore/${college.id}`}>{nm(college)}</Link><Icon name="ChevronRight" /></>}
           {unit && <><Link to={college ? `/explore/${college.id}/${unit.id}` : '/explore'}>{nm(unit)}</Link>{course && <Icon name="ChevronRight" />}</>}

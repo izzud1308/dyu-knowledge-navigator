@@ -14,7 +14,8 @@ import { ProvenanceBadge } from '../components/common/Badges';
 // Atlas preview: the cross-college path of the main story (statistics → histogram → equalization ← colour models;
 // equalization — frequency filtering ← Fourier analysis). Positions are fixed, like the Concept page (D-47).
 const NODES: [string, number, number][] = [['K-DESCSTAT', 0, 20], ['K-HIST', 170, 20], ['K-HISTEQ', 340, 70], ['K-COLOR', 170, 120], ['K-FREQFILT', 170, 220], ['K-FOURIER', 0, 220]];
-const EDGES: [string, string, boolean][] = [['K-DESCSTAT', 'K-HIST', true], ['K-HIST', 'K-HISTEQ', true], ['K-COLOR', 'K-HISTEQ', true], ['K-HISTEQ', 'K-FREQFILT', false], ['K-FOURIER', 'K-FREQFILT', true]];
+// [from, to, arrow]; K-HIST → K-DESCSTAT is part_of (curated: 直方圖 屬於 敘述統計), the others prerequisite or related
+const EDGES: [string, string, boolean][] = [['K-HIST', 'K-DESCSTAT', true], ['K-HIST', 'K-HISTEQ', true], ['K-COLOR', 'K-HISTEQ', true], ['K-HISTEQ', 'K-FREQFILT', false], ['K-FOURIER', 'K-FREQFILT', true]];
 
 export default function Home() {
   const t = useT(); const nav = useNavigate(); const ui = useSettings((s) => s.ui);
@@ -60,7 +61,8 @@ export default function Home() {
               <defs><marker id="hah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink-700)" /></marker></defs>
               {EDGES.filter(([a, b]) => pos(a) && pos(b)).map(([a, b, arrow]) => { const A = pos(a)!, B = pos(b)!; const lr = B[1] > A[1]; const sameCol = A[1] === B[1];
                 const [x1, y1, x2, y2] = sameCol ? [A[1] + 74, A[2] + (B[2] > A[2] ? 52 : 0), B[1] + 74, B[2] + (B[2] > A[2] ? 0 : 52)] : [lr ? A[1] + 148 : A[1], A[2] + 26, lr ? B[1] : B[1] + 148, B[2] + 26];
-                return <line key={a + b} x1={x1} y1={y1} x2={x2} y2={y2} className="nv-edge nv-edge--ink" markerEnd={arrow ? 'url(#hah)' : undefined} strokeDasharray={arrow ? undefined : '2 4'} />; })}
+                return <g key={a + b}><line x1={x1} y1={y1} x2={x2} y2={y2} className="nv-edge nv-edge--ink" markerEnd={arrow ? 'url(#hah)' : undefined} strokeDasharray={arrow ? undefined : '2 4'} />
+                  {a === 'K-HIST' && b === 'K-DESCSTAT' && <text x={(x1 + x2) / 2 - 12} y={y1 - 6} fontSize="12" fill="var(--text-secondary)">{t('graph.partOf')}</text>}</g>; })}
             </svg>
             {nodes.map(([id, x, y]) => <Link key={id} to={`/concept/${id}`} className={`nv-node${id === 'K-HISTEQ' ? ' is-current' : ''}`} style={{ position: 'absolute', left: x, top: y, width: 148, height: 52, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
               <span className="nv-node__zh">{ui === 'zh' ? K[id].label_zh : K[id].label_en}</span><span className="nv-node__en">{ui === 'zh' ? K[id].label_en : K[id].label_zh}</span></Link>)}

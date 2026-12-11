@@ -59,10 +59,10 @@ export default function ConceptPage() {
   if (d.status !== 'ready' || !engine) return <main id="main" className="nv-container" style={{ padding: 32 }}><div className="nv-skel" style={{ height: 300 }} /></main>;
   if (!k) return <main id="main" className="nv-container" style={{ padding: 32 }}><div className="nv-empty"><p className="nv-empty__title">{t('concept.notFound')}</p></div></main>;
 
-  // learning path: follow the first prerequisite back to a root (at most 4 steps), then the concept itself
-  const path: string[] = [];
-  for (let cur = id, i = 0; i < 4; i++) { const p = prereqsOf(cur)[0]; if (!p || path.includes(p)) break; path.unshift(p); cur = p; }
-  path.push(id);
+  // learning path: the longest chain of prerequisites back to a root (at most 4 steps), then the concept itself
+  // a prerequisite's broader topic (part_of) comes before it: 敘述統計 → 直方圖 → 直方圖等化 (the main story's path)
+  const chain = (x: string, seen: string[]): string[] => { if (seen.length >= 4) return []; let best: string[] = []; for (const p of [...prereqsOf(x), ...(x !== id ? parentOf(x) : [])]) { if (seen.includes(p)) continue; const c = [...chain(p, [...seen, p]), p]; if (c.length > best.length) best = c; } return best; };
+  const path: string[] = [...chain(id, [id]), id];
   const level = k.level === 'intermediate' ? 'mid' : k.level === 'advanced' ? 'adv' : 'intro';
   const names = [k.label_zh, k.label_en, ...k.aliases_zh, ...k.aliases_en];
   const resources = d.resourceList.filter((r) => engine.allowedFor(r.meta, persona) && (r.meta.concept_ids || []).includes(id)).map((r) => {
