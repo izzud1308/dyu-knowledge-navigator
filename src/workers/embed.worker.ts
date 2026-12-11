@@ -34,7 +34,8 @@ async function ensureFiles(host: string) {
   };
   for (const f of manifest.files) {
     const url = fileUrl(host, f.path);
-    if (await cache.match(url)) { done += f.size; progress(true); continue; }
+    if (await cache.match(url)) { done += f.size; continue; }
+    if (!downloaded) ctx.postMessage({ type: 'phase', phase: 'download' });
     let res: Response;
     try { res = await fetch(url); } catch (e) { throw new ModelError('network', `${f.path}: ${(e as Error).message}`); }
     if (!res.ok || !res.body) throw new ModelError('http', `${f.path}: HTTP ${res.status}`);
@@ -63,6 +64,7 @@ async function ensureFiles(host: string) {
 async function init({ host, wasmPaths }: InitMsg) {
   try {
     const dl = await ensureFiles(host);
+    ctx.postMessage({ type: 'phase', phase: 'load' });
     env.remoteHost = host;
     // Remote downloads off: every file is in the cache now, and only checked files get there. Transformers.js needs one
     // source enabled, so "local" stays on; it reads the cache first, and the local path (./models/) is never served.

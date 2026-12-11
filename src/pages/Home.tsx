@@ -4,13 +4,15 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Icon } from '../components/ui/Icon';
 import { useT } from '../i18n/t';
 import { useModel, modelPct } from '../search/model';
+import { ConsentCard } from '../components/search/ConsentCard';
+import { SearchMode } from '../components/search/SearchMode';
 
 export default function Home() {
   const t = useT(); const nav = useNavigate();
   const [q, setQ] = useState('');
   const m = useModel();
   const go = (text: string) => nav(`/search?q=${encodeURIComponent(text)}`);
-  const [l1, l2] = t('home.title').split('／');
+  const [l1, l2] = t('home.title').split(/／| \/ /);
   return (
     <main id="main" className="flex-1">
       <section className="nv-container" style={{ padding: 'clamp(40px,8vw,88px) var(--space-8) 48px', maxWidth: 880 }}>
@@ -23,9 +25,10 @@ export default function Home() {
         </form>
         <p className="body-s" style={{ margin: '12px 0 0', color: 'var(--text-secondary)' }}>
           {m.status === 'ready' ? <span className="nv-mode"><span className="nv-mode__dot" />{t('mode.hybridReady')}</span>
-            : m.status === 'loading' || m.status === 'idle' ? <span className="nv-mode nv-mode--loading"><span className="nv-mode__dot" />{t('mode.loading', { pct: modelPct(m) })}<span className="nv-mode__bar"><span style={{ width: `${modelPct(m)}%` }} /></span>{t('mode.loadingHint')}</span>
-            : <span className="nv-mode nv-mode--keyword"><span className="nv-mode__dot" />{t(m.status === 'failed' ? 'mode.failed' : 'mode.off')}</span>}
+            : m.status === 'loading' ? <span className="nv-mode nv-mode--loading"><span className="nv-mode__dot" />{t('mode.loading', { pct: modelPct(m) })}<span className="nv-mode__bar"><span style={{ width: `${modelPct(m)}%` }} /></span>{t('mode.loadingHint')}</span>
+            : <SearchMode listMode={null} />}
         </p>
+        <div style={{ marginTop: 16, maxWidth: 640 }}><ConsentCard /></div>
         <div className="flex flex-wrap items-center gap-2" style={{ marginTop: 28 }}>
           <span className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('home.try')}</span>
           {[1, 2, 3, 4].map((i) => <button key={i} type="button" className="nv-qchip" onClick={() => go(t(`home.try.${i}`))}>{t(`home.try.${i}`)}</button>)}

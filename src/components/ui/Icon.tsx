@@ -1,11 +1,11 @@
 import {
-  ArrowRight, BookMarked, Bookmark, BookOpen, Building2, Calendar, Check, ChevronDown, Copy, EyeOff, FileText, FlaskConical,
+  ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, ChevronUp, Upload, Plus, Square, CheckSquare, Flag, BookMarked, Bookmark, BookOpen, Building2, Calendar, Check, ChevronDown, Copy, EyeOff, FileText, FlaskConical,
   FlaskRound, GraduationCap, Info, Landmark, Languages, Layers, Library, ListChecks, Lock, NotebookPen, PenLine, Plug,
   Presentation, Quote, Search, User, X, Network, RefreshCw, Trash2, type LucideIcon,
 } from 'lucide-react';
 
 const ICONS: Record<string, LucideIcon> = {
-  ArrowRight, BookMarked, Bookmark, BookOpen, Building2, Calendar, Check, ChevronDown, Copy, EyeOff, FileText, FlaskConical,
+  ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, ChevronUp, Upload, Plus, Square, CheckSquare, Flag, BookMarked, Bookmark, BookOpen, Building2, Calendar, Check, ChevronDown, Copy, EyeOff, FileText, FlaskConical,
   FlaskRound, GraduationCap, Info, Landmark, Languages, Layers, Library, ListChecks, Lock, NotebookPen, PenLine, Plug,
   Presentation, Quote, Search, User, X, Network, RefreshCw, Trash2,
 };

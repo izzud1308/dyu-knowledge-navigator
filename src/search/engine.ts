@@ -66,7 +66,7 @@ export function runSearch(d: DataState, q: string, persona: string, qv: Float32A
     q, mode: dense ? 'hybrid' : 'lexical', ms: performance.now() - t0, res, mw,
     concepts: res.u.concepts.map(concept),
     // 同時搜尋: expansion aliases not typed by the user and not already shown as the concept chip's own labels
-    also: mw.aliases.filter((a) => !q.includes(a) && !res.u.concepts.some((id) => [K[id].label_zh, K[id].label_en].includes(a))).slice(0, 6),
+    also: mw.aliases.filter((a) => !q.toLowerCase().includes(a.toLowerCase()) && !res.u.concepts.some((id) => [K[id].label_zh, K[id].label_en].some((l) => l.toLowerCase() === a.toLowerCase()))).slice(0, 6),
     effective: { lang: res.filters.lang || null, semester: res.filters.semester || null }, detected: { lang: res.u.lang, semester: res.u.semester },
     gateOk: res.gateOk, rows, passages,
     counts: { resources: rows.length, passages: rows.reduce((s, r) => s + (r.matching.length || 1), 0) },

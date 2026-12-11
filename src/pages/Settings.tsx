@@ -5,7 +5,7 @@ import { Icon } from '../components/ui/Icon';
 import { useT } from '../i18n/t';
 import { useSettings } from '../store/settings';
 import { useData } from '../data/store';
-import { useModel, modelPct, startModel, clearModelCache } from '../search/model';
+import { useModel, modelPct, clearModelCache, consentAndStart } from '../search/model';
 
 function Row({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) {
   return <div className="flex flex-wrap items-start justify-between gap-4" style={{ padding: '16px 0', borderTop: '1px solid var(--border-hairline)' }}>
@@ -39,18 +39,21 @@ export default function Settings() {
         <section id="semantic" className="nv-panel" style={{ padding: '8px 20px', marginBottom: 20 }}><h2 className="title-m">{sections[2]}</h2>
           <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('set.sem.hint')}</p>
           <div className="nv-panel" role="status" style={{ padding: 16, margin: '8px 0 12px', background: 'var(--bg-subtle)' }}>
-            {m.status === 'ready' && <><p className="title-s" style={{ margin: 0 }}><Icon name="Check" /> {t('set.sem.ready')}</p><p className="body-s" style={{ margin: '4px 0 0', color: 'var(--text-secondary)' }}>{t('set.sem.size')}</p></>}
-            {(m.status === 'loading' || m.status === 'idle') && <><p className="title-s" style={{ margin: 0 }}>{t('set.sem.loading', { pct: modelPct(m) })}</p>
+            {m.status === 'ready' && <><p className="title-s flex items-center gap-1.5" style={{ margin: 0 }}><Icon name="Check" />{t('set.sem.ready')}</p><p className="body-s" style={{ margin: '4px 0 0', color: 'var(--text-secondary)' }}>{t('set.sem.size')}</p></>}
+            {(m.status === 'consent' || m.status === 'idle') && <><p className="body" style={{ margin: 0 }}>{t('set.sem.notEnabled')}</p>
+              <button type="button" className="nv-btn nv-btn--primary nv-btn--sm" style={{ marginTop: 10 }} onClick={consentAndStart}>{t('set.sem.enable')}</button></>}
+            {m.status === 'preparing' && <p className="title-s" style={{ margin: 0 }}>{t('set.sem.preparing')}</p>}
+            {m.status === 'loading' && <><p className="title-s" style={{ margin: 0 }}>{t('set.sem.loading', { pct: modelPct(m) })}</p>
               <span className="nv-mode nv-mode--loading" style={{ marginTop: 8 }}><span className="nv-mode__bar" style={{ width: 240 }}><span style={{ width: `${modelPct(m)}%` }} /></span></span></>}
             {m.status === 'failed' && <p className="body" style={{ margin: 0 }}>{t('set.sem.failed')}</p>}
             {m.status === 'off' && <p className="body" style={{ margin: 0 }}>{t('mode.off')}</p>}
             <div className="flex flex-wrap gap-2" style={{ marginTop: 12 }}>
-              <button type="button" className="nv-btn nv-btn--secondary nv-btn--sm" disabled={busy || s.lexicalOnly || m.status === 'loading'} onClick={async () => { setBusy(true); await clearModelCache(); startModel(); setBusy(false); }}><Icon name="RefreshCw" />{t('set.sem.retry')}</button>
+              <button type="button" className="nv-btn nv-btn--secondary nv-btn--sm" disabled={busy || s.lexicalOnly || m.status === 'loading' || m.status === 'preparing'} onClick={async () => { setBusy(true); await clearModelCache(); consentAndStart(); setBusy(false); }}><Icon name="RefreshCw" />{t('set.sem.retry')}</button>
               <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" disabled={busy} onClick={async () => { setBusy(true); await clearModelCache(); setBusy(false); }}><Icon name="Trash2" />{t('set.sem.clear')}</button>
             </div>
           </div>
           <Row label={t('set.sem.lexicalOnly')} hint={t('set.sem.lexicalHint')}>
-            <Switch.Root className="nv-switch" checked={s.lexicalOnly} onCheckedChange={s.setLexicalOnly} aria-label={t('set.sem.lexicalOnly')}><Switch.Thumb /></Switch.Root></Row>
+            <Switch.Root className={`nv-switch${s.lexicalOnly ? ' is-on' : ''}`} checked={s.lexicalOnly} onCheckedChange={s.setLexicalOnly} aria-label={t('set.sem.lexicalOnly')}><Switch.Thumb /></Switch.Root></Row>
         </section>
         <section id="ai" className="nv-panel" style={{ padding: '8px 20px', marginBottom: 20 }}><h2 className="title-m">{sections[3]}</h2>
           <Row label={t('set.ai.title')} hint={t('set.ai.hint')}><Switch.Root className="nv-switch" checked={false} disabled aria-label={t('set.ai.title')}><Switch.Thumb /></Switch.Root></Row>
@@ -60,7 +63,7 @@ export default function Settings() {
           <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('set.data.hint')}</p>
         </section>
         <section id="a11y" className="nv-panel" style={{ padding: '8px 20px' }}><h2 className="title-m">{sections[5]}</h2>
-          <Row label={t('set.a11y.motion')}><Switch.Root className="nv-switch" checked={s.reduceMotion} onCheckedChange={s.setReduceMotion} aria-label={t('set.a11y.motion')}><Switch.Thumb /></Switch.Root></Row>
+          <Row label={t('set.a11y.motion')}><Switch.Root className={`nv-switch${s.reduceMotion ? ' is-on' : ''}`} checked={s.reduceMotion} onCheckedChange={s.setReduceMotion} aria-label={t('set.a11y.motion')}><Switch.Thumb /></Switch.Root></Row>
         </section>
       </div>
     </main>);

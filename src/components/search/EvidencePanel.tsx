@@ -24,7 +24,7 @@ export function EvidencePanel({ view }: { view: SearchView }) {
     <section className="nv-evidence" aria-labelledby="ev-h">
       <div className="nv-evidence__head"><Icon name="Quote" size={14} /><h2 id="ev-h" className="nv-evidence__title" style={{ margin: 0 }}>{t('evidence.title')}</h2>
         <button className="nv-btn nv-btn--ghost nv-btn--sm" style={{ marginLeft: 'auto' }} type="button" onClick={copy}><Icon name={copied ? 'Check' : 'Copy'} />{copied ? t('toast.citeCopied') : t('evidence.copy')}</button></div>
-      <p className="nv-evidence__note"><Icon name="Info" size={14} />{t(ui === 'en' && allZh ? 'evidence.noteLang' : 'evidence.note', { n: view.evidenceSources.length })}</p>
+      <p className="nv-evidence__note"><Icon name="Info" size={14} />{t((ui === 'en' && allZh ? 'evidence.noteLang' : 'evidence.note') + (view.evidenceSources.length === 1 ? 'One' : ''), { n: view.evidenceSources.length })}</p>
       <div className="nv-evidence__list">
         {view.evidence.map((e, i) => (
           <p key={i} className="nv-evidence__item" style={{ margin: 0 }} lang={e.lang}>{q('', e.lang).slice(0, 1)}<Rich text={e.text} />{q('', e.lang).slice(1)}

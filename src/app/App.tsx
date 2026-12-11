@@ -7,6 +7,8 @@ import Home from '../pages/Home';
 import SearchPage from '../pages/Search';
 import Settings from '../pages/Settings';
 import About from '../pages/About';
+import ResourcePage from '../pages/Resource';
+import { ToastRegion } from '../components/ui/Toast';
 
 function Layout() {
   const t = useT();
@@ -22,6 +24,7 @@ function Layout() {
     <TopBar />
     <Outlet />
     <TabBar />
+    <ToastRegion />
   </div>);
 }
 function NotBuilt() {
@@ -34,6 +37,7 @@ export default function App() {
     <Route path="search" element={<SearchPage />} />
     <Route path="settings" element={<Settings />} />
     <Route path="about" element={<About />} />
+    <Route path="r/:id" element={<ResourcePage />} />
     <Route path="*" element={<NotBuilt />} />
   </Route></Routes></HashRouter>);
 }

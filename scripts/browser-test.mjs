@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
 const BASE = opt('--url', 'http://localhost:4173/');
-const PHASES = opt('--phases', 'cold,queries,warm,mobile,fallback,integrity,off').split(',');
+const PHASES = opt('--phases', 'consent,cold,queries,warm,mobile,fallback,integrity,off').split(',');
 const OUT = path.join(ROOT, opt('--out', 'eval/browser-test.json'));
 const proxy = process.env.PROXY || process.env.HTTPS_PROXY || '';
 const exe = process.env.CHROME || (fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined);
@@ -28,6 +28,7 @@ if (args.includes('--md-only')) { writeMd(JSON.parse(fs.readFileSync(OUT, 'utf8'
 function writeMd(r) {
   const P = r.phases; const s = (ms) => (ms == null ? '—' : `${(ms / 1000).toFixed(1)} s`); const L = [];
   L.push(`# Browser test (${r.date.slice(0, 10)})`, '', `Written by scripts/browser-test.mjs. Chrome ${r.chrome}, headless, on a ${r.machine.cpus}-CPU ${r.machine.platform} build machine without a GPU, served by \`vite preview\` (production build). Timings depend on the machine and the network; they show the sequence, not phone or classroom performance.`, '');
+  if (P.consent) L.push('## First visit without consent (D-71)', '', `Before consent: status ${P.consent.before.status}, mode 「${P.consent.before.mode}」, consent card shown: ${P.consent.before.card > 0 ? 'yes' : 'no'}, requests to Hugging Face: ${P.consent.before.hfResponses}. After 「${zh['sem.consent.accept']}」: ${P.consent.afterAccept.status} in ${s(P.consent.afterAccept.ms)}.`, '');
   if (P.cold) L.push('## First visit (empty cache)', '', '| Step | Result |', '| --- | --- |',
     `| Keyword + concept results on screen | ${s(P.cold.firstResultsMs)} after navigation; mode: ${P.cold.firstMode.replace(/\n/g, ' ')} |`,
     `| Model files downloaded and checked | ${(P.cold.timings?.downloaded / 1e6).toFixed(1)} MB in ${s(P.cold.timings?.downloadMs)} (sha256 and size of each file) |`,
@@ -53,7 +54,9 @@ const rendererRssMB = () => {
   if (process.platform !== 'linux') return null;
   try { return Math.round(execSync("ps -eo rss,args | grep -E 'chrom.*--type=renderer' | grep -v grep | awk '{s+=$1} END {print s}'").toString().trim() / 1024); } catch { return null; }
 };
-async function open(ctxOpts = {}, init) {
+// Most phases start as a user who has already allowed the model download (D-71); the consent phase starts fresh.
+const CONSENTED = () => localStorage.setItem('dyu-nav-settings', JSON.stringify({ state: { ui: 'zh', persona: 'P-CHEN', lexicalOnly: false, reduceMotion: false, semanticConsent: true }, version: 1 }));
+async function open(ctxOpts = {}, init = CONSENTED) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, ...ctxOpts });
   if (init) await ctx.addInitScript(init);
   const page = await ctx.newPage();
@@ -76,6 +79,20 @@ async function waitModel(page, timeoutS = 900) {
     if (Date.now() - t0 > timeoutS * 1000) return { s, ms: Date.now() - t0, samples, timeout: true };
     await page.waitForTimeout(250);
   }
+}
+
+if (PHASES.includes('consent')) {
+  log('consent: first visit without consent (D-71)');
+  const { ctx, page, net } = await open({}, null);
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
+  await page.waitForSelector('.nv-result[data-rid]', { timeout: 30000 });
+  await page.waitForTimeout(4000);
+  const before = { status: (await state(page)).model.status, hfResponses: net.hf, mode: await modeText(page), card: await page.locator('[role=region]').filter({ hasText: zh['sem.consent.title'] }).count() };
+  await page.getByRole('button', { name: zh['sem.consent.accept'] }).click();
+  const w = await waitModel(page);
+  result.phases.consent = { before, afterAccept: { status: w.s.model.status, ms: w.ms, hfResponses: net.hf } };
+  log('consent', JSON.stringify(result.phases.consent));
+  await ctx.close();
 }
 
 if (PHASES.includes('cold')) {
@@ -188,7 +205,7 @@ if (PHASES.includes('integrity')) {
 
 if (PHASES.includes('off')) {
   log('off: 只用關鍵字＋概念 switched on');
-  const { ctx, page, net } = await open({}, () => localStorage.setItem('dyu-nav-settings', JSON.stringify({ state: { ui: 'zh', persona: 'P-CHEN', lexicalOnly: true, reduceMotion: false }, version: 1 })));
+  const { ctx, page, net } = await open({}, () => localStorage.setItem('dyu-nav-settings', JSON.stringify({ state: { ui: 'zh', persona: 'P-CHEN', lexicalOnly: true, reduceMotion: false, semanticConsent: true }, version: 1 })));
   await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
   await page.waitForSelector('.nv-result[data-rid]', { timeout: 30000 });
   await page.waitForTimeout(3000);

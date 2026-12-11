@@ -670,3 +670,48 @@ Screens that are not built yet show this line, so the shell can be walked while 
 | Key | zh-TW | en |
 | --- | --- | --- |
 | dev.notBuilt | 這個畫面還在製作中。 | This screen is still being built. |
+
+## Build additions (D-71)
+
+Strings the build needed that the Phase 4 tables did not have. Same voice rules as §1.
+
+| Key | zh-TW | en |
+| --- | --- | --- |
+| viewer.cite.format (citation built from the record; slide or page in {ref}) | {person}。〈{title}〉，{ref}。{course}（{semester}，示範資料）。大葉知識導航。{license}。 | {person}. "{title}" [{titleEn}], {ref}. {course} ({semester}, demo data). DYU Knowledge Navigator. {license}. |
+| viewer.cite.ref.slide | 投影片 {n} | slide {n} |
+| viewer.cite.ref.page | 第 {n} 頁 | p. {n} |
+| viewer.cite.copied | 已複製引用 | Citation copied |
+| viewer.count.slide | 投影片 {n} 張 | {n} slides |
+| viewer.count.page | 共 {n} 頁 | {n} pages |
+| viewer.internalOnly | 此資源僅限大葉成員閱讀（示範）。登入後可能看得到（模擬）。 | Only DYU members can read this resource (demo). Signing in may show it (simulated). |
+| viewer.field.course | 課程 | Course |
+| viewer.field.unit | 系所 | Department |
+| viewer.field.semester | 學期 | Semester |
+| viewer.field.person | 作者 | Author |
+| viewer.field.type | 類型 | Type |
+| viewer.field.lang | 語言 | Language |
+| viewer.field.license | 授權 | License |
+| viewer.field.access | 存取 | Access |
+| viewer.field.source | 來源 | Source |
+| viewer.field.aiUse | 可送外部 AI | May go to outside AI |
+| viewer.field.ingest | 可建立索引 | May be indexed |
+| viewer.yes / no | 是／否 | Yes / No |
+| viewer.related.none | 還沒有共用概念的其他資源。 | No other resources share a concept yet. |
+| viewer.related.shared | 共用概念：{concepts} | Shared concepts: {concepts} |
+| viewer.matches.none | 這份文件沒有符合「{q}」的段落。 | No passage in this document matches "{q}". |
+| viewer.find.count | {n} 處 | {n} found |
+| viewer.notFound | 找不到這份資源。 | This resource could not be found. |
+| type.slides.unit / page.unit | 投影片／頁 | Slides / Pages |
+| results.passageMore | 顯示另外 {n} 段 | Show {n} more passages |
+| evidence.noteOne | 擷取自 1 份來源的原文，非 AI 生成 | Quoted from 1 source, not AI-generated |
+| evidence.noteLangOne | 擷取自 1 份來源的中文原文，非 AI 生成 | Quoted in Chinese from 1 source, not AI-generated |
+| sem.consent.title | 啟用語意搜尋？ | Turn on semantic search? |
+| sem.consent.body | 語意模型約 135 MB，只下載一次並存在這個瀏覽器；載入後這個分頁約需 1 GB 記憶體。查詢不會離開你的裝置。不啟用也能用關鍵字＋概念搜尋。 | The semantic model is about 135 MB, downloaded once and kept in this browser; once loaded, this tab needs about 1 GB of memory. Your queries never leave your device. Without it, search uses keywords and concepts. |
+| sem.consent.accept | 下載並啟用（約 135 MB） | Download and turn on (about 135 MB) |
+| sem.consent.later | 先不要 | Not now |
+| mode.preparing | 語意模型載入中 | Loading the semantic model |
+| set.sem.preparing | 載入中（已在這個瀏覽器） | Loading (already in this browser) |
+| set.sem.notEnabled | 尚未啟用。啟用後會下載約 135 MB。 | Not turned on. Turning it on downloads about 135 MB. |
+| set.sem.enable | 啟用語意搜尋 | Turn on semantic search |
+| action.saved | 已儲存 | Saved |
+| license.allRights (license badge for ALL-RIGHTS-RESERVED) | 保留所有權利 | All rights reserved |

@@ -16,6 +16,8 @@ interface SettingsState {
   persona: string;
   lexicalOnly: boolean; // Settings → 只用關鍵字＋概念 (also on by default when the browser asks to save data)
   reduceMotion: boolean;
+  semanticConsent: boolean; // the user allowed the first model download (D-71)
+  setSemanticConsent: (v: boolean) => void;
   setUi: (ui: Lang) => void;
   setPersona: (id: string) => void;
   setLexicalOnly: (v: boolean) => void;
@@ -27,7 +29,8 @@ const safeStorage = createJSONStorage(() => {
 });
 
 export const useSettings = create<SettingsState>()(persist((set) => ({
-  ui: 'zh', persona: 'P-CHEN', lexicalOnly: saveData || lowMemory, reduceMotion: false,
+  ui: 'zh', persona: 'P-CHEN', lexicalOnly: saveData || lowMemory, reduceMotion: false, semanticConsent: false,
+  setSemanticConsent: (semanticConsent) => set({ semanticConsent }),
   setUi: (ui) => set({ ui }), setPersona: (persona) => set({ persona }),
   setLexicalOnly: (lexicalOnly) => set({ lexicalOnly }), setReduceMotion: (reduceMotion) => set({ reduceMotion }),
 }), { name: 'dyu-nav-settings', storage: safeStorage, version: 1 }));

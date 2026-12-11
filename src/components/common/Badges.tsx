@@ -15,6 +15,7 @@ export function LicenseBadge({ id }: { id: string }) {
   const t = useT();
   if (id === 'LINK-ONLY') return <span className="nv-badge nv-badge--license">{t('badge.linkOnly')}</span>;
   if (id === 'DYU-INTERNAL') return null; // the access badge already says it
+  if (id === 'ALL-RIGHTS-RESERVED') return <span className="nv-badge nv-badge--license">{t('license.allRights')}</span>;
   return <span className="nv-badge nv-badge--license">{id.startsWith('CC') ? id.replace(/-/g, ' ').replace(/ (\d)/, ' $1').replace('CC0 1.0', 'CC0') : id}</span>;
 }
 export function AccessBadge({ value }: { value: string }) {

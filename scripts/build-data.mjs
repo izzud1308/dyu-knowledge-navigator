@@ -11,7 +11,28 @@ const OUT = path.join(ROOT, 'public/data');
 fs.mkdirSync(OUT, { recursive: true });
 const read = (p) => fs.readFileSync(path.join(C, p), 'utf8');
 const json = (p) => JSON.parse(read(p));
-const parseDir = (d) => fs.readdirSync(path.join(C, d)).filter((f) => f.endsWith('.md')).sort().map((f) => parseResource(read(`${d}/${f}`)));
+// Figures: parseResource drops Markdown images from the indexed text; the viewer still needs them, per unit.
+// Images are copied to public/figures/ (the -960 copy when one exists, for size).
+const FIG = path.join(C, 'figures'); const FIG_OUT = path.join(ROOT, 'public/figures');
+fs.mkdirSync(FIG_OUT, { recursive: true });
+function figuresOf(src) {
+  const out = {}; const re = /<!--\s*(slide|page|section):\s*(\d+)/g; const marks = [...src.matchAll(re)];
+  marks.forEach((m, i) => {
+    const body = src.slice(m.index, i + 1 < marks.length ? marks[i + 1].index : src.length);
+    for (const im of body.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)) {
+      const base = path.basename(im[2]); const small = base.replace(/\.png$/, '-960.png');
+      const file = fs.existsSync(path.join(FIG, small)) ? small : base;
+      if (!fs.existsSync(path.join(FIG, file))) throw new Error(`missing figure ${file}`);
+      fs.copyFileSync(path.join(FIG, file), path.join(FIG_OUT, file));
+      (out[m[2]] ||= []).push({ src: `figures/${file}`, alt: im[1] });
+    }
+  });
+  return out;
+}
+const parseDir = (d) => fs.readdirSync(path.join(C, d)).filter((f) => f.endsWith('.md')).sort().map((f) => {
+  const src = read(`${d}/${f}`); const r = parseResource(src); const figures = figuresOf(src);
+  return Object.keys(figures).length ? { ...r, figures } : r;
+});
 // Every published resource needs these (CLAUDE.md rule 2). Submissions are checked by the review step instead.
 const REQUIRED = ['id', 'provenance', 'license_id', 'access', 'external_ai_ok', 'ingest_allowed'];
 const resources = parseDir('resources');

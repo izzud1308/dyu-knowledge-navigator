@@ -14,6 +14,9 @@ import { SearchMode } from '../components/search/SearchMode';
 import { ResultItem } from '../components/search/ResultItem';
 import { EvidencePanel } from '../components/search/EvidencePanel';
 import { tpl } from '../components/common/tpl';
+import { ConsentCard } from '../components/search/ConsentCard';
+import { TYPE_ICON } from '../components/ui/Icon';
+import { ProvenanceBadge, LicenseBadge, AccessBadge } from '../components/common/Badges';
 
 const POST = ['unit', 'course', 'type', 'prov', 'access'] as const;
 type PostKey = (typeof POST)[number];
@@ -105,6 +108,9 @@ export default function SearchPage() {
   const rows = baseRows.filter((r) => POST.every((k) => !post[k].length || post[k].includes(String(rowValue(r, k)))));
   const visible = showAll ? rows : rows.slice(0, 6);
   const anyFilter = POST.some((k) => post[k].length) || params.has('lang') || params.has('sem');
+  // 「N 份資源，M 段符合」 counts what the filters leave (resources and their matching units)
+  const filteredRes = view ? view.rows.filter((r) => POST.every((k) => !post[k].length || post[k].includes(String(rowValue(r, k))))) : [];
+  const filteredCounts = { resources: filteredRes.length, passages: filteredRes.reduce((s, r) => s + (r.matching.length || 1), 0) };
 
   const setParam = (k: string, v: string | null) => { const p = new URLSearchParams(params); if (v == null) p.delete(k); else p.set(k, v); setParams(p); };
   const submit = (e?: React.FormEvent) => { e?.preventDefault(); const p = new URLSearchParams(); if (draft.trim()) p.set('q', draft.trim()); if (params.get('ui')) p.set('ui', params.get('ui')!); setParams(p); };
@@ -156,11 +162,12 @@ export default function SearchPage() {
         {data.status === 'error' && <div className="nv-banner nv-banner--error" role="alert">{t('state.dataError')}</div>}
         {data.status === 'loading' && <SkeletonList />}
         {view && (modelStatus === 'loading') && view.mode === 'lexical' && <div className="nv-banner nv-banner--info" style={{ marginBottom: 16 }}><Icon name="Info" />{t('state.loading.banner', { pct: modelPct(useModel.getState()) })}</div>}
+        <div style={{ marginBottom: 16 }}><ConsentCard /></div>
         {view && !view.gateOk ? <WeakState view={view} /> : view && (
-          <div className="nv-split">
+          <div className="nv-split nv-split--search">
             <div className="nv-split__main" style={{ maxWidth: 760 }}>
               <div className="flex flex-wrap items-center justify-between gap-3" style={{ marginBottom: 14 }}>
-                <p className="body" aria-live="polite" style={{ margin: 0 }}>{tpl(t('results.count'), { r: <b>{view.counts.resources}</b>, p: <b>{view.counts.passages}</b> })}</p>
+                <p className="body" aria-live="polite" style={{ margin: 0 }}>{tpl(t('results.count'), { r: <b>{filteredCounts.resources}</b>, p: <b>{filteredCounts.passages}</b> })}</p>
                 <span className="nv-seg" role="group">
                   <button type="button" className={`nv-seg__opt${group === 'resource' ? ' is-active' : ''}`} aria-pressed={group === 'resource'} onClick={() => setParam('view', null)}>{t('results.group.resource')}</button>
                   <button type="button" className={`nv-seg__opt${group === 'passage' ? ' is-active' : ''}`} aria-pressed={group === 'passage'} onClick={() => setParam('view', 'passage')}>{t('results.group.passage')}</button>
@@ -173,7 +180,7 @@ export default function SearchPage() {
                   {visible.map((r, i) => <ResultItem key={r.key} ref={(el) => { if (el) rowRefs.current.set(r.key, el); else rowRefs.current.delete(r.key); }} row={r} q={q} selected={i === selected} pos={i + 1} count={rows.length} onSelect={() => setSelected(i)} />)}
                   {view.stubs.map((m) => <StubRow key={m.id} meta={m} />)}
                 </div>)}
-              {!showAll && rows.length > 6 && <div className="flex justify-center" style={{ marginTop: 14 }}><button className="nv-btn nv-btn--secondary" type="button" onClick={() => setShowAll(true)}>{t('results.more', { n: rows.length - 6 })}</button></div>}
+              {!showAll && rows.length > 6 && <div className="flex justify-center" style={{ marginTop: 14 }}><button className="nv-btn nv-btn--secondary" type="button" onClick={() => setShowAll(true)}>{t(group === 'passage' ? 'results.passageMore' : 'results.more', { n: rows.length - 6 })}</button></div>}
             </div>
             <aside className="nv-split__side" style={{ maxWidth: 400 }}>
               {view.evidence.length > 0 && <EvidencePanel view={view} />}
@@ -293,8 +300,9 @@ function Browse() {
     <p className="body" style={{ margin: '0 0 14px' }}>{t('results.browseCount', { r: list.length })}</p>
     <div className="nv-results">{list.map((r) => (
       <article key={r.meta.id} className="nv-result">
-        <div className="nv-result__head"><span className="nv-result__type"><Icon name="FileText" /></span><Link className="nv-result__title" to={`/r/${r.meta.id}`} lang="zh-Hant">{r.meta.title_zh || r.meta.title_en}</Link></div>
-        <div className="nv-result__body"><div className="nv-meta">{r.meta.semester && <span className="nv-meta__item"><Icon name="Calendar" />{r.meta.semester}</span>}<span className="nv-meta__item">{ui === 'zh' ? d.engine!.meta.courseById[r.meta.course_id]?.name_zh : d.engine!.meta.courseById[r.meta.course_id]?.name_en}</span></div></div>
+        <div className="nv-result__head"><span className="nv-result__type"><Icon name={TYPE_ICON[r.meta.type] || 'FileText'} /></span><Link className="nv-result__title" to={`/r/${r.meta.id}`} lang="zh-Hant">{r.meta.title_zh || r.meta.title_en}</Link></div>
+        <div className="nv-result__body"><div className="nv-meta">{r.meta.semester && <span className="nv-meta__item"><Icon name="Calendar" />{r.meta.semester}</span>}{d.engine!.meta.courseById[r.meta.course_id] && <span className="nv-meta__item"><Icon name="GraduationCap" />{ui === 'zh' ? d.engine!.meta.courseById[r.meta.course_id]?.name_zh : d.engine!.meta.courseById[r.meta.course_id]?.name_en}</span>}</div>
+          <div className="nv-result__foot"><ProvenanceBadge value={r.meta.provenance} /><LicenseBadge id={r.meta.license_id} /><AccessBadge value={r.meta.access} /></div></div>
       </article>))}</div>
   </div>);
 }

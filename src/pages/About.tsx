@@ -1,5 +1,6 @@
 // About this demo (UI_SPEC.md §13): what is real and what is simulated. The semantic row follows the model's real state.
 import { Link } from 'react-router-dom';
+import { Icon } from '../components/ui/Icon';
 import { useT } from '../i18n/t';
 import { useModel } from '../search/model';
 
@@ -10,7 +11,7 @@ export default function About() {
     <main id="main" className="nv-container" style={{ padding: '40px var(--space-8) 64px', maxWidth: 880 }}>
       <h1 className="display-l" style={{ margin: 0 }}>{t('about.title')}</h1>
       <p className="body-l" style={{ margin: '16px 0' }}>{t('about.lead')}</p>
-      <div className="nv-banner nv-banner--info" style={{ marginBottom: 28 }}>{t('about.amber')}</div>
+      <div className="nv-banner" style={{ marginBottom: 28 }}><Icon name="FlaskConical" />{t('about.amber')}</div>
       <h2 className="title-l">{t('about.table')}</h2>
       <div className="nv-panel" style={{ overflowX: 'auto' }}><table className="nv-table" style={{ width: '100%' }}>
         <thead><tr><th>{t('about.col.feature')}</th><th>{t('about.col.status')}</th><th>{t('about.col.how')}</th></tr></thead>
