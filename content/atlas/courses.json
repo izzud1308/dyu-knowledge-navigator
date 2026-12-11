@@ -1,0 +1,205 @@
+[
+ {
+  "id": "EE-ELEC1",
+  "unit_id": "U-EE",
+  "name_zh": "電子學(一)",
+  "name_en": "Electronics I",
+  "year_level": null
+ },
+ {
+  "id": "EE-ELEC2",
+  "unit_id": "U-EE",
+  "name_zh": "電子學(二)",
+  "name_en": "Electronics II",
+  "year_level": null
+ },
+ {
+  "id": "EE-CIRC",
+  "unit_id": "U-EE",
+  "name_zh": "電路學",
+  "name_en": "Circuit Theory",
+  "year_level": null
+ },
+ {
+  "id": "EE-EM",
+  "unit_id": "U-EE",
+  "name_zh": "電磁學",
+  "name_en": "Electromagnetics",
+  "year_level": null
+ },
+ {
+  "id": "EE-ELAB",
+  "unit_id": "U-EE",
+  "name_zh": "電子電路學實驗",
+  "name_en": "Electronic Circuits Laboratory",
+  "year_level": null
+ },
+ {
+  "id": "EE-SEMIPROC",
+  "unit_id": "U-EE",
+  "name_zh": "半導體製程與量測技術",
+  "name_en": "Semiconductor Process and Measurement Technology",
+  "year_level": null
+ },
+ {
+  "id": "EE-SSE",
+  "unit_id": "U-EE",
+  "name_zh": "固態電子學",
+  "name_en": "Solid-State Electronics",
+  "year_level": null
+ },
+ {
+  "id": "EE-SEMIPHYS",
+  "unit_id": "U-EE",
+  "name_zh": "半導體物理",
+  "name_en": "Semiconductor Physics",
+  "year_level": null
+ },
+ {
+  "id": "SEMI-BASICEE",
+  "unit_id": "U-SEMI",
+  "name_zh": "基本電學",
+  "name_en": "Basic Electricity",
+  "year_level": 1
+ },
+ {
+  "id": "SEMI-MSE",
+  "unit_id": "U-SEMI",
+  "name_zh": "材料科學與工程導論",
+  "name_en": "Introduction to Materials Science and Engineering",
+  "year_level": 1
+ },
+ {
+  "id": "SEMI-ELEC",
+  "unit_id": "U-SEMI",
+  "name_zh": "電子學",
+  "name_en": "Electronics",
+  "year_level": 2
+ },
+ {
+  "id": "SEMI-EMATH",
+  "unit_id": "U-SEMI",
+  "name_zh": "工程數學",
+  "name_en": "Engineering Mathematics",
+  "year_level": 2
+ },
+ {
+  "id": "SEMI-TFE",
+  "unit_id": "U-SEMI",
+  "name_zh": "薄膜工程與實務",
+  "name_en": "Thin Film Engineering and Practice",
+  "year_level": 2
+ },
+ {
+  "id": "SEMI-PKG",
+  "unit_id": "U-SEMI",
+  "name_zh": "半導體封測技術與實務",
+  "name_en": "Semiconductor Packaging and Testing",
+  "year_level": 2
+ },
+ {
+  "id": "SEMI-DEVPHY",
+  "unit_id": "U-SEMI",
+  "name_zh": "半導體元件物理",
+  "name_en": "Semiconductor Device Physics",
+  "year_level": 2
+ },
+ {
+  "id": "SEMI-EQUIP",
+  "unit_id": "U-SEMI",
+  "name_zh": "半導體設備系統實務",
+  "name_en": "Semiconductor Equipment Systems Practice",
+  "year_level": 3
+ },
+ {
+  "id": "SEMI-PROC",
+  "unit_id": "U-SEMI",
+  "name_zh": "半導體製程技術",
+  "name_en": "Semiconductor Process Technology",
+  "year_level": null
+ },
+ {
+  "id": "SEMI-VAC",
+  "unit_id": "U-SEMI",
+  "name_zh": "半導體設備真空系統實務",
+  "name_en": "Semiconductor Equipment Vacuum Systems Practice",
+  "year_level": null
+ },
+ {
+  "id": "AIM-ACC1",
+  "unit_id": "U-AIM",
+  "name_zh": "初級會計(一)",
+  "name_en": "Elementary Accounting I",
+  "year_level": 1
+ },
+ {
+  "id": "AIM-ACC2",
+  "unit_id": "U-AIM",
+  "name_zh": "初級會計(二)",
+  "name_en": "Elementary Accounting II",
+  "year_level": 1
+ },
+ {
+  "id": "AIM-IACC1",
+  "unit_id": "U-AIM",
+  "name_zh": "中級會計(一)",
+  "name_en": "Intermediate Accounting I",
+  "year_level": 2
+ },
+ {
+  "id": "AIM-STAT1",
+  "unit_id": "U-AIM",
+  "name_zh": "統計學(一)",
+  "name_en": "Statistics I",
+  "year_level": 2
+ },
+ {
+  "id": "AIM-AIS",
+  "unit_id": "U-AIM",
+  "name_zh": "會計資訊系統",
+  "name_en": "Accounting Information Systems",
+  "year_level": 2
+ },
+ {
+  "id": "AIM-AIPY",
+  "unit_id": "U-AIM",
+  "name_zh": "人工智慧與Python",
+  "name_en": "Artificial Intelligence and Python",
+  "year_level": 2
+ },
+ {
+  "id": "MDC-COLOR",
+  "unit_id": "U-MDC",
+  "name_zh": "色彩學",
+  "name_en": "Color Theory",
+  "year_level": null
+ },
+ {
+  "id": "MDC-DIP",
+  "unit_id": "U-MDC",
+  "name_zh": "數位影像處理",
+  "name_en": "Digital Image Processing",
+  "year_level": null
+ },
+ {
+  "id": "AIID-GENAI",
+  "unit_id": "U-AIID",
+  "name_zh": "生成式AI原理與應用",
+  "name_en": "Generative AI: Principles and Applications",
+  "year_level": null
+ },
+ {
+  "id": "AIID-UIUX",
+  "unit_id": "U-AIID",
+  "name_zh": "AI UI/UX設計",
+  "name_en": "AI UI/UX Design",
+  "year_level": null
+ },
+ {
+  "id": "GEC-UNI2",
+  "unit_id": "U-GEC",
+  "name_zh": "大學入門(二)",
+  "name_en": "Introduction to University II",
+  "year_level": null
+ }
+]

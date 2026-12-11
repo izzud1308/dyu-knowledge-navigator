@@ -1,0 +1,10748 @@
+[
+ {
+  "id": "Q01",
+  "query": "Find notes and lecture slides explaining MOSFET threshold voltage with mathematical derivations.",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-VT",
+    "K-MOSFET"
+   ],
+   "types": [
+    "slides",
+    "note"
+   ],
+   "derivation": true,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.19,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R03",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "mosfet",
+      "voltage",
+      "threshold"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "type",
+      "derivation"
+     ]
+    },
+    "score": 74.327
+   },
+   {
+    "rank": 2,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 14,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "mosfet",
+      "voltage",
+      "threshold"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "type",
+      "derivation"
+     ]
+    },
+    "score": 64.272
+   },
+   {
+    "rank": 3,
+    "rid": "R04",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "mosfet",
+      "threshold",
+      "voltage"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "derivation"
+     ]
+    },
+    "score": 61.079
+   },
+   {
+    "rank": 4,
+    "rid": "R13",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "mosfet",
+      "voltage",
+      "threshold"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 57.746
+   },
+   {
+    "rank": 5,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "mosfet",
+      "voltage",
+      "threshold"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 54.301
+   },
+   {
+    "rank": 6,
+    "rid": "R22",
+    "unit": "page",
+    "number": 2,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "voltage",
+      "mosfet",
+      "threshold"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "type",
+      "derivation"
+     ]
+    },
+    "score": 40.417
+   },
+   {
+    "rank": 7,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "mosfet"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 32.533
+   },
+   {
+    "rank": 8,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "voltage",
+      "threshold"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 25.74
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R03-p01",
+    "score": 74.327
+   },
+   {
+    "rank": 2,
+    "chunk": "R01-s14",
+    "score": 64.272
+   },
+   {
+    "rank": 3,
+    "chunk": "R01-s01",
+    "score": 63.912
+   },
+   {
+    "rank": 4,
+    "chunk": "R04-p01",
+    "score": 61.079
+   },
+   {
+    "rank": 5,
+    "chunk": "R13-p01",
+    "score": 57.746
+   },
+   {
+    "rank": 6,
+    "chunk": "R15-p04",
+    "score": 54.301
+   },
+   {
+    "rank": 7,
+    "chunk": "R15-p01",
+    "score": 52.89
+   },
+   {
+    "rank": 8,
+    "chunk": "R03-p04",
+    "score": 42.044
+   },
+   {
+    "rank": 9,
+    "chunk": "R22-p02",
+    "score": 40.417
+   },
+   {
+    "rank": 10,
+    "chunk": "R22-p01",
+    "score": 38.196
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R01",
+    "ref": "slide 1",
+    "text": "理解 MOS 電容在不同閘極電壓下的三種狀態，推導 MOSFET 的臨界電壓（threshold voltage，亦稱閾值電壓），並說明基體效應。",
+    "score": 14.59327038830351,
+    "chunk": "R01-s01",
+    "matched": [
+     "mosfet",
+     "threshold",
+     "voltage",
+     "推導",
+     "臨界電壓",
+     "Threshold voltage",
+     "閾值電壓",
+     "threshold voltage",
+     "MOSFET"
+    ]
+   },
+   {
+    "rid": "R04",
+    "ref": "page 1",
+    "text": "Explain in one sentence why the threshold voltage rises with source-to-body bias.",
+    "score": 6.787052240413722,
+    "chunk": "R04-p01",
+    "matched": [
+     "threshold",
+     "voltage",
+     "Threshold voltage",
+     "threshold voltage"
+    ]
+   },
+   {
+    "rid": "R13",
+    "ref": "page 1",
+    "text": "量測 n 通道 MOSFET 的輸出特性與轉移特性曲線，並從量測資料萃取臨界電壓。",
+    "score": 4.973285598009124,
+    "chunk": "R13-p01",
+    "matched": [
+     "mosfet",
+     "臨界電壓",
+     "MOSFET"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 14",
+    "text": "MOS 電容依閘極電壓經歷累積、空乏與反轉；MOSFET 的臨界電壓由平帶電壓、$2\\phi_F$ 與空乏電荷項組成；基體效應讓臨界電壓隨 $V_{SB}$ 上升。",
+    "score": 4.973285598009124,
+    "chunk": "R01-s14",
+    "matched": [
+     "mosfet",
+     "臨界電壓",
+     "MOSFET"
+    ]
+   }
+  ],
+  "stubs": [
+   "R14"
+  ],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R01 in top 3 (rank 2)"
+   },
+   {
+    "ok": false,
+    "note": "R01 best passage in 8/9/10 (got 14)"
+   },
+   {
+    "ok": true,
+    "note": "R03 in top 3 (rank 1)"
+   },
+   {
+    "ok": false,
+    "note": "R22 in top 5 (rank 6)"
+   },
+   {
+    "ok": true,
+    "note": "R26 not in top 10 (rank Infinity)"
+   }
+  ]
+ },
+ {
+  "id": "Q02",
+  "query": "Find materials related to semiconductor doping.",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-DOPING"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "semiconductor",
+      "doping"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 30.276
+   },
+   {
+    "rank": 2,
+    "rid": "R21",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "semiconductor",
+      "doping"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 29.517
+   },
+   {
+    "rank": 3,
+    "rid": "R17",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "semiconductor",
+      "doping"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.95
+   },
+   {
+    "rank": 4,
+    "rid": "R36",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "semiconductor",
+      "doping"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.899
+   },
+   {
+    "rank": 5,
+    "rid": "R07",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "doping"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 24.875
+   },
+   {
+    "rank": 6,
+    "rid": "R22",
+    "unit": "page",
+    "number": 1,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "semiconductor",
+      "doping"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 23.319
+   },
+   {
+    "rank": 7,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 8,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 8,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "doping"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 21.91
+   },
+   {
+    "rank": 8,
+    "rid": "R04",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "doping"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 21.304
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R06-s03",
+    "score": 30.276
+   },
+   {
+    "rank": 2,
+    "chunk": "R06-s04",
+    "score": 30.146
+   },
+   {
+    "rank": 3,
+    "chunk": "R21-p01",
+    "score": 29.517
+   },
+   {
+    "rank": 4,
+    "chunk": "R17-record",
+    "score": 27.95
+   },
+   {
+    "rank": 5,
+    "chunk": "R36-record",
+    "score": 27.899
+   },
+   {
+    "rank": 6,
+    "chunk": "R07-p02",
+    "score": 24.875
+   },
+   {
+    "rank": 7,
+    "chunk": "R07-p01",
+    "score": 23.836
+   },
+   {
+    "rank": 8,
+    "chunk": "R22-p01",
+    "score": 23.319
+   },
+   {
+    "rank": 9,
+    "chunk": "R02-s08",
+    "score": 21.91
+   },
+   {
+    "rank": 10,
+    "chunk": "R02-s10",
+    "score": 21.534
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R17",
+    "ref": "record 0",
+    "text": "Commercial textbook on semiconductor physics: energy bands, carrier statistics, doping and pn junctions.",
+    "score": 6.177851567223715,
+    "chunk": "R17-record",
+    "matched": [
+     "semiconductor",
+     "doping",
+     "Doping"
+    ]
+   },
+   {
+    "rid": "R36",
+    "ref": "record 0",
+    "text": "Open textbook section on semiconductors and doping (book licence CC BY 4.0).",
+    "score": 6.177851567223715,
+    "chunk": "R36-record",
+    "matched": [
+     "semiconductor",
+     "doping",
+     "Doping"
+    ]
+   },
+   {
+    "rid": "R06",
+    "ref": "slide 3",
+    "text": "以施體摻雜的矽是 n 型半導體，電子為多數載子。",
+    "score": 2.4165269258063744,
+    "chunk": "R06-s03",
+    "matched": [
+     "摻雜",
+     "施體"
+    ]
+   },
+   {
+    "rid": "R06",
+    "ref": "slide 4",
+    "text": "以受體摻雜的矽是 p 型半導體，電洞為多數載子。",
+    "score": 2.4165269258063744,
+    "chunk": "R06-s04",
+    "matched": [
+     "摻雜",
+     "受體"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R06 in top 3 (rank 1)"
+   },
+   {
+    "ok": false,
+    "note": "R07 in top 3 (rank 5)"
+   }
+  ]
+ },
+ {
+  "id": "Q03",
+  "query": "Find introductory materials about financial accounting.",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-FS"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": true
+  },
+  "gateOk": true,
+  "coverage": 0.58,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R26",
+    "unit": "page",
+    "number": 3,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 6,
+    "why": {
+     "concepts": [
+      "財務報表 (Financial statements)"
+     ],
+     "terms": [
+      "financial",
+      "accounting"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "intro"
+     ]
+    },
+    "score": 83.779
+   },
+   {
+    "rank": 2,
+    "rid": "R27",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "財務報表 (Financial statements)"
+     ],
+     "terms": [
+      "financial",
+      "accounting"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "intro"
+     ]
+    },
+    "score": 75.068
+   },
+   {
+    "rank": 3,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 6,
+    "why": {
+     "concepts": [
+      "財務報表 (Financial statements)"
+     ],
+     "terms": [
+      "financial",
+      "accounting"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "intro"
+     ]
+    },
+    "score": 68.052
+   },
+   {
+    "rank": 4,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 6,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 7.278
+   },
+   {
+    "rank": 5,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": [
+      "intro"
+     ]
+    },
+    "score": 5.205
+   },
+   {
+    "rank": 6,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "intro"
+     ]
+    },
+    "score": 2.77
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R26-p03",
+    "score": 83.779
+   },
+   {
+    "rank": 2,
+    "chunk": "R26-p01",
+    "score": 82.843
+   },
+   {
+    "rank": 3,
+    "chunk": "R27-record",
+    "score": 75.068
+   },
+   {
+    "rank": 4,
+    "chunk": "R23-s01",
+    "score": 68.052
+   },
+   {
+    "rank": 5,
+    "chunk": "R23-s02",
+    "score": 10.745
+   },
+   {
+    "rank": 6,
+    "chunk": "R28-s02",
+    "score": 7.278
+   },
+   {
+    "rank": 7,
+    "chunk": "R28-s06",
+    "score": 6.759
+   },
+   {
+    "rank": 8,
+    "chunk": "R24-p03",
+    "score": 5.205
+   },
+   {
+    "rank": 9,
+    "chunk": "R24-p01",
+    "score": 4.936
+   },
+   {
+    "rank": 10,
+    "chunk": "R25-p01",
+    "score": 2.77
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R26",
+    "ref": "page 1",
+    "text": "Financial accounting records a business's transactions and reports them to people outside the business, such as owners, lenders and regulators.",
+    "score": 9.026009503659736,
+    "chunk": "R26-p01",
+    "matched": [
+     "financial",
+     "accounting",
+     "financial accounting"
+    ]
+   },
+   {
+    "rid": "R27",
+    "ref": "record 0",
+    "text": "Open textbook on introductory financial accounting (book licence CC BY-NC-SA 4.0).",
+    "score": 9.026009503659736,
+    "chunk": "R27-record",
+    "matched": [
+     "financial",
+     "accounting",
+     "financial accounting"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R23 in top 3 (rank 3)"
+   },
+   {
+    "ok": true,
+    "note": "R26 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q04",
+  "query": "Find Chinese-language resources about thin-film deposition",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-TFDEP"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": "zh-Hant",
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "薄膜沉積 (Thin-film deposition)"
+     ],
+     "terms": [
+      "film",
+      "thin",
+      "deposition"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 45.407
+   },
+   {
+    "rank": 2,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "薄膜沉積 (Thin-film deposition)"
+     ],
+     "terms": [
+      "film",
+      "thin",
+      "deposition"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 44.596
+   },
+   {
+    "rank": 3,
+    "rid": "R10",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "deposition"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 10.509
+   },
+   {
+    "rank": 4,
+    "rid": "R03",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.745
+   },
+   {
+    "rank": 5,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 12,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.639
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R20-s11",
+    "score": 45.407
+   },
+   {
+    "rank": 2,
+    "chunk": "R20-s02",
+    "score": 45.074
+   },
+   {
+    "rank": 3,
+    "chunk": "R09-s01",
+    "score": 44.596
+   },
+   {
+    "rank": 4,
+    "chunk": "R09-s04",
+    "score": 44.017
+   },
+   {
+    "rank": 5,
+    "chunk": "R10-p03",
+    "score": 10.509
+   },
+   {
+    "rank": 6,
+    "chunk": "R10-p01",
+    "score": 10.161
+   },
+   {
+    "rank": 7,
+    "chunk": "R03-p02",
+    "score": 1.745
+   },
+   {
+    "rank": 8,
+    "chunk": "R01-s12",
+    "score": 1.639
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R09 in top 3 (rank 2)"
+   },
+   {
+    "ok": true,
+    "note": "R10 in top 5 (rank 3)"
+   },
+   {
+    "ok": true,
+    "note": "all results zh-Hant"
+   }
+  ]
+ },
+ {
+  "id": "Q05",
+  "query": "MOSFET 臨界電壓 推導",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-MOSFET",
+    "K-VT"
+   ],
+   "types": [],
+   "derivation": true,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R03",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "mosfet",
+      "推導",
+      "電壓",
+      "臨界"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "derivation"
+     ]
+    },
+    "score": 71.847
+   },
+   {
+    "rank": 2,
+    "rid": "R04",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "電壓",
+      "mosfet",
+      "臨界",
+      "界電"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "derivation"
+     ]
+    },
+    "score": 62.889
+   },
+   {
+    "rank": 3,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 14,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "電壓",
+      "推導",
+      "臨界",
+      "mosfet"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "derivation"
+     ]
+    },
+    "score": 62.844
+   },
+   {
+    "rank": 4,
+    "rid": "R13",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "mosfet",
+      "電壓",
+      "臨界",
+      "界電"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 59.372
+   },
+   {
+    "rank": 5,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "電壓",
+      "mosfet",
+      "臨界",
+      "界電"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 55.946
+   },
+   {
+    "rank": 6,
+    "rid": "R22",
+    "unit": "page",
+    "number": 2,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "電壓",
+      "臨界",
+      "mosfet",
+      "界電"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "derivation"
+     ]
+    },
+    "score": 38.785
+   },
+   {
+    "rank": 7,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "mosfet"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 32.533
+   },
+   {
+    "rank": 8,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "臨界",
+      "電壓",
+      "界電"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.44
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R03-p01",
+    "score": 71.847
+   },
+   {
+    "rank": 2,
+    "chunk": "R04-p01",
+    "score": 62.889
+   },
+   {
+    "rank": 3,
+    "chunk": "R01-s14",
+    "score": 62.844
+   },
+   {
+    "rank": 4,
+    "chunk": "R01-s01",
+    "score": 61.889
+   },
+   {
+    "rank": 5,
+    "chunk": "R13-p01",
+    "score": 59.372
+   },
+   {
+    "rank": 6,
+    "chunk": "R15-p04",
+    "score": 55.946
+   },
+   {
+    "rank": 7,
+    "chunk": "R15-p01",
+    "score": 54.494
+   },
+   {
+    "rank": 8,
+    "chunk": "R03-p04",
+    "score": 42.716
+   },
+   {
+    "rank": 9,
+    "chunk": "R22-p02",
+    "score": 38.785
+   },
+   {
+    "rank": 10,
+    "chunk": "R13-p04",
+    "score": 36.446
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R01",
+    "ref": "slide 1",
+    "text": "理解 MOS 電容在不同閘極電壓下的三種狀態，推導 MOSFET 的臨界電壓（threshold voltage，亦稱閾值電壓），並說明基體效應。",
+    "score": 15.243140969590268,
+    "chunk": "R01-s01",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "電壓",
+     "推導",
+     "MOSFET",
+     "臨界電壓",
+     "Threshold voltage",
+     "閾值電壓",
+     "threshold voltage"
+    ]
+   },
+   {
+    "rid": "R13",
+    "ref": "page 1",
+    "text": "量測 n 通道 MOSFET 的輸出特性與轉移特性曲線，並從量測資料萃取臨界電壓。",
+    "score": 8.778664131175729,
+    "chunk": "R13-p01",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "電壓",
+     "MOSFET",
+     "臨界電壓"
+    ]
+   },
+   {
+    "rid": "R15",
+    "ref": "page 4",
+    "text": "能說明基體效應如何改變臨界電壓。",
+    "score": 4.974283626578304,
+    "chunk": "R15-p04",
+    "matched": [
+     "臨界",
+     "電壓",
+     "臨界電壓"
+    ]
+   },
+   {
+    "rid": "R04",
+    "ref": "page 1",
+    "text": "An n-channel MOSFET has $V_{T0} = 0.6$ V, $\\gamma = 0.5\\ \\mathrm{V^{1/2}}$ and $2\\phi_F = 0.8$ V.",
+    "score": 3.8043805045974244,
+    "chunk": "R04-p01",
+    "matched": [
+     "mosfet",
+     "MOSFET"
+    ]
+   }
+  ],
+  "stubs": [
+   "R14"
+  ],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R01 in top 3 (rank 3)"
+   },
+   {
+    "ok": true,
+    "note": "R03 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q06",
+  "query": "摻雜 載子濃度",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-DOPING"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "濃度",
+      "摻雜",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 33.35
+   },
+   {
+    "rank": 2,
+    "rid": "R07",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "摻雜",
+      "濃度",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 29.083
+   },
+   {
+    "rank": 3,
+    "rid": "R21",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "摻雜",
+      "濃度",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 28.643
+   },
+   {
+    "rank": 4,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 8,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 7,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "濃度",
+      "摻雜",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 26.215
+   },
+   {
+    "rank": 5,
+    "rid": "R17",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "摻雜",
+      "濃度",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 26.041
+   },
+   {
+    "rank": 6,
+    "rid": "R36",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "摻雜",
+      "濃度",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 25.802
+   },
+   {
+    "rank": 7,
+    "rid": "R04",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "摻雜",
+      "濃度",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 24.878
+   },
+   {
+    "rank": 8,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 5,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 7,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "摻雜",
+      "濃度",
+      "子濃",
+      "載子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 24.254
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R06-s07",
+    "score": 33.35
+   },
+   {
+    "rank": 2,
+    "chunk": "R06-s06",
+    "score": 33.227
+   },
+   {
+    "rank": 3,
+    "chunk": "R07-p02",
+    "score": 29.083
+   },
+   {
+    "rank": 4,
+    "chunk": "R21-p01",
+    "score": 28.643
+   },
+   {
+    "rank": 5,
+    "chunk": "R07-p01",
+    "score": 28.599
+   },
+   {
+    "rank": 6,
+    "chunk": "R02-s08",
+    "score": 26.215
+   },
+   {
+    "rank": 7,
+    "chunk": "R17-record",
+    "score": 26.041
+   },
+   {
+    "rank": 8,
+    "chunk": "R36-record",
+    "score": 25.802
+   },
+   {
+    "rank": 9,
+    "chunk": "R02-s07",
+    "score": 25.361
+   },
+   {
+    "rank": 10,
+    "chunk": "R04-p02",
+    "score": 24.878
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R07",
+    "ref": "page 1",
+    "text": "摻雜濃度越高，費米能階離本質能階越遠。",
+    "score": 5.202471918979553,
+    "chunk": "R07-p01",
+    "matched": [
+     "摻雜",
+     "濃度",
+     "摻雜濃度"
+    ]
+   },
+   {
+    "rid": "R02",
+    "ref": "slide 8",
+    "text": "費米能階的位置總結了載子濃度。",
+    "score": 3.1686976286470188,
+    "chunk": "R02-s08",
+    "matched": [
+     "濃度",
+     "載子濃度"
+    ]
+   },
+   {
+    "rid": "R07",
+    "ref": "page 1",
+    "text": "費米能階和本質能階的距離由載子濃度決定：n 型用 $E_F - E_i = kT\\ln(n/n_i)$，p 型用 $E_i - E_F = kT\\ln(p/n_i)$。",
+    "score": 3.1686976286470188,
+    "chunk": "R07-p01",
+    "matched": [
+     "濃度",
+     "載子濃度"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R06 in top 3 (rank 1)"
+   },
+   {
+    "ok": true,
+    "note": "R07 in top 3 (rank 2)"
+   }
+  ]
+ },
+ {
+  "id": "Q07",
+  "query": "sputtering parameters",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-PVD"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 6,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "terms": [
+      "sputtering"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 38.755
+   },
+   {
+    "rank": 2,
+    "rid": "R21",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "terms": [
+      "sputtering"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 37.559
+   },
+   {
+    "rank": 3,
+    "rid": "R10",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "terms": [
+      "sputtering"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 35.64
+   },
+   {
+    "rank": 4,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.387
+   },
+   {
+    "rank": 5,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.635
+   },
+   {
+    "rank": 6,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 6,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.616
+   },
+   {
+    "rank": 7,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 4,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.568
+   },
+   {
+    "rank": 8,
+    "rid": "R03",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.187
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R09-s06",
+    "score": 38.755
+   },
+   {
+    "rank": 2,
+    "chunk": "R09-s09",
+    "score": 37.997
+   },
+   {
+    "rank": 3,
+    "chunk": "R21-p03",
+    "score": 37.559
+   },
+   {
+    "rank": 4,
+    "chunk": "R10-p03",
+    "score": 35.64
+   },
+   {
+    "rank": 5,
+    "chunk": "R10-p01",
+    "score": 29.436
+   },
+   {
+    "rank": 6,
+    "chunk": "R21-p02",
+    "score": 28.787
+   },
+   {
+    "rank": 7,
+    "chunk": "R20-s11",
+    "score": 5.387
+   },
+   {
+    "rank": 8,
+    "chunk": "R20-s02",
+    "score": 5.006
+   },
+   {
+    "rank": 9,
+    "chunk": "R06-s07",
+    "score": 1.635
+   },
+   {
+    "rank": 10,
+    "chunk": "R06-s06",
+    "score": 1.633
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R10 in top 3 (rank 3)"
+   },
+   {
+    "ok": true,
+    "note": "R09 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q08",
+  "query": "調整分錄 練習",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-ADJ"
+   ],
+   "types": [
+    "exercises"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R26",
+    "unit": "page",
+    "number": 5,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "調整分錄 (Adjusting entries)"
+     ],
+     "terms": [
+      "調整",
+      "整分",
+      "分錄"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 65.164
+   },
+   {
+    "rank": 2,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "調整分錄 (Adjusting entries)"
+     ],
+     "terms": [
+      "整分",
+      "調整",
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 64.499
+   },
+   {
+    "rank": 3,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "調整分錄 (Adjusting entries)"
+     ],
+     "terms": [
+      "調整",
+      "分錄",
+      "整分"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 62.202
+   },
+   {
+    "rank": 4,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 8,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 7.168
+   },
+   {
+    "rank": 5,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.519
+   },
+   {
+    "rank": 6,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.048
+   },
+   {
+    "rank": 7,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 10,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.861
+   },
+   {
+    "rank": 8,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.425
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R26-p05",
+    "score": 65.164
+   },
+   {
+    "rank": 2,
+    "chunk": "R25-p01",
+    "score": 64.499
+   },
+   {
+    "rank": 3,
+    "chunk": "R24-p03",
+    "score": 62.202
+   },
+   {
+    "rank": 4,
+    "chunk": "R24-p04",
+    "score": 57.143
+   },
+   {
+    "rank": 5,
+    "chunk": "R25-p02",
+    "score": 23.473
+   },
+   {
+    "rank": 6,
+    "chunk": "R23-s08",
+    "score": 7.168
+   },
+   {
+    "rank": 7,
+    "chunk": "R23-s09",
+    "score": 7.093
+   },
+   {
+    "rank": 8,
+    "chunk": "R28-s09",
+    "score": 6.519
+   },
+   {
+    "rank": 9,
+    "chunk": "R26-p02",
+    "score": 6.195
+   },
+   {
+    "rank": 10,
+    "chunk": "R29-s02",
+    "score": 6.048
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R24",
+    "ref": "page 3",
+    "text": "期末調整分錄會再用到這兩個科目。",
+    "score": 9.443071393697053,
+    "chunk": "R24-p03",
+    "matched": [
+     "調整",
+     "分錄",
+     "調整分錄",
+     "期末調整"
+    ]
+   },
+   {
+    "rid": "R25",
+    "ref": "page 1",
+    "text": "期末時有些交易已經發生但還沒入帳，或已經入帳但跨越了期間，就要用調整分錄修正。",
+    "score": 7.106620210852165,
+    "chunk": "R25-p01",
+    "matched": [
+     "調整",
+     "分錄",
+     "調整分錄"
+    ]
+   },
+   {
+    "rid": "R24",
+    "ref": "page 4",
+    "text": "分錄記熟以後，下學期的調整分錄會輕鬆很多。",
+    "score": 7.106620210852165,
+    "chunk": "R24-p04",
+    "matched": [
+     "調整",
+     "分錄",
+     "調整分錄"
+    ]
+   },
+   {
+    "rid": "R26",
+    "ref": "page 5",
+    "text": "At the end of each period, adjusting entries move prepaid expenses into expense, record accrued wages and interest, recognize depreciation and convert unearned revenue into revenue once it is earned.",
+    "score": 7.009353548534661,
+    "chunk": "R26-p05",
+    "matched": [
+     "Adjusting entries",
+     "adjusting entries",
+     "prepaid expenses"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R25 in top 3 (rank 2)"
+   },
+   {
+    "ok": true,
+    "note": "R24 in top 5 (rank 3)"
+   },
+   {
+    "ok": true,
+    "note": "R26 in top 5 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q09",
+  "query": "真空腔體 漏氣檢測",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-VACUUM"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R12",
+    "unit": "page",
+    "number": 1,
+    "total": 6,
+    "lang": "zh-Hant",
+    "course": "SEMI-VAC",
+    "college": "COL-ENG",
+    "matches": 6,
+    "why": {
+     "concepts": [
+      "真空系統 (Vacuum systems)"
+     ],
+     "terms": [
+      "真空",
+      "漏氣",
+      "檢測",
+      "氣檢"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 72.373
+   },
+   {
+    "rank": 2,
+    "rid": "R21",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "真空系統 (Vacuum systems)"
+     ],
+     "terms": [
+      "真空",
+      "漏氣",
+      "檢測",
+      "腔體"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 63.446
+   },
+   {
+    "rank": 3,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "真空系統 (Vacuum systems)"
+     ],
+     "terms": [
+      "真空",
+      "腔體",
+      "漏氣",
+      "檢測"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 63.092
+   },
+   {
+    "rank": 4,
+    "rid": "R10",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "真空系統 (Vacuum systems)"
+     ],
+     "terms": [
+      "真空",
+      "腔體",
+      "漏氣",
+      "檢測"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 62.122
+   },
+   {
+    "rank": 5,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.179
+   },
+   {
+    "rank": 6,
+    "rid": "R33",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "AIID-UIUX",
+    "college": "COL-DA",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.047
+   },
+   {
+    "rank": 7,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 1.325
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R12-p01",
+    "score": 72.373
+   },
+   {
+    "rank": 2,
+    "chunk": "R12-p06",
+    "score": 69.23
+   },
+   {
+    "rank": 3,
+    "chunk": "R21-p03",
+    "score": 63.446
+   },
+   {
+    "rank": 4,
+    "chunk": "R09-s11",
+    "score": 63.092
+   },
+   {
+    "rank": 5,
+    "chunk": "R10-p02",
+    "score": 62.122
+   },
+   {
+    "rank": 6,
+    "chunk": "R09-s05",
+    "score": 61.565
+   },
+   {
+    "rank": 7,
+    "chunk": "R10-p01",
+    "score": 56.464
+   },
+   {
+    "rank": 8,
+    "chunk": "R28-s02",
+    "score": 5.179
+   },
+   {
+    "rank": 9,
+    "chunk": "R28-s01",
+    "score": 5.09
+   },
+   {
+    "rank": 10,
+    "chunk": "R33-p01",
+    "score": 2.047
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R12",
+    "ref": "page 1",
+    "text": "認識真空腔體、機械幫浦與渦輪分子幫浦，量測抽氣曲線，並用壓力上升法做漏氣檢測。",
+    "score": 14.159116655497417,
+    "chunk": "R12-p01",
+    "matched": [
+     "真空",
+     "漏氣",
+     "檢測",
+     "抽氣",
+     "漏氣檢測",
+     "真空腔體"
+    ]
+   },
+   {
+    "rid": "R09",
+    "ref": "slide 11",
+    "text": "三種方法都需要穩定的真空系統：腔體壓力、氣體流量與基板溫度都會影響薄膜品質。",
+    "score": 6.4739959235111915,
+    "chunk": "R09-s11",
+    "matched": [
+     "真空",
+     "真空系統",
+     "腔體壓力"
+    ]
+   },
+   {
+    "rid": "R12",
+    "ref": "page 6",
+    "text": "畫出壓力對時間的抽氣曲線（壓力取對數），計算漏氣率，並討論真漏與釋氣的差別。",
+    "score": 4.729305065837677,
+    "chunk": "R12-p06",
+    "matched": [
+     "漏氣",
+     "抽氣"
+    ]
+   },
+   {
+    "rid": "R09",
+    "ref": "slide 5",
+    "text": "在真空腔體中通入氬氣並產生電漿，氬離子撞擊靶材，把靶材原子打出來沉積到基板上。",
+    "score": 4.700506523822062,
+    "chunk": "R09-s05",
+    "matched": [
+     "真空",
+     "真空腔體"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R12 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q10",
+  "query": "Fourier transform exercises",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-FOURIER"
+   ],
+   "types": [
+    "exercises"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R19",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "傅立葉分析 (Fourier analysis)"
+     ],
+     "terms": [
+      "fourier",
+      "transform"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 54.996
+   },
+   {
+    "rank": 2,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 2,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "傅立葉分析 (Fourier analysis)"
+     ],
+     "terms": [
+      "fourier",
+      "transform"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 51.337
+   },
+   {
+    "rank": 3,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "傅立葉分析 (Fourier analysis)"
+     ],
+     "terms": [
+      "fourier",
+      "transform"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 37.588
+   },
+   {
+    "rank": 4,
+    "rid": "R31",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "傅立葉分析 (Fourier analysis)"
+     ],
+     "terms": [
+      "fourier",
+      "transform"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 35.787
+   },
+   {
+    "rank": 5,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 5,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.848
+   },
+   {
+    "rank": 6,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.58
+   },
+   {
+    "rank": 7,
+    "rid": "R15",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.348
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R19-p01",
+    "score": 54.996
+   },
+   {
+    "rank": 2,
+    "chunk": "R19-p02",
+    "score": 54.9
+   },
+   {
+    "rank": 3,
+    "chunk": "R18-s02",
+    "score": 51.337
+   },
+   {
+    "rank": 4,
+    "chunk": "R18-s07",
+    "score": 49.569
+   },
+   {
+    "rank": 5,
+    "chunk": "R37-s11",
+    "score": 37.588
+   },
+   {
+    "rank": 6,
+    "chunk": "R31-p03",
+    "score": 35.787
+   },
+   {
+    "rank": 7,
+    "chunk": "R29-s05",
+    "score": 2.848
+   },
+   {
+    "rank": 8,
+    "chunk": "R29-s10",
+    "score": 2.618
+   },
+   {
+    "rank": 9,
+    "chunk": "R30-s07",
+    "score": 2.58
+   },
+   {
+    "rank": 10,
+    "chunk": "R15-p03",
+    "score": 2.348
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R19 in top 3 (rank 1)"
+   },
+   {
+    "ok": true,
+    "note": "R18 in top 3 (rank 2)"
+   }
+  ]
+ },
+ {
+  "id": "Q11",
+  "query": "histogram equalization",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-HISTEQ"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "equalization",
+      "histogram"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 32.734
+   },
+   {
+    "rank": 2,
+    "rid": "R31",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "histogram",
+      "equalization"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 29.281
+   },
+   {
+    "rank": 3,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 5,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "histogram"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 8.948
+   },
+   {
+    "rank": 4,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 8,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "histogram"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 8.076
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s01",
+    "score": 32.734
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s06",
+    "score": 31.848
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p01",
+    "score": 29.281
+   },
+   {
+    "rank": 4,
+    "chunk": "R31-p04",
+    "score": 26.539
+   },
+   {
+    "rank": 5,
+    "chunk": "R34-s05",
+    "score": 8.948
+   },
+   {
+    "rank": 6,
+    "chunk": "R29-s08",
+    "score": 8.076
+   },
+   {
+    "rank": 7,
+    "chunk": "R29-s10",
+    "score": 7.541
+   },
+   {
+    "rank": 8,
+    "chunk": "R34-s09",
+    "score": 7.27
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R31 in top 3 (rank 2)"
+   }
+  ]
+ },
+ {
+  "id": "Q12",
+  "query": "色彩模型 RGB CMYK",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-COLOR"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "色彩模型 (Color models)"
+     ],
+     "terms": [
+      "色彩",
+      "rgb",
+      "cmyk",
+      "彩模"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 63.151
+   },
+   {
+    "rank": 2,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "色彩模型 (Color models)"
+     ],
+     "terms": [
+      "色彩",
+      "彩模",
+      "rgb",
+      "模型"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 49.853
+   },
+   {
+    "rank": 3,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "色彩模型 (Color models)"
+     ],
+     "terms": [
+      "色彩",
+      "rgb",
+      "彩模",
+      "模型"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 40.322
+   },
+   {
+    "rank": 4,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "模型"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.931
+   },
+   {
+    "rank": 5,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "模型"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.54
+   },
+   {
+    "rank": 6,
+    "rid": "R15",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "模型"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.506
+   },
+   {
+    "rank": 7,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "模型"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.149
+   },
+   {
+    "rank": 8,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.179
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R30-s09",
+    "score": 63.151
+   },
+   {
+    "rank": 2,
+    "chunk": "R30-s05",
+    "score": 62.678
+   },
+   {
+    "rank": 3,
+    "chunk": "R37-s09",
+    "score": 49.853
+   },
+   {
+    "rank": 4,
+    "chunk": "R31-p04",
+    "score": 40.322
+   },
+   {
+    "rank": 5,
+    "chunk": "R32-s06",
+    "score": 5.931
+   },
+   {
+    "rank": 6,
+    "chunk": "R32-s01",
+    "score": 5.807
+   },
+   {
+    "rank": 7,
+    "chunk": "R16-record",
+    "score": 5.54
+   },
+   {
+    "rank": 8,
+    "chunk": "R15-p02",
+    "score": 5.506
+   },
+   {
+    "rank": 9,
+    "chunk": "R15-p01",
+    "score": 5.204
+   },
+   {
+    "rank": 10,
+    "chunk": "R21-p02",
+    "score": 4.149
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R30",
+    "ref": "slide 9",
+    "text": "網頁與 App 使用 RGB（以 HEX 色碼表示）；印刷品使用 CMYK；配色時可以在 HSV 中固定色相、調整彩度與明度，做出協調的色階。",
+    "score": 12.638709851721789,
+    "chunk": "R30-s09",
+    "matched": [
+     "rgb",
+     "cmyk",
+     "色相",
+     "彩度",
+     "明度",
+     "hsv"
+    ]
+   },
+   {
+    "rid": "R30",
+    "ref": "slide 5",
+    "text": "HSV 以色相 H（0–360°）、彩度 S 與明度 V 描述顏色，比較接近人說顏色的方式，例如「比較淡的藍」「暗一點的紅」。",
+    "score": 6.893841737302793,
+    "chunk": "R30-s05",
+    "matched": [
+     "色相",
+     "彩度",
+     "明度",
+     "hsv"
+    ]
+   },
+   {
+    "rid": "R37",
+    "ref": "slide 9",
+    "text": "色彩模型的觀念可以參考「色彩學」課程。",
+    "score": 6.644153105778344,
+    "chunk": "R37-s09",
+    "matched": [
+     "色彩",
+     "模型",
+     "色彩模型"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 4",
+    "text": "彩色照片：轉成 HSV，只對 V 做等化，不要對 RGB 三個通道分別做，顏色會跑掉。",
+    "score": 4.595894491535196,
+    "chunk": "R31-p04",
+    "matched": [
+     "rgb",
+     "hsv"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R30 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q13",
+  "query": "usability heuristics for AI interfaces",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-UXHEUR"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.43,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R33",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "en",
+    "course": "AIID-UIUX",
+    "college": "COL-DA",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "可用性原則 (Usability heuristics)"
+     ],
+     "terms": [
+      "heuristic",
+      "usability",
+      "ai"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 79.885
+   },
+   {
+    "rank": 2,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 8,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "ai"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 7.676
+   },
+   {
+    "rank": 3,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.84
+   },
+   {
+    "rank": 4,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.967
+   },
+   {
+    "rank": 5,
+    "rid": "R27",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "ai"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.657
+   },
+   {
+    "rank": 6,
+    "rid": "R36",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "ai"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.657
+   },
+   {
+    "rank": 7,
+    "rid": "R25",
+    "unit": "page",
+    "number": 2,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.58
+   },
+   {
+    "rank": 8,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 4,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.543
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R33-p03",
+    "score": 79.885
+   },
+   {
+    "rank": 2,
+    "chunk": "R33-p01",
+    "score": 26.507
+   },
+   {
+    "rank": 3,
+    "chunk": "R32-s08",
+    "score": 7.676
+   },
+   {
+    "rank": 4,
+    "chunk": "R32-s01",
+    "score": 7.315
+   },
+   {
+    "rank": 5,
+    "chunk": "R09-s03",
+    "score": 4.84
+   },
+   {
+    "rank": 6,
+    "chunk": "R30-s09",
+    "score": 2.967
+   },
+   {
+    "rank": 7,
+    "chunk": "R27-record",
+    "score": 2.657
+   },
+   {
+    "rank": 8,
+    "chunk": "R36-record",
+    "score": 2.657
+   },
+   {
+    "rank": 9,
+    "chunk": "R25-p02",
+    "score": 2.58
+   },
+   {
+    "rank": 10,
+    "chunk": "R20-s04",
+    "score": 2.543
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R33",
+    "ref": "page 3",
+    "text": "Walk through each screen with the checklist during a heuristic evaluation, note problems with their severity, and test the most serious ones with real users in the next design-thinking cycle.",
+    "score": 7.988316149455342,
+    "chunk": "R33-p03",
+    "matched": [
+     "heuristic",
+     "heuristic evaluation"
+    ]
+   },
+   {
+    "rid": "R33",
+    "ref": "page 1",
+    "text": "A usable AI interface tells people what the system is doing, how sure it is, and how to fix its mistakes.",
+    "score": 7.650020271002141,
+    "chunk": "R33-p01",
+    "matched": [
+     "ai",
+     "interface"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R33 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q14",
+  "query": "python for accounting data",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-PYDATA"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.33,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "Python 資料處理 (Data processing with Python)"
+     ],
+     "terms": [
+      "python",
+      "data"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 46.697
+   },
+   {
+    "rank": 2,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 7.838
+   },
+   {
+    "rank": 3,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "data"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.801
+   },
+   {
+    "rank": 4,
+    "rid": "R27",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.348
+   },
+   {
+    "rank": 5,
+    "rid": "R26",
+    "unit": "page",
+    "number": 1,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.047
+   },
+   {
+    "rank": 6,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.017
+   },
+   {
+    "rank": 7,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.383
+   },
+   {
+    "rank": 8,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "accounting"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.518
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R29-s03",
+    "score": 46.697
+   },
+   {
+    "rank": 2,
+    "chunk": "R29-s01",
+    "score": 45.649
+   },
+   {
+    "rank": 3,
+    "chunk": "R28-s02",
+    "score": 7.838
+   },
+   {
+    "rank": 4,
+    "chunk": "R28-s10",
+    "score": 6.636
+   },
+   {
+    "rank": 5,
+    "chunk": "R34-s03",
+    "score": 5.801
+   },
+   {
+    "rank": 6,
+    "chunk": "R34-s07",
+    "score": 5.708
+   },
+   {
+    "rank": 7,
+    "chunk": "R27-record",
+    "score": 5.348
+   },
+   {
+    "rank": 8,
+    "chunk": "R26-p01",
+    "score": 5.047
+   },
+   {
+    "rank": 9,
+    "chunk": "R26-p02",
+    "score": 4.813
+   },
+   {
+    "rank": 10,
+    "chunk": "R23-s01",
+    "score": 4.017
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R29 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q15",
+  "query": "lithography and etching",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-LITHO",
+    "K-ETCH"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.47,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R21",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "微影 (Photolithography)",
+      "蝕刻 (Etching)"
+     ],
+     "terms": [
+      "etching",
+      "lithography"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 50.742
+   },
+   {
+    "rank": 2,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 12,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "蝕刻 (Etching)",
+      "微影 (Photolithography)"
+     ],
+     "terms": [
+      "etching",
+      "lithography"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 50.556
+   },
+   {
+    "rank": 3,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 7,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.68
+   },
+   {
+    "rank": 4,
+    "rid": "R10",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.652
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R21-p04",
+    "score": 50.742
+   },
+   {
+    "rank": 2,
+    "chunk": "R20-s12",
+    "score": 50.556
+   },
+   {
+    "rank": 3,
+    "chunk": "R20-s10",
+    "score": 50.075
+   },
+   {
+    "rank": 4,
+    "chunk": "R09-s07",
+    "score": 1.68
+   },
+   {
+    "rank": 5,
+    "chunk": "R10-p03",
+    "score": 1.652
+   },
+   {
+    "rank": 6,
+    "chunk": "R09-s05",
+    "score": 1.54
+   },
+   {
+    "rank": 7,
+    "chunk": "R10-p01",
+    "score": 1.324
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R20",
+    "ref": "slide 12",
+    "text": "微影定義圖案，蝕刻轉移圖案；乾蝕刻得到垂直側壁，濕蝕刻便宜但會側向侵蝕。",
+    "score": 7.010712552513174,
+    "chunk": "R20-s12",
+    "matched": [
+     "微影",
+     "蝕刻",
+     "乾蝕刻",
+     "濕蝕刻"
+    ]
+   },
+   {
+    "rid": "R20",
+    "ref": "slide 10",
+    "text": "光阻殘留、蝕刻不足或過度、微粒污染。",
+    "score": 3.7072396182293144,
+    "chunk": "R20-s10",
+    "matched": [
+     "光阻",
+     "蝕刻"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R20 in top 3 (rank 2)"
+   }
+  ]
+ },
+ {
+  "id": "Q16",
+  "query": "energy band and Fermi level explained",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-BAND",
+    "K-FERMI"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 12,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "費米能階 (Fermi level)",
+      "能帶 (Energy band)"
+     ],
+     "terms": [
+      "energy",
+      "fermi",
+      "band",
+      "level"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 52.17
+   },
+   {
+    "rank": 2,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "費米能階 (Fermi level)",
+      "能帶 (Energy band)"
+     ],
+     "terms": [
+      "energy",
+      "band",
+      "fermi",
+      "level"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 50.554
+   },
+   {
+    "rank": 3,
+    "rid": "R21",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "能帶 (Energy band)",
+      "費米能階 (Fermi level)"
+     ],
+     "terms": [
+      "energy",
+      "fermi",
+      "band",
+      "level"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 49.611
+   },
+   {
+    "rank": 4,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 7,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 13,
+    "why": {
+     "concepts": [
+      "能帶 (Energy band)",
+      "費米能階 (Fermi level)"
+     ],
+     "terms": [
+      "band",
+      "energy",
+      "fermi",
+      "level"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 47.304
+   },
+   {
+    "rank": 5,
+    "rid": "R17",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "能帶 (Energy band)"
+     ],
+     "terms": [
+      "energy",
+      "band"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 29.268
+   },
+   {
+    "rank": 6,
+    "rid": "R07",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "費米能階 (Fermi level)"
+     ],
+     "terms": [
+      "fermi",
+      "level"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 25.934
+   },
+   {
+    "rank": 7,
+    "rid": "R04",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "費米能階 (Fermi level)"
+     ],
+     "terms": [
+      "fermi",
+      "level",
+      "band"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 24.316
+   },
+   {
+    "rank": 8,
+    "rid": "R22",
+    "unit": "page",
+    "number": 1,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "費米能階 (Fermi level)"
+     ],
+     "terms": [
+      "fermi",
+      "level",
+      "band"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 23.998
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R02-s12",
+    "score": 52.17
+   },
+   {
+    "rank": 2,
+    "chunk": "R02-s01",
+    "score": 51.095
+   },
+   {
+    "rank": 3,
+    "chunk": "R06-s09",
+    "score": 50.554
+   },
+   {
+    "rank": 4,
+    "chunk": "R21-p01",
+    "score": 49.611
+   },
+   {
+    "rank": 5,
+    "chunk": "R01-s07",
+    "score": 47.304
+   },
+   {
+    "rank": 6,
+    "chunk": "R17-record",
+    "score": 29.268
+   },
+   {
+    "rank": 7,
+    "chunk": "R07-p01",
+    "score": 25.934
+   },
+   {
+    "rank": 8,
+    "chunk": "R07-p02",
+    "score": 25.806
+   },
+   {
+    "rank": 9,
+    "chunk": "R06-s10",
+    "score": 24.849
+   },
+   {
+    "rank": 10,
+    "chunk": "R04-p02",
+    "score": 24.316
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R17",
+    "ref": "record 0",
+    "text": "Commercial textbook on semiconductor physics: energy bands, carrier statistics, doping and pn junctions.",
+    "score": 7.565768482825119,
+    "chunk": "R17-record",
+    "matched": [
+     "energy",
+     "band",
+     "Energy band",
+     "energy band"
+    ]
+   },
+   {
+    "rid": "R06",
+    "ref": "slide 9",
+    "text": "n 型的費米能階靠近導帶，p 型的費米能階靠近價帶，摻雜濃度越高越靠近。",
+    "score": 4.282667878145161,
+    "chunk": "R06-s09",
+    "matched": [
+     "導帶",
+     "價帶",
+     "費米能階"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 7",
+    "text": "表面附近能帶向下彎曲，本質能階 $E_i$ 降到費米能階 $E_F$ 之下，彎曲量為表面電位 $\\psi_s$。",
+    "score": 3.986172735376693,
+    "chunk": "R01-s07",
+    "matched": [
+     "能帶",
+     "費米能階",
+     "本質能階"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R02 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q17",
+  "query": "V_T body effect",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-BODY",
+    "K-VT"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.33,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R04",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "body",
+      "effect",
+      "v_t"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 59.646
+   },
+   {
+    "rank": 2,
+    "rid": "R03",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "body",
+      "effect",
+      "v_t"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 57.754
+   },
+   {
+    "rank": 3,
+    "rid": "R22",
+    "unit": "page",
+    "number": 2,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)",
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "body",
+      "effect",
+      "v_t"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 52.083
+   },
+   {
+    "rank": 4,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 11,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "body",
+      "effect",
+      "v_t"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 49.929
+   },
+   {
+    "rank": 5,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "effect",
+      "body"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 49.224
+   },
+   {
+    "rank": 6,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "body",
+      "effect"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 42.107
+   },
+   {
+    "rank": 7,
+    "rid": "R13",
+    "unit": "page",
+    "number": 4,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "臨界電壓 (Threshold voltage)"
+     ],
+     "terms": [
+      "v_t"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.496
+   },
+   {
+    "rank": 8,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "effect"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.48
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R04-p03",
+    "score": 59.646
+   },
+   {
+    "rank": 2,
+    "chunk": "R03-p04",
+    "score": 57.754
+   },
+   {
+    "rank": 3,
+    "chunk": "R03-p02",
+    "score": 56.032
+   },
+   {
+    "rank": 4,
+    "chunk": "R04-p01",
+    "score": 54.305
+   },
+   {
+    "rank": 5,
+    "chunk": "R22-p02",
+    "score": 52.083
+   },
+   {
+    "rank": 6,
+    "chunk": "R01-s11",
+    "score": 49.929
+   },
+   {
+    "rank": 7,
+    "chunk": "R15-p04",
+    "score": 49.224
+   },
+   {
+    "rank": 8,
+    "chunk": "R01-s01",
+    "score": 49.16
+   },
+   {
+    "rank": 9,
+    "chunk": "R15-p01",
+    "score": 48.282
+   },
+   {
+    "rank": 10,
+    "chunk": "R21-p02",
+    "score": 42.107
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R22",
+    "ref": "page 2",
+    "text": "With a source-to-body bias, add the body-effect term $\\gamma(\\sqrt{2\\phi_F + V_{SB}} - \\sqrt{2\\phi_F})$.",
+    "score": 8.98318643496028,
+    "chunk": "R22-p02",
+    "matched": [
+     "body",
+     "effect",
+     "Body effect",
+     "body effect"
+    ]
+   },
+   {
+    "rid": "R04",
+    "ref": "page 1",
+    "text": "Explain in one sentence why the threshold voltage rises with source-to-body bias.",
+    "score": 5.595203166909034,
+    "chunk": "R04-p01",
+    "matched": [
+     "body",
+     "Threshold voltage",
+     "threshold voltage"
+    ]
+   },
+   {
+    "rid": "R03",
+    "ref": "page 2",
+    "text": "電路題通常直接給 $V_T$，但遇到基體效應或製程題時就要知道 $V_T$ 從哪裡來。",
+    "score": 4.497503451780353,
+    "chunk": "R03-p02",
+    "matched": [
+     "v_t",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 11",
+    "text": "源極與基體之間有反向偏壓 $V_{SB}$ 時，空乏電荷增加，臨界電壓上升：$V_T = V_{T0} + \\gamma\\left(\\sqrt{2\\phi_F + V_{SB}} - \\sqrt{2\\phi_F}\\right)$，$\\gamma = \\frac{\\sqrt{2q\\varepsilon_s N_A}}{C_{ox}}$。",
+    "score": 3.8929191455029235,
+    "chunk": "R01-s11",
+    "matched": [
+     "v_t",
+     "臨界電壓"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R03 in top 3 (rank 2)"
+   },
+   {
+    "ok": true,
+    "note": "R04 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q18",
+  "query": "doping slides",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-DOPING"
+   ],
+   "types": [
+    "slides"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": "113-2",
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "摻雜 (Doping)"
+     ],
+     "terms": [
+      "doping"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 30.419
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R06-s07",
+    "score": 30.419
+   },
+   {
+    "rank": 2,
+    "chunk": "R06-s06",
+    "score": 30.309
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R06 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q19a",
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [
+    "slides"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R15",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.507
+   },
+   {
+    "rank": 2,
+    "rid": "R07",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.392
+   },
+   {
+    "rank": 3,
+    "rid": "R03",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.015
+   },
+   {
+    "rank": 4,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 5,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 8,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.482
+   },
+   {
+    "rank": 5,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.149
+   },
+   {
+    "rank": 6,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 6,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.085
+   },
+   {
+    "rank": 7,
+    "rid": "R13",
+    "unit": "page",
+    "number": 3,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.024
+   },
+   {
+    "rank": 8,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 2.087
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R15-p03",
+    "score": 6.507
+   },
+   {
+    "rank": 2,
+    "chunk": "R07-p02",
+    "score": 6.392
+   },
+   {
+    "rank": 3,
+    "chunk": "R15-p02",
+    "score": 6.317
+   },
+   {
+    "rank": 4,
+    "chunk": "R03-p01",
+    "score": 6.015
+   },
+   {
+    "rank": 5,
+    "chunk": "R03-p04",
+    "score": 5.972
+   },
+   {
+    "rank": 6,
+    "chunk": "R07-p01",
+    "score": 5.918
+   },
+   {
+    "rank": 7,
+    "chunk": "R02-s05",
+    "score": 3.482
+   },
+   {
+    "rank": 8,
+    "chunk": "R06-s03",
+    "score": 3.149
+   },
+   {
+    "rank": 9,
+    "chunk": "R01-s06",
+    "score": 3.085
+   },
+   {
+    "rank": 10,
+    "chunk": "R13-p03",
+    "score": 3.024
+   }
+  ],
+  "excerpts": [],
+  "stubs": [
+   "R14"
+  ],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R14 stub shown"
+   },
+   {
+    "ok": true,
+    "note": "R14 not in top 50 (rank Infinity)"
+   }
+  ]
+ },
+ {
+  "id": "Q19b",
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-WANG",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [
+    "slides"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R14",
+    "unit": "slide",
+    "number": 4,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC1",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "週講",
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 13.521
+   },
+   {
+    "rank": 2,
+    "rid": "R15",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.507
+   },
+   {
+    "rank": 3,
+    "rid": "R07",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.392
+   },
+   {
+    "rank": 4,
+    "rid": "R03",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.015
+   },
+   {
+    "rank": 5,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 5,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 8,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.482
+   },
+   {
+    "rank": 6,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.149
+   },
+   {
+    "rank": 7,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 6,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.085
+   },
+   {
+    "rank": 8,
+    "rid": "R13",
+    "unit": "page",
+    "number": 3,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.024
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R14-s04",
+    "score": 13.521
+   },
+   {
+    "rank": 2,
+    "chunk": "R14-s08",
+    "score": 13.23
+   },
+   {
+    "rank": 3,
+    "chunk": "R15-p03",
+    "score": 6.507
+   },
+   {
+    "rank": 4,
+    "chunk": "R07-p02",
+    "score": 6.392
+   },
+   {
+    "rank": 5,
+    "chunk": "R15-p02",
+    "score": 6.317
+   },
+   {
+    "rank": 6,
+    "chunk": "R03-p01",
+    "score": 6.015
+   },
+   {
+    "rank": 7,
+    "chunk": "R03-p04",
+    "score": 5.972
+   },
+   {
+    "rank": 8,
+    "chunk": "R07-p01",
+    "score": 5.918
+   },
+   {
+    "rank": 9,
+    "chunk": "R02-s05",
+    "score": 3.482
+   },
+   {
+    "rank": 10,
+    "chunk": "R06-s03",
+    "score": 3.149
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R14 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "Q19c",
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-GUEST",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [
+    "slides"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R07",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.392
+   },
+   {
+    "rank": 2,
+    "rid": "R03",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "子學",
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.015
+   },
+   {
+    "rank": 3,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 5,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 8,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.482
+   },
+   {
+    "rank": 4,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.149
+   },
+   {
+    "rank": 5,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 6,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 3.085
+   },
+   {
+    "rank": 6,
+    "rid": "R13",
+    "unit": "page",
+    "number": 3,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.024
+   },
+   {
+    "rank": 7,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "score": 2.087
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R07-p02",
+    "score": 6.392
+   },
+   {
+    "rank": 2,
+    "chunk": "R03-p01",
+    "score": 6.015
+   },
+   {
+    "rank": 3,
+    "chunk": "R03-p04",
+    "score": 5.972
+   },
+   {
+    "rank": 4,
+    "chunk": "R07-p01",
+    "score": 5.918
+   },
+   {
+    "rank": 5,
+    "chunk": "R02-s05",
+    "score": 3.482
+   },
+   {
+    "rank": 6,
+    "chunk": "R06-s03",
+    "score": 3.149
+   },
+   {
+    "rank": 7,
+    "chunk": "R01-s06",
+    "score": 3.085
+   },
+   {
+    "rank": 8,
+    "chunk": "R13-p03",
+    "score": 3.024
+   },
+   {
+    "rank": 9,
+    "chunk": "R02-s09",
+    "score": 2.987
+   },
+   {
+    "rank": 10,
+    "chunk": "R13-p04",
+    "score": 2.916
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R14 absent entirely"
+   }
+  ]
+ },
+ {
+  "id": "Q20",
+  "query": "quantum tunneling in MRAM",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0,
+  "resources": [],
+  "passages": [],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate shows insufficient evidence"
+   }
+  ]
+ },
+ {
+  "id": "Q21",
+  "query": "organic chemistry reaction mechanisms",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0,
+  "resources": [],
+  "passages": [],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate shows insufficient evidence"
+   }
+  ]
+ },
+ {
+  "id": "Q22",
+  "query": "MOSFET 次臨界 基體效應 筆記",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-MOSFET",
+    "K-BODY"
+   ],
+   "types": [
+    "note"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "體效",
+      "mosfet",
+      "基體"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 63.375
+   },
+   {
+    "rank": 2,
+    "rid": "R04",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "mosfet",
+      "臨界",
+      "體效"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 62.136
+   },
+   {
+    "rank": 3,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 1,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "臨界",
+      "體效",
+      "mosfet"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 61.236
+   },
+   {
+    "rank": 4,
+    "rid": "R03",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "體效",
+      "基體",
+      "臨界"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 47.398
+   },
+   {
+    "rank": 5,
+    "rid": "R22",
+    "unit": "page",
+    "number": 2,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "臨界",
+      "mosfet",
+      "體效"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 44.001
+   },
+   {
+    "rank": 6,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "次臨",
+      "效應",
+      "臨界",
+      "體效"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 41.105
+   },
+   {
+    "rank": 7,
+    "rid": "R13",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "mosfet",
+      "臨界"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 36.674
+   },
+   {
+    "rank": 8,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "mosfet"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 32.533
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R15-p04",
+    "score": 63.375
+   },
+   {
+    "rank": 2,
+    "chunk": "R04-p01",
+    "score": 62.136
+   },
+   {
+    "rank": 3,
+    "chunk": "R15-p01",
+    "score": 61.885
+   },
+   {
+    "rank": 4,
+    "chunk": "R01-s01",
+    "score": 61.236
+   },
+   {
+    "rank": 5,
+    "chunk": "R01-s14",
+    "score": 58.014
+   },
+   {
+    "rank": 6,
+    "chunk": "R03-p04",
+    "score": 47.398
+   },
+   {
+    "rank": 7,
+    "chunk": "R03-p02",
+    "score": 44.109
+   },
+   {
+    "rank": 8,
+    "chunk": "R22-p02",
+    "score": 44.001
+   },
+   {
+    "rank": 9,
+    "chunk": "R21-p02",
+    "score": 41.105
+   },
+   {
+    "rank": 10,
+    "chunk": "R04-p03",
+    "score": 37.661
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R15",
+    "ref": "page 1",
+    "text": "MOSFET 工作區與電流方程式、臨界電壓與基體效應、小訊號模型、共源極與共汲極放大器、CMOS 反相器。",
+    "score": 10.481860726121267,
+    "chunk": "R15-p01",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "效應",
+     "MOSFET",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 1",
+    "text": "理解 MOS 電容在不同閘極電壓下的三種狀態，推導 MOSFET 的臨界電壓（threshold voltage，亦稱閾值電壓），並說明基體效應。",
+    "score": 10.481860726121267,
+    "chunk": "R01-s01",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "效應",
+     "MOSFET",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 14",
+    "text": "MOS 電容依閘極電壓經歷累積、空乏與反轉；MOSFET 的臨界電壓由平帶電壓、$2\\phi_F$ 與空乏電荷項組成；基體效應讓臨界電壓隨 $V_{SB}$ 上升。",
+    "score": 10.481860726121267,
+    "chunk": "R01-s14",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "效應",
+     "MOSFET",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R04",
+    "ref": "page 1",
+    "text": "An n-channel MOSFET has $V_{T0} = 0.6$ V, $\\gamma = 0.5\\ \\mathrm{V^{1/2}}$ and $2\\phi_F = 0.8$ V.",
+    "score": 3.8043805045974244,
+    "chunk": "R04-p01",
+    "matched": [
+     "mosfet",
+     "MOSFET"
+    ]
+   }
+  ],
+  "stubs": [
+   "R14"
+  ],
+  "checks": []
+ },
+ {
+  "id": "C-IMG1",
+  "query": "照片太暗，細節看不清楚，要怎麼調整？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0.18,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片",
+      "片太",
+      "調整",
+      "太暗"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 13.107
+   },
+   {
+    "rank": 2,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 2,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 7,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片",
+      "細節",
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 12.751
+   },
+   {
+    "rank": 3,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.559
+   },
+   {
+    "rank": 4,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.433
+   },
+   {
+    "rank": 5,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.016
+   },
+   {
+    "rank": 6,
+    "rid": "R26",
+    "unit": "page",
+    "number": 5,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.896
+   },
+   {
+    "rank": 7,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "看不"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.561
+   },
+   {
+    "rank": 8,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "清楚"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.561
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R31-p04",
+    "score": 13.107
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s02",
+    "score": 12.751
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p01",
+    "score": 9.527
+   },
+   {
+    "rank": 4,
+    "chunk": "R37-s08",
+    "score": 9.27
+   },
+   {
+    "rank": 5,
+    "chunk": "R30-s06",
+    "score": 5.559
+   },
+   {
+    "rank": 6,
+    "chunk": "R25-p01",
+    "score": 5.433
+   },
+   {
+    "rank": 7,
+    "chunk": "R30-s07",
+    "score": 5.195
+   },
+   {
+    "rank": 8,
+    "chunk": "R24-p03",
+    "score": 5.016
+   },
+   {
+    "rank": 9,
+    "chunk": "R24-p04",
+    "score": 4.946
+   },
+   {
+    "rank": 10,
+    "chunk": "R25-p05",
+    "score": 4.903
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": false,
+    "note": "gate passes"
+   },
+   {
+    "ok": true,
+    "note": "≥ 2 colleges in top 5 (got 2: COL-DA, COL-MGT)"
+   }
+  ]
+ },
+ {
+  "id": "C-IMG2",
+  "query": "照片太暗、對比度很低，怎麼讓細節變清楚？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-ENHANCE"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.19,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "對比",
+      "細節",
+      "讓細",
+      "比度"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 83.58
+   },
+   {
+    "rank": 2,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "對比",
+      "照片",
+      "比度",
+      "片太"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 71.971
+   },
+   {
+    "rank": 3,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片",
+      "對比"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 16.834
+   },
+   {
+    "rank": 4,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "細節"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 10.563
+   },
+   {
+    "rank": 5,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "清楚"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.561
+   },
+   {
+    "rank": 6,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.26
+   },
+   {
+    "rank": 7,
+    "rid": "R10",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.01
+   },
+   {
+    "rank": 8,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.009
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s03",
+    "score": 83.58
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s02",
+    "score": 79.449
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p04",
+    "score": 71.971
+   },
+   {
+    "rank": 4,
+    "chunk": "R30-s06",
+    "score": 16.834
+   },
+   {
+    "rank": 5,
+    "chunk": "R31-p01",
+    "score": 16.601
+   },
+   {
+    "rank": 6,
+    "chunk": "R18-s10",
+    "score": 10.563
+   },
+   {
+    "rank": 7,
+    "chunk": "R30-s07",
+    "score": 6.685
+   },
+   {
+    "rank": 8,
+    "chunk": "R34-s07",
+    "score": 4.561
+   },
+   {
+    "rank": 9,
+    "chunk": "R25-p01",
+    "score": 3.26
+   },
+   {
+    "rank": 10,
+    "chunk": "R10-p01",
+    "score": 3.01
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R37",
+    "ref": "slide 3",
+    "text": "影像增強（image enhancement）就是把原本的灰階重新對應到新的灰階，讓細節更容易被看見。",
+    "score": 10.244271480075273,
+    "chunk": "R37-s03",
+    "matched": [
+     "細節",
+     "影像增強",
+     "Image enhancement",
+     "image enhancement"
+    ]
+   },
+   {
+    "rid": "R37",
+    "ref": "slide 2",
+    "text": "相鄰區域的亮度差太小，人眼就分辨不出細節，這種情況稱為對比度不足。",
+    "score": 9.277323931940641,
+    "chunk": "R37-s02",
+    "matched": [
+     "對比",
+     "細節",
+     "對比度"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 4",
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "score": 8.76649830817465,
+    "chunk": "R31-p04",
+    "matched": [
+     "照片",
+     "對比",
+     "對比度"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   },
+   {
+    "ok": true,
+    "note": "≥ 2 colleges in top 5 (got 3: COL-DA, COL-ENG, COL-MGT)"
+   }
+  ]
+ },
+ {
+  "id": "C-IMG3",
+  "query": "怎麼讓灰灰暗暗的照片變清楚",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.65,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 2,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "灰灰暗暗",
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 28.15
+   },
+   {
+    "rank": 2,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片",
+      "片變"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 10.221
+   },
+   {
+    "rank": 3,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.728
+   },
+   {
+    "rank": 4,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "清楚"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.561
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s02",
+    "score": 28.15
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s04",
+    "score": 15.549
+   },
+   {
+    "rank": 3,
+    "chunk": "R30-s06",
+    "score": 10.221
+   },
+   {
+    "rank": 4,
+    "chunk": "R31-p04",
+    "score": 4.728
+   },
+   {
+    "rank": 5,
+    "chunk": "R34-s07",
+    "score": 4.561
+   },
+   {
+    "rank": 6,
+    "chunk": "R31-p02",
+    "score": 4.198
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "C-IMG4",
+  "query": "how to fix a dark low-contrast photo",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-ENHANCE"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "contrast",
+      "low"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 73.253
+   },
+   {
+    "rank": 2,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "contrast",
+      "low"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 60.244
+   },
+   {
+    "rank": 3,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 9.678
+   },
+   {
+    "rank": 4,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "low"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 7.112
+   },
+   {
+    "rank": 5,
+    "rid": "R33",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "AIID-UIUX",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "fix"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.563
+   },
+   {
+    "rank": 6,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.26
+   },
+   {
+    "rank": 7,
+    "rid": "R10",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.01
+   },
+   {
+    "rank": 8,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.009
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s03",
+    "score": 73.253
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s02",
+    "score": 67.998
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p04",
+    "score": 60.244
+   },
+   {
+    "rank": 4,
+    "chunk": "R30-s06",
+    "score": 9.678
+   },
+   {
+    "rank": 5,
+    "chunk": "R18-s10",
+    "score": 7.112
+   },
+   {
+    "rank": 6,
+    "chunk": "R33-p01",
+    "score": 6.563
+   },
+   {
+    "rank": 7,
+    "chunk": "R31-p01",
+    "score": 5.771
+   },
+   {
+    "rank": 8,
+    "chunk": "R30-s09",
+    "score": 3.933
+   },
+   {
+    "rank": 9,
+    "chunk": "R25-p01",
+    "score": 3.26
+   },
+   {
+    "rank": 10,
+    "chunk": "R10-p01",
+    "score": 3.01
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   },
+   {
+    "ok": true,
+    "note": "≥ 2 cross-language results in top 5 (got 4)"
+   }
+  ]
+ },
+ {
+  "id": "C-IMG5",
+  "query": "直方圖等化",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-HISTEQ"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "直方",
+      "方圖",
+      "圖等",
+      "等化"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 36.324
+   },
+   {
+    "rank": 2,
+    "rid": "R31",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "直方",
+      "圖等",
+      "等化",
+      "方圖"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 33.624
+   },
+   {
+    "rank": 3,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 5,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "直方",
+      "方圖"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 10.652
+   },
+   {
+    "rank": 4,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 8,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "直方",
+      "方圖"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 9.906
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s01",
+    "score": 36.324
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s06",
+    "score": 36.058
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p01",
+    "score": 33.624
+   },
+   {
+    "rank": 4,
+    "chunk": "R31-p04",
+    "score": 30.417
+   },
+   {
+    "rank": 5,
+    "chunk": "R34-s05",
+    "score": 10.652
+   },
+   {
+    "rank": 6,
+    "chunk": "R29-s08",
+    "score": 9.906
+   },
+   {
+    "rank": 7,
+    "chunk": "R29-s10",
+    "score": 8.888
+   },
+   {
+    "rank": 8,
+    "chunk": "R34-s09",
+    "score": 8.585
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R37",
+    "ref": "slide 1",
+    "text": "用直方圖等化（histogram equalization）自動拉開亮度分布。",
+    "score": 7.707759518360149,
+    "chunk": "R37-s01",
+    "matched": [
+     "直方",
+     "直方圖等化",
+     "Histogram equalization",
+     "histogram equalization"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 1",
+    "text": "直方圖等化的想法很直覺，就是讓每一段亮度分到差不多數量的像素，對比自然就拉開了。",
+    "score": 3.7980436727343703,
+    "chunk": "R31-p01",
+    "matched": [
+     "直方",
+     "直方圖等化"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 4",
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "score": 3.7980436727343703,
+    "chunk": "R31-p04",
+    "matched": [
+     "直方",
+     "直方圖等化"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R31 in top 3 (rank 2)"
+   }
+  ]
+ },
+ {
+  "id": "C-ACC1",
+  "query": "預付的房租到期末要怎麼記帳？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-JOURNAL"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R24",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "分錄 (Journal entries)"
+     ],
+     "terms": [
+      "期末",
+      "預付",
+      "記帳"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 36.562
+   },
+   {
+    "rank": 2,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 9,
+    "why": {
+     "concepts": [
+      "分錄 (Journal entries)"
+     ],
+     "terms": [
+      "記帳"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 29.369
+   },
+   {
+    "rank": 3,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "分錄 (Journal entries)"
+     ],
+     "terms": [
+      "記帳"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.626
+   },
+   {
+    "rank": 4,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "分錄 (Journal entries)"
+     ],
+     "terms": [
+      "記帳"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.327
+   },
+   {
+    "rank": 5,
+    "rid": "R26",
+    "unit": "page",
+    "number": 2,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "分錄 (Journal entries)"
+     ],
+     "terms": [
+      "記帳"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 25.247
+   },
+   {
+    "rank": 6,
+    "rid": "R25",
+    "unit": "page",
+    "number": 2,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "房租",
+      "預付"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 17.497
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R24-p04",
+    "score": 36.562
+   },
+   {
+    "rank": 2,
+    "chunk": "R23-s10",
+    "score": 29.369
+   },
+   {
+    "rank": 3,
+    "chunk": "R28-s09",
+    "score": 27.626
+   },
+   {
+    "rank": 4,
+    "chunk": "R29-s02",
+    "score": 27.327
+   },
+   {
+    "rank": 5,
+    "chunk": "R23-s08",
+    "score": 27.289
+   },
+   {
+    "rank": 6,
+    "chunk": "R26-p02",
+    "score": 25.247
+   },
+   {
+    "rank": 7,
+    "chunk": "R24-p01",
+    "score": 24.145
+   },
+   {
+    "rank": 8,
+    "chunk": "R25-p02",
+    "score": 17.497
+   },
+   {
+    "rank": 9,
+    "chunk": "R26-p05",
+    "score": 16.589
+   },
+   {
+    "rank": 10,
+    "chunk": "R25-p01",
+    "score": 16.09
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   },
+   {
+    "ok": false,
+    "note": "R25 in top 3 (rank 6)"
+   }
+  ]
+ },
+ {
+  "id": "C-ACC2",
+  "query": "期末調整分錄怎麼做",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-ADJ"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R26",
+    "unit": "page",
+    "number": 5,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "調整分錄 (Adjusting entries)"
+     ],
+     "terms": [
+      "期末",
+      "調整",
+      "末調",
+      "整分"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 69.964
+   },
+   {
+    "rank": 2,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "調整分錄 (Adjusting entries)"
+     ],
+     "terms": [
+      "期末",
+      "末調",
+      "調整",
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 67.739
+   },
+   {
+    "rank": 3,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "調整分錄 (Adjusting entries)"
+     ],
+     "terms": [
+      "期末",
+      "整分",
+      "調整",
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 63.146
+   },
+   {
+    "rank": 4,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 8,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 7.168
+   },
+   {
+    "rank": 5,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.519
+   },
+   {
+    "rank": 6,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分錄"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.048
+   },
+   {
+    "rank": 7,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "麼做"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.272
+   },
+   {
+    "rank": 8,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 10,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "調整"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.861
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R26-p05",
+    "score": 69.964
+   },
+   {
+    "rank": 2,
+    "chunk": "R24-p03",
+    "score": 67.739
+   },
+   {
+    "rank": 3,
+    "chunk": "R25-p01",
+    "score": 63.146
+   },
+   {
+    "rank": 4,
+    "chunk": "R24-p04",
+    "score": 61.29
+   },
+   {
+    "rank": 5,
+    "chunk": "R25-p02",
+    "score": 21.339
+   },
+   {
+    "rank": 6,
+    "chunk": "R23-s08",
+    "score": 7.168
+   },
+   {
+    "rank": 7,
+    "chunk": "R23-s09",
+    "score": 7.093
+   },
+   {
+    "rank": 8,
+    "chunk": "R28-s09",
+    "score": 6.519
+   },
+   {
+    "rank": 9,
+    "chunk": "R26-p02",
+    "score": 6.195
+   },
+   {
+    "rank": 10,
+    "chunk": "R29-s02",
+    "score": 6.048
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R24",
+    "ref": "page 3",
+    "text": "期末調整分錄會再用到這兩個科目。",
+    "score": 13.33715669843853,
+    "chunk": "R24-p03",
+    "matched": [
+     "期末",
+     "調整",
+     "分錄",
+     "調整分錄",
+     "期末調整"
+    ]
+   },
+   {
+    "rid": "R25",
+    "ref": "page 1",
+    "text": "期末時有些交易已經發生但還沒入帳，或已經入帳但跨越了期間，就要用調整分錄修正。",
+    "score": 11.000705515593644,
+    "chunk": "R25-p01",
+    "matched": [
+     "期末",
+     "調整",
+     "分錄",
+     "調整分錄"
+    ]
+   },
+   {
+    "rid": "R24",
+    "ref": "page 4",
+    "text": "分錄記熟以後，下學期的調整分錄會輕鬆很多。",
+    "score": 7.106620210852165,
+    "chunk": "R24-p04",
+    "matched": [
+     "調整",
+     "分錄",
+     "調整分錄"
+    ]
+   },
+   {
+    "rid": "R26",
+    "ref": "page 5",
+    "text": "At the end of each period, adjusting entries move prepaid expenses into expense, record accrued wages and interest, recognize depreciation and convert unearned revenue into revenue once it is earned.",
+    "score": 7.009353548534661,
+    "chunk": "R26-p05",
+    "matched": [
+     "Adjusting entries",
+     "adjusting entries",
+     "prepaid expenses"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R25 in top 3 (rank 3)"
+   }
+  ]
+ },
+ {
+  "id": "C-ACC3",
+  "query": "how to record prepaid rent at year end",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.54,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R26",
+    "unit": "page",
+    "number": 5,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "prepaid",
+      "end",
+      "year",
+      "record"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 20.209
+   },
+   {
+    "rank": 2,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "prepaid",
+      "end",
+      "year"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 11.645
+   },
+   {
+    "rank": 3,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "prepaid",
+      "end",
+      "year"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 10.344
+   },
+   {
+    "rank": 4,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "record"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.526
+   },
+   {
+    "rank": 5,
+    "rid": "R17",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "record"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.526
+   },
+   {
+    "rank": 6,
+    "rid": "R27",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "record"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.526
+   },
+   {
+    "rank": 7,
+    "rid": "R36",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "record"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.526
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R26-p05",
+    "score": 20.209
+   },
+   {
+    "rank": 2,
+    "chunk": "R24-p03",
+    "score": 11.645
+   },
+   {
+    "rank": 3,
+    "chunk": "R24-p04",
+    "score": 11.129
+   },
+   {
+    "rank": 4,
+    "chunk": "R25-p01",
+    "score": 10.344
+   },
+   {
+    "rank": 5,
+    "chunk": "R26-p01",
+    "score": 8.473
+   },
+   {
+    "rank": 6,
+    "chunk": "R16-record",
+    "score": 3.526
+   },
+   {
+    "rank": 7,
+    "chunk": "R17-record",
+    "score": 3.526
+   },
+   {
+    "rank": 8,
+    "chunk": "R27-record",
+    "score": 3.526
+   },
+   {
+    "rank": 9,
+    "chunk": "R36-record",
+    "score": 3.526
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "C-SEMI1",
+  "query": "電晶體什麼時候會導通？",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "什麼時候"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 15.338
+   },
+   {
+    "rank": 2,
+    "rid": "R13",
+    "unit": "page",
+    "number": 2,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電晶體"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 13.83
+   },
+   {
+    "rank": 3,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電晶體"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 13.421
+   },
+   {
+    "rank": 4,
+    "rid": "R03",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電晶體"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 13.382
+   },
+   {
+    "rank": 5,
+    "rid": "R04",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電晶體"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 12.588
+   },
+   {
+    "rank": 6,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電晶體"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 12.527
+   },
+   {
+    "rank": 7,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 1,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "電晶體"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 11.955
+   },
+   {
+    "rank": 8,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "導通"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.179
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R31-p04",
+    "score": 15.338
+   },
+   {
+    "rank": 2,
+    "chunk": "R13-p02",
+    "score": 13.83
+   },
+   {
+    "rank": 3,
+    "chunk": "R16-record",
+    "score": 13.421
+   },
+   {
+    "rank": 4,
+    "chunk": "R03-p01",
+    "score": 13.382
+   },
+   {
+    "rank": 5,
+    "chunk": "R13-p01",
+    "score": 13.359
+   },
+   {
+    "rank": 6,
+    "chunk": "R04-p01",
+    "score": 12.588
+   },
+   {
+    "rank": 7,
+    "chunk": "R15-p04",
+    "score": 12.527
+   },
+   {
+    "rank": 8,
+    "chunk": "R15-p01",
+    "score": 12.35
+   },
+   {
+    "rank": 9,
+    "chunk": "R01-s01",
+    "score": 11.955
+   },
+   {
+    "rank": 10,
+    "chunk": "R01-s14",
+    "score": 11.366
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": false,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "C-DATA1",
+  "query": "怎麼看一組資料的分布？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 1,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 7,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "一組",
+      "組資",
+      "分布"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 15.711
+   },
+   {
+    "rank": 2,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "料的",
+      "的分",
+      "分布"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 10.558
+   },
+   {
+    "rank": 3,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 1,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "的分",
+      "分布"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 7.082
+   },
+   {
+    "rank": 4,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "的分",
+      "分布"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.858
+   },
+   {
+    "rank": 5,
+    "rid": "R15",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "的分"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.237
+   },
+   {
+    "rank": 6,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "的分"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.206
+   },
+   {
+    "rank": 7,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 5,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 8,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分布"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.106
+   },
+   {
+    "rank": 8,
+    "rid": "R31",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "分布"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.89
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R34-s01",
+    "score": 15.711
+   },
+   {
+    "rank": 2,
+    "chunk": "R32-s02",
+    "score": 10.558
+   },
+   {
+    "rank": 3,
+    "chunk": "R34-s04",
+    "score": 9.675
+   },
+   {
+    "rank": 4,
+    "chunk": "R29-s01",
+    "score": 7.082
+   },
+   {
+    "rank": 5,
+    "chunk": "R02-s01",
+    "score": 6.858
+   },
+   {
+    "rank": 6,
+    "chunk": "R02-s09",
+    "score": 6.422
+   },
+   {
+    "rank": 7,
+    "chunk": "R29-s07",
+    "score": 4.424
+   },
+   {
+    "rank": 8,
+    "chunk": "R15-p03",
+    "score": 4.237
+   },
+   {
+    "rank": 9,
+    "chunk": "R23-s10",
+    "score": 4.206
+   },
+   {
+    "rank": 10,
+    "chunk": "R37-s05",
+    "score": 4.106
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "C-ML1",
+  "query": "What is the difference between PVD and CVD?",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-CVD",
+    "K-PVD"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.33,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "化學氣相沉積 (Chemical vapor deposition)",
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "terms": [
+      "cvd",
+      "pvd"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 65.301
+   },
+   {
+    "rank": 2,
+    "rid": "R21",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "化學氣相沉積 (Chemical vapor deposition)",
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "terms": [
+      "cvd",
+      "pvd"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 63.409
+   },
+   {
+    "rank": 3,
+    "rid": "R10",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "terms": [
+      "pvd"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 35.472
+   },
+   {
+    "rank": 4,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.387
+   },
+   {
+    "rank": 5,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 4,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "between"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.133
+   },
+   {
+    "rank": 6,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.635
+   },
+   {
+    "rank": 7,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 6,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.616
+   },
+   {
+    "rank": 8,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 4,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.568
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R09-s09",
+    "score": 65.301
+   },
+   {
+    "rank": 2,
+    "chunk": "R09-s01",
+    "score": 64.329
+   },
+   {
+    "rank": 3,
+    "chunk": "R21-p03",
+    "score": 63.409
+   },
+   {
+    "rank": 4,
+    "chunk": "R10-p03",
+    "score": 35.472
+   },
+   {
+    "rank": 5,
+    "chunk": "R10-p01",
+    "score": 29.301
+   },
+   {
+    "rank": 6,
+    "chunk": "R21-p02",
+    "score": 29.101
+   },
+   {
+    "rank": 7,
+    "chunk": "R20-s11",
+    "score": 5.387
+   },
+   {
+    "rank": 8,
+    "chunk": "R20-s02",
+    "score": 5.006
+   },
+   {
+    "rank": 9,
+    "chunk": "R37-s04",
+    "score": 4.133
+   },
+   {
+    "rank": 10,
+    "chunk": "R06-s07",
+    "score": 1.635
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   },
+   {
+    "ok": true,
+    "note": "R09 in top 3 (rank 1)"
+   },
+   {
+    "ok": true,
+    "note": "≥ 2 cross-language results in top 5 (got 4)"
+   }
+  ]
+ },
+ {
+  "id": "C-ML2",
+  "query": "how to improve contrast in dark images",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-ENHANCE"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.22,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "contrast",
+      "image",
+      "improve"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 76.178
+   },
+   {
+    "rank": 2,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "contrast",
+      "image",
+      "improve"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 61.963
+   },
+   {
+    "rank": 3,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 9.678
+   },
+   {
+    "rank": 4,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 6.047
+   },
+   {
+    "rank": 5,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 5,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.26
+   },
+   {
+    "rank": 6,
+    "rid": "R10",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.01
+   },
+   {
+    "rank": 7,
+    "rid": "R24",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.009
+   },
+   {
+    "rank": 8,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.993
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s03",
+    "score": 76.178
+   },
+   {
+    "rank": 2,
+    "chunk": "R37-s02",
+    "score": 70.511
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p04",
+    "score": 61.963
+   },
+   {
+    "rank": 4,
+    "chunk": "R30-s06",
+    "score": 9.678
+   },
+   {
+    "rank": 5,
+    "chunk": "R18-s10",
+    "score": 6.047
+   },
+   {
+    "rank": 6,
+    "chunk": "R31-p01",
+    "score": 5.771
+   },
+   {
+    "rank": 7,
+    "chunk": "R30-s09",
+    "score": 3.933
+   },
+   {
+    "rank": 8,
+    "chunk": "R25-p01",
+    "score": 3.26
+   },
+   {
+    "rank": 9,
+    "chunk": "R10-p01",
+    "score": 3.01
+   },
+   {
+    "rank": 10,
+    "chunk": "R24-p03",
+    "score": 3.009
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   },
+   {
+    "ok": true,
+    "note": "≥ 2 cross-language results in top 5 (got 5)"
+   }
+  ]
+ },
+ {
+  "id": "C-COLOR1",
+  "query": "RGB 和 CMYK 差在哪？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-COLOR"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "色彩模型 (Color models)"
+     ],
+     "terms": [
+      "rgb",
+      "cmyk"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 56.435
+   },
+   {
+    "rank": 2,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "色彩模型 (Color models)"
+     ],
+     "terms": [
+      "rgb",
+      "cmyk"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 43.932
+   },
+   {
+    "rank": 3,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "色彩模型 (Color models)"
+     ],
+     "terms": [
+      "rgb",
+      "cmyk"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 35.902
+   },
+   {
+    "rank": 4,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.275
+   },
+   {
+    "rank": 5,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.154
+   },
+   {
+    "rank": 6,
+    "rid": "R15",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.071
+   },
+   {
+    "rank": 7,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.019
+   },
+   {
+    "rank": 8,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.179
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R30-s09",
+    "score": 56.435
+   },
+   {
+    "rank": 2,
+    "chunk": "R30-s05",
+    "score": 56.036
+   },
+   {
+    "rank": 3,
+    "chunk": "R37-s09",
+    "score": 43.932
+   },
+   {
+    "rank": 4,
+    "chunk": "R31-p04",
+    "score": 35.902
+   },
+   {
+    "rank": 5,
+    "chunk": "R32-s06",
+    "score": 4.275
+   },
+   {
+    "rank": 6,
+    "chunk": "R32-s01",
+    "score": 4.202
+   },
+   {
+    "rank": 7,
+    "chunk": "R16-record",
+    "score": 4.154
+   },
+   {
+    "rank": 8,
+    "chunk": "R15-p02",
+    "score": 4.071
+   },
+   {
+    "rank": 9,
+    "chunk": "R15-p01",
+    "score": 3.774
+   },
+   {
+    "rank": 10,
+    "chunk": "R21-p02",
+    "score": 3.019
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R30",
+    "ref": "slide 9",
+    "text": "網頁與 App 使用 RGB（以 HEX 色碼表示）；印刷品使用 CMYK；配色時可以在 HSV 中固定色相、調整彩度與明度，做出協調的色階。",
+    "score": 12.638709851721789,
+    "chunk": "R30-s09",
+    "matched": [
+     "rgb",
+     "cmyk",
+     "色相",
+     "彩度",
+     "明度",
+     "hsv"
+    ]
+   },
+   {
+    "rid": "R30",
+    "ref": "slide 5",
+    "text": "HSV 以色相 H（0–360°）、彩度 S 與明度 V 描述顏色，比較接近人說顏色的方式，例如「比較淡的藍」「暗一點的紅」。",
+    "score": 6.893841737302793,
+    "chunk": "R30-s05",
+    "matched": [
+     "色相",
+     "彩度",
+     "明度",
+     "hsv"
+    ]
+   },
+   {
+    "rid": "R37",
+    "ref": "slide 9",
+    "text": "常見做法是先轉到 HSV（或 YCbCr），只對亮度通道 V（或 Y）做等化，再轉回 RGB。",
+    "score": 4.595894491535196,
+    "chunk": "R37-s09",
+    "matched": [
+     "rgb",
+     "hsv"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 4",
+    "text": "彩色照片：轉成 HSV，只對 V 做等化，不要對 RGB 三個通道分別做，顏色會跑掉。",
+    "score": 4.595894491535196,
+    "chunk": "R31-p04",
+    "matched": [
+     "rgb",
+     "hsv"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R30 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "C-GENAI1",
+  "query": "生成式 AI 怎麼產生圖片？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-GENAI"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.59,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "生成式 AI (Generative AI)"
+     ],
+     "terms": [
+      "生成",
+      "成式",
+      "ai",
+      "產生"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 77.776
+   },
+   {
+    "rank": 2,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 5,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 8.07
+   },
+   {
+    "rank": 3,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 9,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "產生"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 6.259
+   },
+   {
+    "rank": 4,
+    "rid": "R33",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "AIID-UIUX",
+    "college": "COL-DA",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "ai"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.256
+   },
+   {
+    "rank": 5,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 1,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.503
+   },
+   {
+    "rank": 6,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.154
+   },
+   {
+    "rank": 7,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 4,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "產生"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.123
+   },
+   {
+    "rank": 8,
+    "rid": "R15",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.071
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R32-s06",
+    "score": 77.776
+   },
+   {
+    "rank": 2,
+    "chunk": "R32-s01",
+    "score": 72.802
+   },
+   {
+    "rank": 3,
+    "chunk": "R29-s05",
+    "score": 8.07
+   },
+   {
+    "rank": 4,
+    "chunk": "R29-s04",
+    "score": 8.012
+   },
+   {
+    "rank": 5,
+    "chunk": "R28-s09",
+    "score": 6.259
+   },
+   {
+    "rank": 6,
+    "chunk": "R33-p01",
+    "score": 5.256
+   },
+   {
+    "rank": 7,
+    "chunk": "R33-p02",
+    "score": 5.069
+   },
+   {
+    "rank": 8,
+    "chunk": "R28-s03",
+    "score": 4.513
+   },
+   {
+    "rank": 9,
+    "chunk": "R30-s01",
+    "score": 4.503
+   },
+   {
+    "rank": 10,
+    "chunk": "R30-s07",
+    "score": 4.419
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R32",
+    "ref": "slide 1",
+    "text": "了解生成式 AI 如何產生文字與影像，認識擴散模型與 Transformer 的基本想法，以及使用時的限制。",
+    "score": 14.144143187933068,
+    "chunk": "R32-s01",
+    "matched": [
+     "ai",
+     "生成",
+     "產生",
+     "生成式 AI",
+     "擴散模型",
+     "transformer"
+    ]
+   },
+   {
+    "rid": "R32",
+    "ref": "slide 6",
+    "text": "大型語言模型以預測下一個詞的方式訓練，生成時一個詞一個詞地產生文字。",
+    "score": 8.11841942527252,
+    "chunk": "R32-s06",
+    "matched": [
+     "生成",
+     "產生",
+     "大型語言模型"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "R32 in top 3 (rank 1)"
+   }
+  ]
+ },
+ {
+  "id": "D-P1",
+  "query": "MOS capacitor inversion",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-MOSCAP"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.32,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 13,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [
+      "MOS 電容 (MOS capacitor)"
+     ],
+     "terms": [
+      "mos",
+      "capacitor",
+      "inversion"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 34.833
+   },
+   {
+    "rank": 2,
+    "rid": "R04",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "MOS 電容 (MOS capacitor)"
+     ],
+     "terms": [
+      "mos",
+      "capacitor",
+      "inversion"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 32.802
+   },
+   {
+    "rank": 3,
+    "rid": "R22",
+    "unit": "page",
+    "number": 1,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "MOS 電容 (MOS capacitor)"
+     ],
+     "terms": [
+      "mos",
+      "inversion",
+      "capacitor"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 32.343
+   },
+   {
+    "rank": 4,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "MOS 電容 (MOS capacitor)"
+     ],
+     "terms": [
+      "mos",
+      "capacitor",
+      "inversion"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 29.043
+   },
+   {
+    "rank": 5,
+    "rid": "R03",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "MOS 電容 (MOS capacitor)"
+     ],
+     "terms": [
+      "mos",
+      "capacitor",
+      "inversion"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 27.528
+   },
+   {
+    "rank": 6,
+    "rid": "R13",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 6.254
+   },
+   {
+    "rank": 7,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.749
+   },
+   {
+    "rank": 8,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 4.456
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R01-s13",
+    "score": 34.833
+   },
+   {
+    "rank": 2,
+    "chunk": "R01-s04",
+    "score": 34.831
+   },
+   {
+    "rank": 3,
+    "chunk": "R04-p02",
+    "score": 32.802
+   },
+   {
+    "rank": 4,
+    "chunk": "R22-p01",
+    "score": 32.343
+   },
+   {
+    "rank": 5,
+    "chunk": "R22-p02",
+    "score": 30.29
+   },
+   {
+    "rank": 6,
+    "chunk": "R21-p02",
+    "score": 29.043
+   },
+   {
+    "rank": 7,
+    "chunk": "R03-p03",
+    "score": 27.528
+   },
+   {
+    "rank": 8,
+    "chunk": "R03-p01",
+    "score": 6.269
+   },
+   {
+    "rank": 9,
+    "chunk": "R13-p01",
+    "score": 6.254
+   },
+   {
+    "rank": 10,
+    "chunk": "R04-p01",
+    "score": 5.939
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R22",
+    "ref": "page 1",
+    "text": "The threshold voltage is the gate voltage at which the surface of the p-type substrate reaches strong inversion, when the surface potential equals twice the Fermi potential.",
+    "score": 3.8043805045974244,
+    "chunk": "R22-p01",
+    "matched": [
+     "inversion",
+     "strong inversion"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 4",
+    "text": "$V_G < V_{FB}$ 時，電洞被吸引到表面，形成累積層，此時 MOS 電容約等於 $C_{ox}$。",
+    "score": 3.655435827691805,
+    "chunk": "R01-s04",
+    "matched": [
+     "mos",
+     "MOS 電容"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 13",
+    "text": "低頻 C–V 曲線在強反轉後回升到 $C_{ox}$；高頻量測時反轉層電荷跟不上訊號，電容停在最小值附近。",
+    "score": 2.8532853784480685,
+    "chunk": "R01-s13",
+    "matched": [
+     "強反轉",
+     "反轉層"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "D-P2",
+  "query": "CVD vs ALD step coverage",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-CVD",
+    "K-ALD"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R21",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "化學氣相沉積 (Chemical vapor deposition)",
+      "原子層沉積 (Atomic layer deposition)"
+     ],
+     "terms": [
+      "step",
+      "coverage",
+      "cvd",
+      "ald"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 68.989
+   },
+   {
+    "rank": 2,
+    "rid": "R09",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "化學氣相沉積 (Chemical vapor deposition)",
+      "原子層沉積 (Atomic layer deposition)"
+     ],
+     "terms": [
+      "cvd",
+      "ald"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 61.855
+   },
+   {
+    "rank": 3,
+    "rid": "R10",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 10.978
+   },
+   {
+    "rank": 4,
+    "rid": "R20",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPROC",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.387
+   },
+   {
+    "rank": 5,
+    "rid": "R06",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.537
+   },
+   {
+    "rank": 6,
+    "rid": "R02",
+    "unit": "slide",
+    "number": 2,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.443
+   },
+   {
+    "rank": 7,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 4,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 13,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 1.397
+   },
+   {
+    "rank": 8,
+    "rid": "R04",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 1.272
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R21-p03",
+    "score": 68.989
+   },
+   {
+    "rank": 2,
+    "chunk": "R09-s01",
+    "score": 61.855
+   },
+   {
+    "rank": 3,
+    "chunk": "R09-s09",
+    "score": 60.618
+   },
+   {
+    "rank": 4,
+    "chunk": "R21-p02",
+    "score": 11.463
+   },
+   {
+    "rank": 5,
+    "chunk": "R10-p01",
+    "score": 10.978
+   },
+   {
+    "rank": 6,
+    "chunk": "R10-p03",
+    "score": 10.031
+   },
+   {
+    "rank": 7,
+    "chunk": "R20-s11",
+    "score": 5.387
+   },
+   {
+    "rank": 8,
+    "chunk": "R20-s02",
+    "score": 5.006
+   },
+   {
+    "rank": 9,
+    "chunk": "R06-s02",
+    "score": 2.537
+   },
+   {
+    "rank": 10,
+    "chunk": "R02-s02",
+    "score": 2.443
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R09",
+    "ref": "slide 1",
+    "text": "認識三類薄膜沉積（thin-film deposition）方法：物理氣相沉積（PVD）、化學氣相沉積（CVD）與原子層沉積（ALD），並能依需求選擇。",
+    "score": 9.836950606299627,
+    "chunk": "R09-s01",
+    "matched": [
+     "cvd",
+     "ald",
+     "化學氣相沉積",
+     "原子層沉積"
+    ]
+   },
+   {
+    "rid": "R09",
+    "ref": "slide 9",
+    "text": "在高深寬比的溝槽中，ALD 覆蓋最均勻，CVD 次之；PVD 具方向性，側壁與底部較薄。",
+    "score": 5.590946032146738,
+    "chunk": "R09-s09",
+    "matched": [
+     "cvd",
+     "ald"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "D-P3",
+  "query": "借貸法則 例題",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-DEBCRED"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.51,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 6,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "借貸法則 (Debit and credit rules)"
+     ],
+     "terms": [
+      "法則",
+      "借貸",
+      "貸法"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 48.702
+   },
+   {
+    "rank": 2,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "借貸法則 (Debit and credit rules)"
+     ],
+     "terms": [
+      "借貸",
+      "法則",
+      "貸法"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 43.154
+   },
+   {
+    "rank": 3,
+    "rid": "R24",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "借貸法則 (Debit and credit rules)"
+     ],
+     "terms": [
+      "借貸",
+      "法則",
+      "貸法"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 42.28
+   },
+   {
+    "rank": 4,
+    "rid": "R26",
+    "unit": "page",
+    "number": 2,
+    "total": 6,
+    "lang": "en",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "借貸法則 (Debit and credit rules)"
+     ],
+     "terms": [
+      "法則",
+      "借貸",
+      "貸法"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 42.156
+   },
+   {
+    "rank": 5,
+    "rid": "R07",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "例題"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 8.818
+   },
+   {
+    "rank": 6,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 8,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "借貸"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.884
+   },
+   {
+    "rank": 7,
+    "rid": "R04",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 2.482
+   },
+   {
+    "rank": 8,
+    "rid": "R25",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC2",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.211
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R23-s06",
+    "score": 48.702
+   },
+   {
+    "rank": 2,
+    "chunk": "R23-s07",
+    "score": 48.557
+   },
+   {
+    "rank": 3,
+    "chunk": "R29-s06",
+    "score": 43.154
+   },
+   {
+    "rank": 4,
+    "chunk": "R24-p01",
+    "score": 42.28
+   },
+   {
+    "rank": 5,
+    "chunk": "R26-p02",
+    "score": 42.156
+   },
+   {
+    "rank": 6,
+    "chunk": "R07-p02",
+    "score": 8.818
+   },
+   {
+    "rank": 7,
+    "chunk": "R28-s08",
+    "score": 3.884
+   },
+   {
+    "rank": 8,
+    "chunk": "R26-p05",
+    "score": 2.849
+   },
+   {
+    "rank": 9,
+    "chunk": "R24-p04",
+    "score": 2.702
+   },
+   {
+    "rank": 10,
+    "chunk": "R04-p02",
+    "score": 2.482
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R23",
+    "ref": "slide 6",
+    "text": "資產與費用增加記借方、減少記貸方；負債、權益與收入增加記貸方、減少記借方。",
+    "score": 3.776245083493509,
+    "chunk": "R23-s06",
+    "matched": [
+     "借方",
+     "貸方"
+    ]
+   },
+   {
+    "rid": "R29",
+    "ref": "slide 6",
+    "text": "每一張傳票的借方合計應該等於貸方合計。",
+    "score": 3.776245083493509,
+    "chunk": "R29-s06",
+    "matched": [
+     "借方",
+     "貸方"
+    ]
+   },
+   {
+    "rid": "R23",
+    "ref": "slide 7",
+    "text": "每筆交易至少影響兩個科目，借方總額一定等於貸方總額，這是檢查記帳有沒有錯的第一道關卡。",
+    "score": 3.776245083493509,
+    "chunk": "R23-s07",
+    "matched": [
+     "借方",
+     "貸方"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "D-P4",
+  "query": "diffusion model basics",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [
+    "K-GENAI"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R32",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIID-GENAI",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "生成式 AI (Generative AI)"
+     ],
+     "terms": [
+      "diffusion",
+      "model"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 68.634
+   },
+   {
+    "rank": 2,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 5,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 8.07
+   },
+   {
+    "rank": 3,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 1,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "model"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.921
+   },
+   {
+    "rank": 4,
+    "rid": "R16",
+    "unit": "record",
+    "number": 0,
+    "total": 0,
+    "lang": "en",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "model"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 5.536
+   },
+   {
+    "rank": 5,
+    "rid": "R15",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "model"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.351
+   },
+   {
+    "rank": 6,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "model"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 5.132
+   },
+   {
+    "rank": 7,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "model"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.999
+   },
+   {
+    "rank": 8,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "model"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.902
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R32-s06",
+    "score": 68.634
+   },
+   {
+    "rank": 2,
+    "chunk": "R32-s01",
+    "score": 63.511
+   },
+   {
+    "rank": 3,
+    "chunk": "R29-s05",
+    "score": 8.07
+   },
+   {
+    "rank": 4,
+    "chunk": "R29-s04",
+    "score": 8.012
+   },
+   {
+    "rank": 5,
+    "chunk": "R30-s01",
+    "score": 5.921
+   },
+   {
+    "rank": 6,
+    "chunk": "R30-s10",
+    "score": 5.82
+   },
+   {
+    "rank": 7,
+    "chunk": "R16-record",
+    "score": 5.536
+   },
+   {
+    "rank": 8,
+    "chunk": "R15-p02",
+    "score": 5.351
+   },
+   {
+    "rank": 9,
+    "chunk": "R37-s09",
+    "score": 5.132
+   },
+   {
+    "rank": 10,
+    "chunk": "R15-p01",
+    "score": 4.86
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   }
+  ]
+ },
+ {
+  "id": "D-N1",
+  "query": "blockchain consensus",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0,
+  "resources": [],
+  "passages": [],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate shows insufficient evidence"
+   }
+  ]
+ },
+ {
+  "id": "D-N2",
+  "query": "nursing care plan template",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0.21,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R33",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "AIID-UIUX",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "care"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 8.217
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R33-p01",
+    "score": 8.217
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate shows insufficient evidence"
+   }
+  ]
+ },
+ {
+  "id": "D-N3",
+  "query": "Shakespeare sonnet analysis",
+  "persona": "P-LINH",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R19",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "analysis"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.207
+   },
+   {
+    "rank": 2,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 2,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 7,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "analysis"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 4.177
+   },
+   {
+    "rank": 3,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "analysis"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.288
+   },
+   {
+    "rank": 4,
+    "rid": "R31",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "analysis"
+     ],
+     "crossLang": true,
+     "boosts": []
+    },
+    "score": 3.007
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R19-p02",
+    "score": 4.207
+   },
+   {
+    "rank": 2,
+    "chunk": "R18-s02",
+    "score": 4.177
+   },
+   {
+    "rank": 3,
+    "chunk": "R19-p01",
+    "score": 4.071
+   },
+   {
+    "rank": 4,
+    "chunk": "R18-s07",
+    "score": 3.988
+   },
+   {
+    "rank": 5,
+    "chunk": "R37-s11",
+    "score": 3.288
+   },
+   {
+    "rank": 6,
+    "chunk": "R31-p03",
+    "score": 3.007
+   }
+  ],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate shows insufficient evidence"
+   }
+  ]
+ },
+ {
+  "id": "D-N4",
+  "query": "protein folding",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "en",
+   "concepts": [],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": false,
+  "coverage": 0,
+  "resources": [],
+  "passages": [],
+  "excerpts": [],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate shows insufficient evidence"
+   }
+  ]
+ }
+]

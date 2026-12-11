@@ -1,0 +1,1195 @@
+[
+ {
+  "id": "Q01",
+  "query": "Find notes and lecture slides explaining MOSFET threshold voltage with mathematical derivations.",
+  "persona": "P-LIN",
+  "label": "Brief query 1",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R01",
+    "k": 3
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R01",
+    "numbers": [
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "kind": "in_top",
+    "rid": "R03",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R22",
+    "k": 5
+   },
+   {
+    "kind": "not_in_top",
+    "rid": "R26",
+    "k": 10
+   }
+  ]
+ },
+ {
+  "id": "Q02",
+  "query": "Find materials related to semiconductor doping.",
+  "persona": "P-LIN",
+  "label": "Brief query 2",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R06",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R07",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q03",
+  "query": "Find introductory materials about financial accounting.",
+  "persona": "P-CHEN",
+  "label": "Brief query 3",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R23",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R26",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q04",
+  "query": "Find Chinese-language resources about thin-film deposition",
+  "persona": "P-LINH",
+  "label": "Brief query 4 (EN→ZH)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R09",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R10",
+    "k": 5
+   },
+   {
+    "kind": "all_lang",
+    "lang": "zh-Hant"
+   }
+  ]
+ },
+ {
+  "id": "Q05",
+  "query": "MOSFET 臨界電壓 推導",
+  "persona": "P-LIN",
+  "label": "zh form of Q01",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R01",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R03",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q06",
+  "query": "摻雜 載子濃度",
+  "persona": "P-LIN",
+  "label": "zh doping",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R06",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R07",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q07",
+  "query": "sputtering parameters",
+  "persona": "P-LINH",
+  "label": "EN→ZH process",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R10",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R09",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q08",
+  "query": "調整分錄 練習",
+  "persona": "P-CHEN",
+  "label": "previous semesters",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R25",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R24",
+    "k": 5
+   },
+   {
+    "kind": "in_top",
+    "rid": "R26",
+    "k": 5
+   }
+  ]
+ },
+ {
+  "id": "Q09",
+  "query": "真空腔體 漏氣檢測",
+  "persona": "P-LIN",
+  "label": "lab material",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R12",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q10",
+  "query": "Fourier transform exercises",
+  "persona": "P-LINH",
+  "label": "EN→ZH, type intent",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R19",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R18",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q11",
+  "query": "histogram equalization",
+  "persona": "P-LINH",
+  "label": "EN→ZH, design college",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R31",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q12",
+  "query": "色彩模型 RGB CMYK",
+  "persona": "P-LIN",
+  "label": "design college",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R30",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q13",
+  "query": "usability heuristics for AI interfaces",
+  "persona": "P-LINH",
+  "label": "EN→EN design",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R33",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q14",
+  "query": "python for accounting data",
+  "persona": "P-CHEN",
+  "label": "cross-disciplinary",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R29",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q15",
+  "query": "lithography and etching",
+  "persona": "P-LINH",
+  "label": "EN→ZH process",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R20",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q16",
+  "query": "energy band and Fermi level explained",
+  "persona": "P-LINH",
+  "label": "EN→ZH",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R02",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q17",
+  "query": "V_T body effect",
+  "persona": "P-LIN",
+  "label": "symbols",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R03",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R04",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q18",
+  "query": "doping slides",
+  "persona": "P-LIN",
+  "label": "filter correctness",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R06",
+    "k": 3
+   }
+  ],
+  "filters": {
+   "semester": "113-2",
+   "type": "slides"
+  }
+ },
+ {
+  "id": "Q19a",
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-LIN",
+  "label": "restricted: not enrolled",
+  "expect": [
+   {
+    "kind": "stub",
+    "rid": "R14",
+    "value": true
+   },
+   {
+    "kind": "not_in_top",
+    "rid": "R14",
+    "k": 50
+   }
+  ]
+ },
+ {
+  "id": "Q19b",
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-WANG",
+  "label": "restricted: enrolled",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R14",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q19c",
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-GUEST",
+  "label": "restricted: guest",
+  "expect": [
+   {
+    "kind": "absent",
+    "rid": "R14"
+   }
+  ]
+ },
+ {
+  "id": "Q20",
+  "query": "quantum tunneling in MRAM",
+  "persona": "P-LIN",
+  "label": "negative",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "Q21",
+  "query": "organic chemistry reaction mechanisms",
+  "persona": "P-CHEN",
+  "label": "negative",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "Q22",
+  "query": "MOSFET 次臨界 基體效應 筆記",
+  "persona": "P-LIN",
+  "label": "contribution (R35) before/after",
+  "expect": []
+ },
+ {
+  "id": "C-IMG1",
+  "query": "照片太暗，細節看不清楚，要怎麼調整？",
+  "persona": "P-CHEN",
+  "label": "candidate: image (plain language)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "colleges_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "C-IMG2",
+  "query": "照片太暗、對比度很低，怎麼讓細節變清楚？",
+  "persona": "P-CHEN",
+  "label": "candidate: image (plain language)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "colleges_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "C-IMG3",
+  "query": "怎麼讓灰灰暗暗的照片變清楚",
+  "persona": "P-CHEN",
+  "label": "candidate: image (colloquial)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "C-IMG4",
+  "query": "how to fix a dark low-contrast photo",
+  "persona": "P-LINH",
+  "label": "candidate: image EN→ZH",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "crosslang_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "C-IMG5",
+  "query": "直方圖等化",
+  "persona": "P-CHEN",
+  "label": "candidate: image (term)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R31",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "C-ACC1",
+  "query": "預付的房租到期末要怎麼記帳？",
+  "persona": "P-CHEN",
+  "label": "candidate: accounting (plain language)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R25",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "C-ACC2",
+  "query": "期末調整分錄怎麼做",
+  "persona": "P-CHEN",
+  "label": "candidate: accounting",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R25",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "C-ACC3",
+  "query": "how to record prepaid rent at year end",
+  "persona": "P-LINH",
+  "label": "candidate: accounting EN",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "C-SEMI1",
+  "query": "電晶體什麼時候會導通？",
+  "persona": "P-LIN",
+  "label": "candidate: semiconductor (plain language)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "C-DATA1",
+  "query": "怎麼看一組資料的分布？",
+  "persona": "P-CHEN",
+  "label": "candidate: statistics (plain language)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "C-ML1",
+  "query": "What is the difference between PVD and CVD?",
+  "persona": "P-LINH",
+  "label": "candidate: multilingual thin film",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R09",
+    "k": 3
+   },
+   {
+    "kind": "crosslang_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "C-ML2",
+  "query": "how to improve contrast in dark images",
+  "persona": "P-LINH",
+  "label": "candidate: multilingual image",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "crosslang_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "C-COLOR1",
+  "query": "RGB 和 CMYK 差在哪？",
+  "persona": "P-CHEN",
+  "label": "homepage candidate: design",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R30",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "C-GENAI1",
+  "query": "生成式 AI 怎麼產生圖片？",
+  "persona": "P-CHEN",
+  "label": "homepage candidate: AI",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R32",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "D-P1",
+  "query": "MOS capacitor inversion",
+  "persona": "P-LIN",
+  "label": "dev positive",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "D-P2",
+  "query": "CVD vs ALD step coverage",
+  "persona": "P-LINH",
+  "label": "dev positive",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "D-P3",
+  "query": "借貸法則 例題",
+  "persona": "P-CHEN",
+  "label": "dev positive",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "D-P4",
+  "query": "diffusion model basics",
+  "persona": "P-LINH",
+  "label": "dev positive",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "D-N1",
+  "query": "blockchain consensus",
+  "persona": "P-LIN",
+  "label": "dev negative",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "D-N2",
+  "query": "nursing care plan template",
+  "persona": "P-CHEN",
+  "label": "dev negative",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "D-N3",
+  "query": "Shakespeare sonnet analysis",
+  "persona": "P-LINH",
+  "label": "dev negative",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "D-N4",
+  "query": "protein folding",
+  "persona": "P-LIN",
+  "label": "dev negative",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "F-HIST1",
+  "query": "直方圖",
+  "persona": "P-CHEN",
+  "label": "follow-up (defined after run 2): concept from the learning path",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R34",
+    "k": 3
+   },
+   {
+    "kind": "colleges_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "F-HIST2",
+  "query": "累積相對次數",
+  "persona": "P-CHEN",
+  "label": "follow-up (defined after run 2): statistics term used in the formula",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R34",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q23",
+  "query": "Python 直方圖等化 照片太暗",
+  "persona": "P-CHEN",
+  "label": "contribution (R38) before/after approval (defined after run 2)",
+  "expect": []
+ },
+ {
+  "id": "H-1",
+  "query": "照片太暗、對比度低",
+  "persona": "P-CHEN",
+  "label": "homepage chip (defined after run 3)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R37",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "H-2",
+  "query": "調整分錄 練習",
+  "persona": "P-CHEN",
+  "label": "homepage chip = Q08",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R25",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "H-3",
+  "query": "MOSFET 臨界電壓推導",
+  "persona": "P-LIN",
+  "label": "homepage chip (Q05 without spaces)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R01",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R03",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "H-4",
+  "query": "How do diffusion models generate images?",
+  "persona": "P-CHEN",
+  "label": "homepage chip, English (defined after run 3)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R32",
+    "k": 3
+   },
+   {
+    "kind": "crosslang_in_top",
+    "k": 3,
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "H-EN1",
+  "query": "how to fix a dark low-contrast photo",
+  "persona": "P-LINH",
+  "label": "English UI chip = C-IMG4",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R37",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "H-EN2",
+  "query": "adjusting entries practice",
+  "persona": "P-LINH",
+  "label": "English UI chip (defined after run 3)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R25",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "H-EN3",
+  "query": "MOSFET threshold voltage derivation",
+  "persona": "P-LINH",
+  "label": "English UI chip (defined after run 3)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R01",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "H-EN4",
+  "query": "生成式 AI 怎麼產生圖片？",
+  "persona": "P-LINH",
+  "label": "English UI chip, Chinese = C-GENAI1",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R32",
+    "k": 3
+   }
+  ]
+ },
+ {
+  "id": "Q24",
+  "query": "照片太暗、對比度很低，怎麼讓細節變清楚？",
+  "persona": "P-CHEN",
+  "label": "main demo query (= C-IMG2)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R37",
+    "k": 3
+   },
+   {
+    "kind": "in_top",
+    "rid": "R31",
+    "k": 3
+   },
+   {
+    "kind": "excerpts",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "Q25",
+  "query": "What is the difference between PVD and CVD?",
+  "persona": "P-LINH",
+  "label": "multilingual demo (= C-ML1)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R09",
+    "k": 3
+   },
+   {
+    "kind": "crosslang_in_top",
+    "k": 3,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "Q26",
+  "query": "直方圖",
+  "persona": "P-CHEN",
+  "label": "atlas follow-up (= F-HIST1)",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R34",
+    "k": 3
+   },
+   {
+    "kind": "colleges_in_top",
+    "k": 5,
+    "min": 2
+   }
+  ]
+ },
+ {
+  "id": "E-ACC1",
+  "query": "公司付了這個月的水電費，帳要怎麼記？",
+  "persona": "P-CHEN",
+  "label": "final check: everyday accounting (paying a bill)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R24",
+    "k": 3
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R24",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "kind": "in_top",
+    "rid": "R23",
+    "k": 5
+   },
+   {
+    "kind": "excerpts",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "E-ACC2",
+  "query": "用現金買了一台設備，帳要記在哪一邊？",
+  "persona": "P-CHEN",
+  "label": "final check: everyday accounting (buying equipment)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R23",
+    "k": 3
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R23",
+    "numbers": [
+     6,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E-ACC3",
+  "query": "跟廠商買東西，付款前要先核對哪些單據？",
+  "persona": "P-CHEN",
+  "label": "final check: everyday accounting (paying a supplier)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R28",
+    "k": 1
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R28",
+    "numbers": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E-ACC4",
+  "query": "How do I record paying the electricity bill?",
+  "persona": "P-LINH",
+  "label": "final check: everyday accounting, English question",
+  "expect": [
+   {
+    "kind": "in_top",
+    "rid": "R24",
+    "k": 5
+   }
+  ]
+ },
+ {
+  "id": "E-STAT1",
+  "query": "薪水的平均數比中位數高很多，代表什麼？",
+  "persona": "P-CHEN",
+  "label": "reserve demo: statistics in plain words",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R34",
+    "k": 1
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R34",
+    "numbers": [
+     2,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E-DATA1",
+  "query": "怎麼找出帳上金額異常的交易？",
+  "persona": "P-CHEN",
+  "label": "supporting demo: accounting question, answer in the Python course",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R29",
+    "k": 1
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R29",
+    "numbers": [
+     8,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E-UX1",
+  "query": "怎麼判斷一個 AI 介面好不好用？",
+  "persona": "P-CHEN",
+  "label": "final check: design, Chinese question to English checklist",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R33",
+    "k": 1
+   }
+  ]
+ },
+ {
+  "id": "E-ACC5",
+  "query": "付水電費要怎麼記帳？",
+  "persona": "P-CHEN",
+  "label": "final check: everyday accounting with the everyday word 記帳 (rephrasing of E-ACC1)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R24",
+    "k": 3
+   },
+   {
+    "kind": "best_ref",
+    "rid": "R24",
+    "numbers": [
+     2
+    ]
+   },
+   {
+    "kind": "in_top",
+    "rid": "R23",
+    "k": 5
+   },
+   {
+    "kind": "excerpts",
+    "value": true
+   }
+  ]
+ },
+ {
+  "id": "E-UX2",
+  "query": "AI 介面的易用性要注意什麼？",
+  "persona": "P-CHEN",
+  "label": "final check: design, with the everyday word 易用性 (rephrasing of E-UX1)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R33",
+    "k": 1
+   }
+  ]
+ },
+ {
+  "id": "E-UX3",
+  "query": "AI 介面的易用性要注意什麼？",
+  "persona": "P-GUEST",
+  "label": "supporting demo: design, signed-out visitor (= E-UX2 as guest)",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": true
+   },
+   {
+    "kind": "in_top",
+    "rid": "R33",
+    "k": 1
+   },
+   {
+    "kind": "crosslang_in_top",
+    "k": 1,
+    "min": 1
+   }
+  ]
+ },
+ {
+  "id": "D-N5",
+  "query": "區塊鏈的共識機制是什麼？",
+  "persona": "P-CHEN",
+  "label": "development: negative, Chinese (= D-N1); added 11 Dec for τ calibration, before the hybrid run",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "D-N6",
+  "query": "護理計畫要怎麼寫？",
+  "persona": "P-CHEN",
+  "label": "development: negative, Chinese (= D-N2); added 11 Dec for τ calibration, before the hybrid run",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "D-N7",
+  "query": "莎士比亞十四行詩怎麼分析？",
+  "persona": "P-CHEN",
+  "label": "development: negative, Chinese (= D-N3); added 11 Dec for τ calibration, before the hybrid run",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ },
+ {
+  "id": "D-N8",
+  "query": "餐廳菜單怎麼設計比較吸引客人？",
+  "persona": "P-CHEN",
+  "label": "development: negative, Chinese, hospitality (no data in the corpus); added 11 Dec for τ calibration, before the hybrid run",
+  "expect": [
+   {
+    "kind": "gate",
+    "value": false
+   }
+  ]
+ }
+]

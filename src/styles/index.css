@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "./tailwind-theme.css";
+@import "./tokens.css" layer(base);
+@import "./components.css" layer(components);
+
+/* Phone layout (UI_SPEC.md §14), layout only: the primary nav moves to the bottom tab bar, result rows stack. */
+.nv-tabbar--fixed { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-topbar); padding-bottom: env(safe-area-inset-bottom); }
+@media (min-width: 768px) { .nv-tabbar--fixed { display: none; } }
+@media (max-width: 767.98px) {
+  .nv-topbar .nv-nav, .nv-topbar .nv-quicksearch { display: none; }
+  .nv-topbar { gap: 12px; padding: 0 16px; }
+  .nv-topbar .nv-wordmark__en { display: none; }
+  .nv-topbar .nv-demo { white-space: nowrap; }
+  .nv-app { padding-bottom: calc(var(--tabbar-height) + env(safe-area-inset-bottom)); }
+  .nv-container { padding-left: 16px; padding-right: 16px; }
+  .nv-result { grid-template-columns: minmax(0, 1fr); padding: 14px 16px; }
+  .nv-result__aside { grid-column: 1; grid-row: 2; }
+  .nv-result__body { padding-left: 0; }
+  .nv-result__actions { display: none; }
+  .nv-filterbar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .nv-filterbar > * { flex: none; }
+}

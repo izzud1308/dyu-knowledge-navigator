@@ -1,0 +1,3595 @@
+{
+ "primary": {
+  "query": "照片太暗、對比度很低，怎麼讓細節變清楚？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "concepts": [
+    {
+     "id": "K-ENHANCE",
+     "zh": "影像增強",
+     "en": "Image enhancement"
+    }
+   ],
+   "alsoSearching": [
+    "影像增強",
+    "Image enhancement",
+    "影像強化",
+    "對比增強",
+    "提高對比",
+    "增加對比"
+   ],
+   "types": [],
+   "lang": null
+  },
+  "gateOk": true,
+  "counts": {
+   "resources": 5,
+   "passages": 15
+  },
+  "rows": [
+   {
+    "rid": "R37",
+    "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+    "title_en": "Digital Image Processing | Image enhancement: histograms and histogram equalization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "unitTitle": "灰階影像與像素值",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "8 位元灰階影像有 $L = 256$ 個灰階，0 是黑、255 是白。影像增強（image enhancement）就是把原本的灰階重新對應到新的灰階，讓細節更容易被看見。",
+     "highlights": [
+      "細節",
+      "影像增強",
+      "Image enhancement",
+      "image enhancement"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "parts": [],
+     "terms": [
+      "對比",
+      "細節"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     10,
+     12
+    ],
+    "score": 78.925
+   },
+   {
+    "rid": "R31",
+    "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+    "title_en": "Digital Image Processing | Notes on histogram equalization and frequency-domain filtering",
+    "type": "note",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "unitTitle": "什麼時候用哪一種？",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "黃同學（虛構）",
+    "snippet": {
+     "text": "整張照片太暗、對比度低：先試直方圖等化。雜訊很多：低通濾波，或空間域的平均、中值濾波。邊緣模糊：高通濾波或銳化。彩色照片：轉成 HSV，只對 V 做等化，不要對 RGB 三個通道分別做，顏色會跑掉。",
+     "highlights": [
+      "照片",
+      "對比",
+      "對比度"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "parts": [],
+     "terms": [
+      "對比",
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     4
+    ],
+    "score": 67.943
+   },
+   {
+    "rid": "R30",
+    "title": "色彩學｜色彩模型 RGB、CMYK 與 HSV",
+    "title_en": "Color Theory | Color models: RGB, CMYK and HSV",
+    "type": "slides",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "unitTitle": "只調亮度、不改變顏色",
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "courseName": "色彩學",
+    "courseName_en": "Color Theory",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "在 HSV 中只改變 V，可以讓照片變亮或變暗而色相不變。修圖軟體的亮度滑桿也是類似的概念；影像處理在增強彩色照片的對比時，也常只處理亮度通道。",
+     "highlights": [
+      "照片",
+      "對比"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "照片",
+      "對比"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [
+     6,
+     7
+    ],
+    "score": 16.876
+   },
+   {
+    "rid": "R18",
+    "title": "工程數學｜傅立葉級數與傅立葉轉換",
+    "title_en": "Engineering Mathematics | Fourier series and the Fourier transform",
+    "type": "slides",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "unitTitle": "應用：訊號與影像處理中的濾波",
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "courseName": "工程數學",
+    "courseName_en": "Engineering Mathematics",
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "114-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "影像也可以做二維傅立葉轉換：低頻對應大面積的亮度變化，高頻對應邊緣與細節。數位影像處理的頻域濾波，就是在頻率域保留或削弱特定成分。",
+     "highlights": [
+      "細節"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [
+      "頻域濾波 (Frequency-domain filtering)"
+     ],
+     "terms": [
+      "細節"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [
+     10
+    ],
+    "score": 10.621
+   },
+   {
+    "rid": "R34",
+    "title": "統計學(一)｜敘述統計與資料視覺化",
+    "title_en": "Statistics I | Descriptive statistics and data visualization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "unitTitle": "分布的形狀",
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "courseName": "統計學(一)",
+    "courseName_en": "Statistics I",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "114-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "常見形狀有對稱、右偏與左偏。右偏分布（例如所得）的平均數通常大於中位數，報告時要說清楚用的是哪一個。",
+     "highlights": [
+      "清楚"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "清楚"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [
+     7
+    ],
+    "score": 4.626
+   }
+  ],
+  "excerpts": [
+   {
+    "text": "影像增強（image enhancement）就是把原本的灰階重新對應到新的灰階，讓細節更容易被看見。",
+    "rid": "R37",
+    "ref": "slide 3"
+   },
+   {
+    "text": "相鄰區域的亮度差太小，人眼就分辨不出細節，這種情況稱為對比度不足。",
+    "rid": "R37",
+    "ref": "slide 2"
+   },
+   {
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "rid": "R31",
+    "ref": "page 4"
+   }
+  ],
+  "stubs": []
+ },
+ "primaryAfterApproval": {
+  "query": "照片太暗、對比度很低，怎麼讓細節變清楚？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "concepts": [
+    {
+     "id": "K-ENHANCE",
+     "zh": "影像增強",
+     "en": "Image enhancement"
+    }
+   ],
+   "alsoSearching": [
+    "影像增強",
+    "Image enhancement",
+    "影像強化",
+    "對比增強",
+    "提高對比",
+    "增加對比"
+   ],
+   "types": [],
+   "lang": null
+  },
+  "gateOk": true,
+  "counts": {
+   "resources": 6,
+   "passages": 18
+  },
+  "rows": [
+   {
+    "rid": "R37",
+    "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+    "title_en": "Digital Image Processing | Image enhancement: histograms and histogram equalization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "unitTitle": "灰階影像與像素值",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "8 位元灰階影像有 $L = 256$ 個灰階，0 是黑、255 是白。影像增強（image enhancement）就是把原本的灰階重新對應到新的灰階，讓細節更容易被看見。",
+     "highlights": [
+      "細節",
+      "影像增強",
+      "Image enhancement",
+      "image enhancement"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "parts": [],
+     "terms": [
+      "對比",
+      "細節"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     10,
+     12
+    ],
+    "score": 76.597
+   },
+   {
+    "rid": "R38",
+    "title": "用 Python 讓太暗的照片變清楚：直方圖等化實作筆記",
+    "title_en": "Making dark photos clearer with Python: notes on histogram equalization",
+    "type": "note",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "unitTitle": "結果與注意事項",
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "courseName": "人工智慧與Python",
+    "courseName_en": "Artificial Intelligence and Python",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-NC-4.0",
+    "access": "public",
+    "person": "陳同學（虛構）",
+    "snippet": {
+     "text": "等化後，建築和樹的輪廓清楚很多，但天空的雜訊也一起被放大。後來我改用 CLAHE：`cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))`，只處理 V 通道，雜訊比較不明顯。…",
+     "highlights": [
+      "清楚"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "parts": [],
+     "terms": [
+      "清楚",
+      "對比",
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     2,
+     3
+    ],
+    "score": 76.257
+   },
+   {
+    "rid": "R31",
+    "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+    "title_en": "Digital Image Processing | Notes on histogram equalization and frequency-domain filtering",
+    "type": "note",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "unitTitle": "什麼時候用哪一種？",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "黃同學（虛構）",
+    "snippet": {
+     "text": "整張照片太暗、對比度低：先試直方圖等化。雜訊很多：低通濾波，或空間域的平均、中值濾波。邊緣模糊：高通濾波或銳化。彩色照片：轉成 HSV，只對 V 做等化，不要對 RGB 三個通道分別做，顏色會跑掉。",
+     "highlights": [
+      "照片",
+      "對比",
+      "對比度"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "parts": [],
+     "terms": [
+      "對比",
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     4
+    ],
+    "score": 64.941
+   },
+   {
+    "rid": "R30",
+    "title": "色彩學｜色彩模型 RGB、CMYK 與 HSV",
+    "title_en": "Color Theory | Color models: RGB, CMYK and HSV",
+    "type": "slides",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "unitTitle": "只調亮度、不改變顏色",
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "courseName": "色彩學",
+    "courseName_en": "Color Theory",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "在 HSV 中只改變 V，可以讓照片變亮或變暗而色相不變。修圖軟體的亮度滑桿也是類似的概念；影像處理在增強彩色照片的對比時，也常只處理亮度通道。",
+     "highlights": [
+      "照片",
+      "對比"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "照片",
+      "對比"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [
+     6,
+     7
+    ],
+    "score": 15.939
+   },
+   {
+    "rid": "R18",
+    "title": "工程數學｜傅立葉級數與傅立葉轉換",
+    "title_en": "Engineering Mathematics | Fourier series and the Fourier transform",
+    "type": "slides",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "unitTitle": "應用：訊號與影像處理中的濾波",
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "courseName": "工程數學",
+    "courseName_en": "Engineering Mathematics",
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "114-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "影像也可以做二維傅立葉轉換：低頻對應大面積的亮度變化，高頻對應邊緣與細節。數位影像處理的頻域濾波，就是在頻率域保留或削弱特定成分。",
+     "highlights": [
+      "細節"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [
+      "頻域濾波 (Frequency-domain filtering)"
+     ],
+     "terms": [
+      "細節"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [
+     10
+    ],
+    "score": 10.406
+   },
+   {
+    "rid": "R34",
+    "title": "統計學(一)｜敘述統計與資料視覺化",
+    "title_en": "Statistics I | Descriptive statistics and data visualization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "unitTitle": "分布的形狀",
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "courseName": "統計學(一)",
+    "courseName_en": "Statistics I",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "114-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "常見形狀有對稱、右偏與左偏。右偏分布（例如所得）的平均數通常大於中位數，報告時要說清楚用的是哪一個。",
+     "highlights": [
+      "清楚"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "清楚"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [
+     7
+    ],
+    "score": 3.849
+   }
+  ],
+  "excerpts": [
+   {
+    "text": "影像增強（image enhancement）就是把原本的灰階重新對應到新的灰階，讓細節更容易被看見。",
+    "rid": "R37",
+    "ref": "slide 3"
+   },
+   {
+    "text": "相鄰區域的亮度差太小，人眼就分辨不出細節，這種情況稱為對比度不足。",
+    "rid": "R37",
+    "ref": "slide 2"
+   },
+   {
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "rid": "R31",
+    "ref": "page 4"
+   }
+  ],
+  "stubs": []
+ },
+ "multilingual": {
+  "query": "What is the difference between PVD and CVD?",
+  "persona": "P-LINH",
+  "understanding": {
+   "concepts": [
+    {
+     "id": "K-CVD",
+     "zh": "化學氣相沉積",
+     "en": "Chemical vapor deposition"
+    },
+    {
+     "id": "K-PVD",
+     "zh": "物理氣相沉積",
+     "en": "Physical vapor deposition"
+    }
+   ],
+   "alsoSearching": [
+    "化學氣相沉積",
+    "Chemical vapor deposition",
+    "前驅物",
+    "chemical vapor deposition",
+    "cvd",
+    "pecvd"
+   ],
+   "types": [],
+   "lang": null
+  },
+  "gateOk": true,
+  "counts": {
+   "resources": 3,
+   "passages": 13
+  },
+  "rows": [
+   {
+    "rid": "R09",
+    "title": "薄膜工程與實務｜PVD、CVD 與 ALD 比較",
+    "title_en": "Thin Film Engineering and Practice | Comparing PVD, CVD and ALD",
+    "type": "slides",
+    "unit": "slide",
+    "number": 9,
+    "total": 12,
+    "unitTitle": "階梯覆蓋性",
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "courseName": "薄膜工程與實務",
+    "courseName_en": "Thin Film Engineering and Practice",
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "在高深寬比的溝槽中，ALD 覆蓋最均勻，CVD 次之；PVD 具方向性，側壁與底部較薄。",
+     "highlights": [
+      "pvd",
+      "cvd"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "化學氣相沉積 (Chemical vapor deposition)",
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "score": 65.151
+   },
+   {
+    "rid": "R21",
+    "title": "半導體術語中英對照表 Semiconductor Glossary",
+    "title_en": "Semiconductor Glossary (Chinese–English)",
+    "type": "glossary",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "unitTitle": "薄膜與真空",
+    "lang": "mixed",
+    "course": null,
+    "courseName": null,
+    "courseName_en": null,
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "半導體學程同學（虛構）",
+    "snippet": {
+     "text": "…化學氣相沉積｜chemical vapor deposition (CVD)；前驅物｜precursor；原子層沉積｜atomic layer deposition (ALD)；階梯覆蓋性｜step coverage；靶材｜target；真空腔體｜vacuum chamber；…",
+     "highlights": [
+      "cvd",
+      "化學氣相沉積",
+      "Chemical vapor deposition",
+      "前驅物",
+      "chemical vapor deposition",
+      "precursor",
+      "靶材"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "化學氣相沉積 (Chemical vapor deposition)",
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     2,
+     3
+    ],
+    "score": 62.898
+   },
+   {
+    "rid": "R10",
+    "title": "濺鍍製程參數筆記",
+    "title_en": "Notes on sputtering process parameters",
+    "type": "note",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "unitTitle": "常見問題",
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "courseName": "薄膜工程與實務",
+    "courseName_en": "Thin Film Engineering and Practice",
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-NC-4.0",
+    "access": "public",
+    "person": "吳同學（虛構）",
+    "snippet": {
+     "text": "電漿點不起來：先確認真空度與氬氣流量，再看電源。薄膜脫落：基板沒清乾淨，或薄膜應力太大。厚度不均勻：靶材與基板距離、靶材侵蝕的狀況都要檢查。",
+     "highlights": [
+      "靶材"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "物理氣相沉積 (Physical vapor deposition)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     3
+    ],
+    "score": 35.386
+   }
+  ],
+  "excerpts": [
+   {
+    "text": "認識三類薄膜沉積（thin-film deposition）方法：物理氣相沉積（PVD）、化學氣相沉積（CVD）與原子層沉積（ALD），並能依需求選擇。",
+    "rid": "R09",
+    "ref": "slide 1"
+   },
+   {
+    "text": "在高深寬比的溝槽中，ALD 覆蓋最均勻，CVD 次之；PVD 具方向性，側壁與底部較薄。",
+    "rid": "R09",
+    "ref": "slide 9"
+   }
+  ],
+  "stubs": []
+ },
+ "histogram": {
+  "query": "直方圖",
+  "persona": "P-CHEN",
+  "understanding": {
+   "concepts": [
+    {
+     "id": "K-HIST",
+     "zh": "直方圖",
+     "en": "Histogram"
+    }
+   ],
+   "alsoSearching": [
+    "Histogram",
+    "次數分配",
+    "次數分配表",
+    "累積次數",
+    "累積相對次數",
+    "累積分布"
+   ],
+   "types": [],
+   "lang": null
+  },
+  "gateOk": true,
+  "counts": {
+   "resources": 4,
+   "passages": 17
+  },
+  "rows": [
+   {
+    "rid": "R37",
+    "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+    "title_en": "Digital Image Processing | Image enhancement: histograms and histogram equalization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 5,
+    "total": 12,
+    "unitTitle": "從次數到累積分布",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "把每個灰階的像素數 $n_k$ 除以總像素數 $MN$，得到 $p_r(r_k) = n_k / MN$。從 0 一路加到 $k$，就是累積分布函數（CDF），也就是統計學裡的累積相對次數。",
+     "highlights": [
+      "累積相對次數",
+      "累積分布"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "直方圖 (Histogram)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12
+    ],
+    "score": 47.215
+   },
+   {
+    "rid": "R34",
+    "title": "統計學(一)｜敘述統計與資料視覺化",
+    "title_en": "Statistics I | Descriptive statistics and data visualization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 4,
+    "total": 10,
+    "unitTitle": "次數分配表",
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "courseName": "統計學(一)",
+    "courseName_en": "Statistics I",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "114-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "把數值資料分成幾組，記錄每一組的次數、相對次數（次數 ÷ 總數）與累積相對次數。例：50 位同學的每日通勤時間，以 10 分鐘為一組整理。",
+     "highlights": [
+      "累積相對次數"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "直方圖 (Histogram)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "score": 44.704
+   },
+   {
+    "rid": "R29",
+    "title": "人工智慧與Python｜用 pandas 整理會計資料",
+    "title_en": "AI and Python | Organizing accounting data with pandas",
+    "type": "slides",
+    "unit": "slide",
+    "number": 8,
+    "total": 10,
+    "unitTitle": "用直方圖看金額分布",
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "courseName": "人工智慧與Python",
+    "courseName_en": "Artificial Intelligence and Python",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "115-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "`df[\"金額\"].plot.hist(bins=20)` 畫出直方圖。大部分交易落在哪個金額區間一目了然，也比較容易發現異常的大額交易。",
+     "highlights": [
+      "直方",
+      "直方圖"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "直方圖 (Histogram)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     8,
+     10
+    ],
+    "score": 43.683
+   },
+   {
+    "rid": "R31",
+    "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+    "title_en": "Digital Image Processing | Notes on histogram equalization and frequency-domain filtering",
+    "type": "note",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "unitTitle": "直方圖等化",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "黃同學（虛構）",
+    "snippet": {
+     "text": "這週老師用一張晚上拍的街景示範：整張照片太暗，直方圖的長條幾乎都擠在最左邊。直方圖等化的想法很直覺，就是讓每一段亮度分到差不多數量的像素，對比自然就拉開了。公式是 $s_k = (L-1)\\sum_{j=0}^{k} p_r(r_j)$。…",
+     "highlights": [
+      "直方",
+      "直方圖"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "直方圖 (Histogram)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     4
+    ],
+    "score": 40.961
+   }
+  ],
+  "excerpts": [
+   {
+    "text": "`df[\"金額\"].plot.hist(bins=20)` 畫出直方圖。",
+    "rid": "R29",
+    "ref": "slide 8"
+   },
+   {
+    "text": "先清理再分析；groupby 與樞紐分析對應會計的彙總；describe 與直方圖幫你看懂分布、找出需要追查的交易。",
+    "rid": "R29",
+    "ref": "slide 10"
+   },
+   {
+    "text": "從 0 一路加到 $k$，就是累積分布函數（CDF），也就是統計學裡的累積相對次數。",
+    "rid": "R37",
+    "ref": "slide 5"
+   }
+  ],
+  "stubs": []
+ },
+ "contribAfter": {
+  "query": "Python 直方圖等化 照片太暗",
+  "persona": "P-CHEN",
+  "understanding": {
+   "concepts": [
+    {
+     "id": "K-PYDATA",
+     "zh": "Python 資料處理",
+     "en": "Data processing with Python"
+    },
+    {
+     "id": "K-HISTEQ",
+     "zh": "直方圖等化",
+     "en": "Histogram equalization"
+    }
+   ],
+   "alsoSearching": [
+    "Python 資料處理",
+    "Data processing with Python",
+    "資料清理",
+    "資料處理",
+    "data processing with python",
+    "pandas"
+   ],
+   "types": [],
+   "lang": null
+  },
+  "gateOk": true,
+  "counts": {
+   "resources": 6,
+   "passages": 20
+  },
+  "rows": [
+   {
+    "rid": "R38",
+    "title": "用 Python 讓太暗的照片變清楚：直方圖等化實作筆記",
+    "title_en": "Making dark photos clearer with Python: notes on histogram equalization",
+    "type": "note",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "unitTitle": "為什麼要做",
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "courseName": "人工智慧與Python",
+    "courseName_en": "Artificial Intelligence and Python",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-NC-4.0",
+    "access": "public",
+    "person": "陳同學（虛構）",
+    "snippet": {
+     "text": "用 Python 讓太暗的照片變清楚：直方圖等化實作筆記「人工智慧與Python」的期末專題要用一批晚上在校園拍的照片做分類，可是很多照片太暗，連我自己都看不清楚。我用「照片太暗」去搜尋，找到數位影像處理課的投影片，才知道這個方法叫直方圖等化。…",
+     "highlights": [
+      "python",
+      "直方",
+      "照片",
+      "直方圖等化"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "Python 資料處理 (Data processing with Python)",
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "parts": [],
+     "terms": [
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     2
+    ],
+    "score": 72.593
+   },
+   {
+    "rid": "R31",
+    "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+    "title_en": "Digital Image Processing | Notes on histogram equalization and frequency-domain filtering",
+    "type": "note",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "unitTitle": "直方圖等化",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "115-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "黃同學（虛構）",
+    "snippet": {
+     "text": "這週老師用一張晚上拍的街景示範：整張照片太暗，直方圖的長條幾乎都擠在最左邊。直方圖等化的想法很直覺，就是讓每一段亮度分到差不多數量的像素，對比自然就拉開了。公式是 $s_k = (L-1)\\sum_{j=0}^{k} p_r(r_j)$。…",
+     "highlights": [
+      "直方",
+      "照片",
+      "直方圖等化"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "parts": [],
+     "terms": [
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     4
+    ],
+    "score": 44.751
+   },
+   {
+    "rid": "R37",
+    "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+    "title_en": "Digital Image Processing | Image enhancement: histograms and histogram equalization",
+    "type": "slides",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "unitTitle": "本週目標",
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "courseName": "數位影像處理",
+    "courseName_en": "Digital Image Processing",
+    "unitName": "多媒體數位內容學士學位學程",
+    "unitName_en": "Multimedia Digital Content",
+    "college": "設計暨藝術學院",
+    "college_en": "College of Design and Arts",
+    "semester": "114-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "讀懂灰階直方圖：一眼看出影像太暗、太亮或對比不足。用直方圖等化（histogram equalization）自動拉開亮度分布。知道彩色照片要怎麼做，以及這個方法的限制。",
+     "highlights": [
+      "直方",
+      "照片",
+      "直方圖等化",
+      "Histogram equalization",
+      "histogram equalization"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "parts": [],
+     "terms": [
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     2,
+     4,
+     6,
+     8,
+     9,
+     11,
+     12
+    ],
+    "score": 44.746
+   },
+   {
+    "rid": "R29",
+    "title": "人工智慧與Python｜用 pandas 整理會計資料",
+    "title_en": "AI and Python | Organizing accounting data with pandas",
+    "type": "slides",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "unitTitle": "資料清理",
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "courseName": "人工智慧與Python",
+    "courseName_en": "Artificial Intelligence and Python",
+    "unitName": "會計與資訊管理學系",
+    "unitName_en": "Accounting and Information Management",
+    "college": "管理學院",
+    "college_en": "College of Management",
+    "semester": "115-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "常見問題：金額欄位被讀成文字、日期格式不一致、同一個科目有不同寫法。用 `pd.to_numeric`、`pd.to_datetime` 與對照表統一格式。",
+     "highlights": []
+    },
+    "why": {
+     "sim": null,
+     "concepts": [
+      "Python 資料處理 (Data processing with Python)"
+     ],
+     "parts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     3,
+     8,
+     10
+    ],
+    "score": 39.753
+   }
+  ],
+  "excerpts": [
+   {
+    "text": "用 Python 讓太暗的照片變清楚：直方圖等化實作筆記",
+    "rid": "R38",
+    "ref": "page 1"
+   },
+   {
+    "text": "用直方圖等化（histogram equalization）自動拉開亮度分布。",
+    "rid": "R37",
+    "ref": "slide 1"
+   },
+   {
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "rid": "R31",
+    "ref": "page 4"
+   },
+   {
+    "text": "我用「照片太暗」去搜尋，找到數位影像處理課的投影片，才知道這個方法叫直方圖等化。",
+    "rid": "R38",
+    "ref": "page 1"
+   }
+  ],
+  "stubs": []
+ },
+ "chips": {
+  "照片太暗、對比度低": [
+   "R31 page 4",
+   "R37 slide 2",
+   "R30 slide 6"
+  ],
+  "調整分錄 練習": [
+   "R26 page 5",
+   "R25 page 1",
+   "R24 page 3"
+  ],
+  "MOSFET 臨界電壓推導": [
+   "R03 page 1",
+   "R01 slide 14",
+   "R04 page 1"
+  ],
+  "how do diffusion models work": [
+   "R32 slide 6",
+   "R16 record 0"
+  ],
+  "how to fix a dark low-contrast photo": [
+   "R37 slide 3",
+   "R31 page 4",
+   "R18 slide 10"
+  ],
+  "adjusting entries practice": [
+   "R26 page 5",
+   "R24 page 3",
+   "R25 page 1"
+  ],
+  "MOSFET threshold voltage derivation": [
+   "R03 page 1",
+   "R04 page 1",
+   "R01 slide 14"
+  ],
+  "生成式 AI 怎麼產生圖片？": [
+   "R32 slide 6",
+   "R28 slide 9",
+   "R33 page 1"
+  ]
+ },
+ "weak": {
+  "query": "quantum tunneling in MRAM",
+  "persona": "P-CHEN",
+  "understanding": {
+   "concepts": [],
+   "alsoSearching": [],
+   "types": [],
+   "lang": null
+  },
+  "gateOk": false,
+  "counts": {
+   "resources": 0,
+   "passages": 0
+  },
+  "rows": [],
+  "excerpts": [],
+  "stubs": []
+ },
+ "restricted": {
+  "query": "電子學(一) 第9週講義",
+  "persona": "P-LIN",
+  "understanding": {
+   "concepts": [],
+   "alsoSearching": [],
+   "types": [
+    "slides"
+   ],
+   "lang": null
+  },
+  "gateOk": true,
+  "counts": {
+   "resources": 8,
+   "passages": 19
+  },
+  "rows": [
+   {
+    "rid": "R15",
+    "title": "電子學(二)｜期中複習指引",
+    "title_en": "Electronics II | Midterm review guide",
+    "type": "study_guide",
+    "unit": "page",
+    "number": 3,
+    "total": 4,
+    "unitTitle": "建議的複習順序",
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "courseName": "電子學(二)",
+    "courseName_en": "Electronics II",
+    "unitName": "電機工程學系",
+    "unitName_en": "Electrical Engineering",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "115-1",
+    "provenance": "simulated_integration",
+    "license": "DYU-INTERNAL",
+    "access": "dyu_internal",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "先整理公式表，再做課本習題與實驗數據的分析。這份指引只列出主題，不包含考試題目。",
+     "highlights": []
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [],
+    "score": 6.56
+   },
+   {
+    "rid": "R07",
+    "title": "固態電子學｜摻雜濃度與費米能階筆記",
+    "title_en": "Solid-State Electronics | Notes on doping concentration and the Fermi level",
+    "type": "note",
+    "unit": "page",
+    "number": 2,
+    "total": 3,
+    "unitTitle": "例題",
+    "lang": "zh-Hant",
+    "course": "EE-SSE",
+    "courseName": "固態電子學",
+    "courseName_en": "Solid-State Electronics",
+    "unitName": "電機工程學系",
+    "unitName_en": "Electrical Engineering",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "114-1",
+    "provenance": "original_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "李同學（虛構）",
+    "snippet": {
+     "text": "$N_D = 10^{16}\\ \\mathrm{cm^{-3}}$，$n_i = 10^{10}\\ \\mathrm{cm^{-3}}$，$kT = 0.0259$ eV。…",
+     "highlights": []
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [],
+    "score": 6.363
+   },
+   {
+    "rid": "R03",
+    "title": "電子學(二)｜MOSFET 臨界電壓推導筆記",
+    "title_en": "Electronics II | Notes on deriving the MOSFET threshold voltage",
+    "type": "note",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "unitTitle": "MOSFET 的工作區",
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "courseName": "電子學(二)",
+    "courseName_en": "Electronics II",
+    "unitName": "電機工程學系",
+    "unitName_en": "Electrical Engineering",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "114-2",
+    "provenance": "original_demo",
+    "license": "CC-BY-NC-4.0",
+    "access": "public",
+    "person": "張同學（虛構）",
+    "snippet": {
+     "text": "截止區：$V_{GS} < V_T$，幾乎沒有電流。三極管區：$V_{DS}$ 小，電流隨 $V_{DS}$ 增加。飽和區：$V_{DS} \\ge V_{GS} - V_T$，電流主要由 $V_{GS}$ 決定。",
+     "highlights": []
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "matchingUnits": [],
+    "score": 6.004
+   },
+   {
+    "rid": "R02",
+    "title": "半導體元件物理｜能帶與費米能階",
+    "title_en": "Semiconductor Device Physics | Energy bands and the Fermi level",
+    "type": "slides",
+    "unit": "slide",
+    "number": 5,
+    "total": 12,
+    "unitTitle": "電子與電洞",
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "courseName": "半導體元件物理",
+    "courseName_en": "Semiconductor Device Physics",
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "113-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "電子跳到導帶後，價帶留下的空位稱為電洞，電洞可視為帶正電的載子。",
+     "highlights": [
+      "電子"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "matchingUnits": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "score": 3.488
+   },
+   {
+    "rid": "R06",
+    "title": "半導體物理｜摻雜與載子濃度",
+    "title_en": "Semiconductor Physics | Doping and carrier concentration",
+    "type": "slides",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "unitTitle": "施體與 n 型半導體",
+    "lang": "zh-Hant",
+    "course": "EE-SEMIPHYS",
+    "courseName": "半導體物理",
+    "courseName_en": "Semiconductor Physics",
+    "unitName": "電機工程學系",
+    "unitName_en": "Electrical Engineering",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "113-2",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "磷、砷等五價原子提供多餘的電子，稱為施體。以施體摻雜的矽是 n 型半導體，電子為多數載子。",
+     "highlights": [
+      "電子"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "matchingUnits": [
+     1,
+     3,
+     4,
+     7
+    ],
+    "score": 3.155
+   },
+   {
+    "rid": "R01",
+    "title": "半導體元件物理｜MOS 電容與臨界電壓推導",
+    "title_en": "Semiconductor Device Physics | MOS capacitor and threshold voltage derivation",
+    "type": "slides",
+    "unit": "slide",
+    "number": 6,
+    "total": 14,
+    "unitTitle": "反轉",
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "courseName": "半導體元件物理",
+    "courseName_en": "Semiconductor Device Physics",
+    "unitName": "半導體學士學位學程",
+    "unitName_en": "Bachelor Program in Semiconductor",
+    "college": "工學院",
+    "college_en": "College of Engineering",
+    "semester": "114-1",
+    "provenance": "synthetic_demo",
+    "license": "CC-BY-4.0",
+    "access": "public",
+    "person": "示範教師 A / Demo Lecturer A",
+    "snippet": {
+     "text": "$V_G$ 繼續增加，表面的電子濃度超過電洞濃度，形成反轉層；當表面電子濃度等於基體電洞濃度時稱為強反轉。",
+     "highlights": [
+      "電子"
+     ]
+    },
+    "why": {
+     "sim": null,
+     "concepts": [],
+     "parts": [],
+     "terms": [
+      "電子"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "type"
+     ]
+    },
+    "matchingUnits": [
+     6,
+     9
+    ],
+    "score": 3.08
+   }
+  ],
+  "excerpts": [],
+  "stubs": [
+   "R14"
+  ]
+ },
+ "viewer": {
+  "rid": "R37",
+  "slides": [
+   {
+    "n": 1,
+    "title": "本週目標",
+    "hits": [
+     "照片",
+     "對比"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "為什麼照片會灰灰暗暗？",
+    "hits": [
+     "照片",
+     "對比",
+     "細節",
+     "對比度"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "灰階影像與像素值",
+    "hits": [
+     "細節",
+     "影像增強",
+     "Image enhancement",
+     "image enhancement"
+    ]
+   },
+   {
+    "n": 4,
+    "title": "灰階直方圖",
+    "hits": [
+     "照片",
+     "對比"
+    ]
+   },
+   {
+    "n": 5,
+    "title": "從次數到累積分布",
+    "hits": []
+   },
+   {
+    "n": 6,
+    "title": "直方圖等化的公式",
+    "hits": [
+     "對比"
+    ]
+   },
+   {
+    "n": 7,
+    "title": "計算範例：8 個灰階、100 個像素",
+    "hits": []
+   },
+   {
+    "n": 8,
+    "title": "等化前後比較",
+    "hits": [
+     "清楚"
+    ]
+   },
+   {
+    "n": 9,
+    "title": "彩色照片怎麼辦？",
+    "hits": [
+     "照片"
+    ]
+   },
+   {
+    "n": 10,
+    "title": "限制與注意事項",
+    "hits": [
+     "對比"
+    ]
+   },
+   {
+    "n": 11,
+    "title": "另一條路：頻域濾波",
+    "hits": []
+   },
+   {
+    "n": 12,
+    "title": "本週重點",
+    "hits": [
+     "對比",
+     "對比度"
+    ]
+   }
+  ],
+  "matching": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   12
+  ]
+ },
+ "wizard": {
+  "pages": [
+   {
+    "n": 1,
+    "title": "為什麼要做",
+    "chars": 191
+   },
+   {
+    "n": 2,
+    "title": "程式",
+    "chars": 393
+   },
+   {
+    "n": 3,
+    "title": "結果與注意事項",
+    "chars": 164
+   }
+  ],
+  "conceptAliasCounts": [
+   {
+    "id": "K-COLOR",
+    "zh": "色彩模型",
+    "en": "Color models",
+    "n": 6
+   },
+   {
+    "id": "K-PYDATA",
+    "zh": "Python 資料處理",
+    "en": "Data processing with Python",
+    "n": 3
+   },
+   {
+    "id": "K-HIST",
+    "zh": "直方圖",
+    "en": "Histogram",
+    "n": 3
+   },
+   {
+    "id": "K-HISTEQ",
+    "zh": "直方圖等化",
+    "en": "Histogram equalization",
+    "n": 2
+   },
+   {
+    "id": "K-DESCSTAT",
+    "zh": "敘述統計",
+    "en": "Descriptive statistics",
+    "n": 2
+   },
+   {
+    "id": "K-ENHANCE",
+    "zh": "影像增強",
+    "en": "Image enhancement",
+    "n": 1
+   }
+  ],
+  "courseVotes": [
+   {
+    "id": "MDC-DIP",
+    "name": "數位影像處理",
+    "n": 4
+   },
+   {
+    "id": "AIM-STAT1",
+    "name": "統計學(一)",
+    "n": 2
+   },
+   {
+    "id": "AIM-AIPY",
+    "name": "人工智慧與Python",
+    "n": 1
+   },
+   {
+    "id": "MDC-COLOR",
+    "name": "色彩學",
+    "n": 1
+   }
+  ],
+  "cjkShareExcludingCode": 0.61,
+  "totalChars": 566,
+  "page1": "用 Python 讓太暗的照片變清楚：直方圖等化實作筆記\n\n「人工智慧與Python」的期末專題要用一批晚上在校園拍的照片做分類，可是很多照片太暗，連我自己都看不清楚。我用「照片太暗」去搜尋，找到數位影像處理課的投影片，才知道這個方法叫直方圖等化。\n\n原理其實不難：先算出每個亮度有多少像素（直方圖），再把累積相對次數乘上 255，當成新的亮度。累積相對次數就是我上學期在統計學(一)學過的東西。",
+  "extracted": {
+   "pages": 3,
+   "chars": 748,
+   "formulas": 0
+  },
+  "flags": "none"
+ },
+ "reviewSimilar": [
+  {
+   "r38page": 1,
+   "chunk": "R31-p01",
+   "rid": "R31",
+   "unit": "page",
+   "number": 1,
+   "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+   "unitTitle": "直方圖等化",
+   "cos": 0.24
+  },
+  {
+   "r38page": 1,
+   "chunk": "R37-s01",
+   "rid": "R37",
+   "unit": "slide",
+   "number": 1,
+   "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+   "unitTitle": "本週目標",
+   "cos": 0.21
+  },
+  {
+   "r38page": 1,
+   "chunk": "R30-s06",
+   "rid": "R30",
+   "unit": "slide",
+   "number": 6,
+   "title": "色彩學｜色彩模型 RGB、CMYK 與 HSV",
+   "unitTitle": "只調亮度、不改變顏色",
+   "cos": 0.17
+  }
+ ],
+ "coverage": {
+  "dataImage": {
+   "courses": [
+    {
+     "id": "AIM-STAT1",
+     "name": "統計學(一)",
+     "college": "管理學院"
+    },
+    {
+     "id": "AIM-AIPY",
+     "name": "人工智慧與Python",
+     "college": "管理學院"
+    },
+    {
+     "id": "MDC-COLOR",
+     "name": "色彩學",
+     "college": "設計暨藝術學院"
+    },
+    {
+     "id": "MDC-DIP",
+     "name": "數位影像處理",
+     "college": "設計暨藝術學院"
+    },
+    {
+     "id": "SEMI-EMATH",
+     "name": "工程數學",
+     "college": "工學院"
+    }
+   ],
+   "rows": [
+    {
+     "concept": "K-DESCSTAT",
+     "zh": "敘述統計",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 1,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-HIST",
+     "zh": "直方圖",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 1,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-PYDATA",
+     "zh": "Python 資料處理",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-COLOR",
+     "zh": "色彩模型",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-ENHANCE",
+     "zh": "影像增強",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-HISTEQ",
+     "zh": "直方圖等化",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-FREQFILT",
+     "zh": "頻域濾波",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 1,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-FOURIER",
+     "zh": "傅立葉分析",
+     "cells": [
+      {
+       "course": "AIM-STAT1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "AIM-AIPY",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-COLOR",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "MDC-DIP",
+       "n": 2,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-EMATH",
+       "n": 2,
+       "mapped": true
+      }
+     ]
+    }
+   ]
+  },
+  "devices": {
+   "courses": [
+    {
+     "id": "EE-SEMIPHYS",
+     "name": "半導體物理"
+    },
+    {
+     "id": "EE-SSE",
+     "name": "固態電子學"
+    },
+    {
+     "id": "SEMI-DEVPHY",
+     "name": "半導體元件物理"
+    },
+    {
+     "id": "EE-ELEC1",
+     "name": "電子學(一)"
+    },
+    {
+     "id": "EE-ELEC2",
+     "name": "電子學(二)"
+    },
+    {
+     "id": "EE-ELAB",
+     "name": "電子電路學實驗"
+    }
+   ],
+   "rows": [
+    {
+     "concept": "K-BAND",
+     "zh": "能帶",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "EE-SSE",
+       "n": 0,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-FERMI",
+     "zh": "費米能階",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "EE-SSE",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 3,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 2,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-DOPING",
+     "zh": "摻雜",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "EE-SSE",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 3,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 2,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-PN",
+     "zh": "pn 接面",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-SSE",
+       "n": 0,
+       "mapped": true
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 1,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-MOSCAP",
+     "zh": "MOS 電容",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-SSE",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 2,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    },
+    {
+     "concept": "K-VT",
+     "zh": "臨界電壓",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-SSE",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 3,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 1,
+       "mapped": true
+      }
+     ]
+    },
+    {
+     "concept": "K-MOSFET",
+     "zh": "金氧半場效電晶體",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-SSE",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 1,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 3,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 1,
+       "mapped": true
+      }
+     ]
+    },
+    {
+     "concept": "K-BODY",
+     "zh": "基體效應",
+     "cells": [
+      {
+       "course": "EE-SEMIPHYS",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-SSE",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "SEMI-DEVPHY",
+       "n": 2,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELEC1",
+       "n": 0,
+       "mapped": false
+      },
+      {
+       "course": "EE-ELEC2",
+       "n": 3,
+       "mapped": true
+      },
+      {
+       "course": "EE-ELAB",
+       "n": 0,
+       "mapped": false
+      }
+     ]
+    }
+   ]
+  },
+  "coursesWithoutResources": [
+   "電子學(一)",
+   "電路學",
+   "電磁學",
+   "基本電學",
+   "材料科學與工程導論",
+   "電子學",
+   "半導體封測技術與實務",
+   "半導體設備系統實務",
+   "半導體製程技術",
+   "中級會計(一)",
+   "大學入門(二)"
+  ],
+  "mappedButEmpty": [
+   "半導體元件物理｜次臨界導通",
+   "固態電子學｜能帶",
+   "固態電子學｜pn 接面",
+   "半導體設備真空系統實務｜物理氣相沉積",
+   "初級會計(二)｜財務報表"
+  ],
+  "restrictedNotCounted": [
+   {
+    "rid": "R14",
+    "course": "電子學(一)"
+   }
+  ]
+ },
+ "exploreAIM": [
+  {
+   "id": "AIM-ACC1",
+   "name": "初級會計(一)",
+   "year": 1,
+   "resources": [
+    "R23",
+    "R24",
+    "R26"
+   ],
+   "concepts": [
+    "會計恆等式",
+    "借貸法則",
+    "分錄"
+   ]
+  },
+  {
+   "id": "AIM-ACC2",
+   "name": "初級會計(二)",
+   "year": 1,
+   "resources": [
+    "R25"
+   ],
+   "concepts": [
+    "權責發生制",
+    "調整分錄",
+    "財務報表"
+   ]
+  },
+  {
+   "id": "AIM-IACC1",
+   "name": "中級會計(一)",
+   "year": 2,
+   "resources": [],
+   "concepts": [
+    "財務報表",
+    "權責發生制"
+   ]
+  },
+  {
+   "id": "AIM-STAT1",
+   "name": "統計學(一)",
+   "year": 2,
+   "resources": [
+    "R34"
+   ],
+   "concepts": [
+    "敘述統計",
+    "直方圖"
+   ]
+  },
+  {
+   "id": "AIM-AIS",
+   "name": "會計資訊系統",
+   "year": 2,
+   "resources": [
+    "R28"
+   ],
+   "concepts": [
+    "會計資訊系統",
+    "分錄"
+   ]
+  },
+  {
+   "id": "AIM-AIPY",
+   "name": "人工智慧與Python",
+   "year": 2,
+   "resources": [
+    "R29"
+   ],
+   "concepts": [
+    "Python 資料處理"
+   ]
+  }
+ ],
+ "courseDIP": [
+  {
+   "rid": "R31",
+   "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+   "type": "note",
+   "semester": "115-1",
+   "provenance": "original_demo",
+   "license": "CC-BY-4.0",
+   "size": 4,
+   "person": "黃同學（虛構）"
+  },
+  {
+   "rid": "R37",
+   "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+   "type": "slides",
+   "semester": "114-2",
+   "provenance": "synthetic_demo",
+   "license": "CC-BY-4.0",
+   "size": 12,
+   "person": "示範教師 A / Demo Lecturer A"
+  }
+ ],
+ "courseDIPRelated": [
+  {
+   "id": "AIM-STAT1",
+   "name": "統計學(一)",
+   "unit": "會計與資訊管理學系",
+   "shared": [
+    "直方圖"
+   ]
+  },
+  {
+   "id": "MDC-COLOR",
+   "name": "色彩學",
+   "unit": "多媒體數位內容學士學位學程",
+   "shared": [
+    "色彩模型"
+   ]
+  }
+ ],
+ "palette": {
+  "typed": "直方",
+  "concepts": [
+   {
+    "id": "K-HISTEQ",
+    "zh": "直方圖等化",
+    "en": "Histogram equalization",
+    "resources": 2
+   },
+   {
+    "id": "K-HIST",
+    "zh": "直方圖",
+    "en": "Histogram",
+    "resources": 4
+   }
+  ],
+  "courses": []
+ },
+ "supporting": {
+  "accountingData": {
+   "query": "怎麼找出帳上金額異常的交易？",
+   "persona": "P-CHEN",
+   "understanding": {
+    "concepts": [],
+    "alsoSearching": [],
+    "types": [],
+    "lang": null
+   },
+   "gateOk": true,
+   "counts": {
+    "resources": 6,
+    "passages": 21
+   },
+   "rows": [
+    {
+     "rid": "R29",
+     "title": "人工智慧與Python｜用 pandas 整理會計資料",
+     "title_en": "AI and Python | Organizing accounting data with pandas",
+     "type": "slides",
+     "unit": "slide",
+     "number": 9,
+     "total": 10,
+     "unitTitle": "找出異常交易",
+     "lang": "zh-Hant",
+     "course": "AIM-AIPY",
+     "courseName": "人工智慧與Python",
+     "courseName_en": "Artificial Intelligence and Python",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "115-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "把超過第三四分位數加 1.5 倍四分位距的交易列出來，交給同學人工確認。程式只負責找出候選，判斷仍然要靠人。",
+      "highlights": [
+       "找出",
+       "交易"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "異常",
+       "找出",
+       "交易"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "score": 19.528
+    },
+    {
+     "rid": "R24",
+     "title": "分錄練習筆記",
+     "title_en": "Journal entry practice notes",
+     "type": "note",
+     "unit": "page",
+     "number": 1,
+     "total": 4,
+     "unitTitle": "我的記分錄步驟",
+     "lang": "zh-Hant",
+     "course": "AIM-ACC1",
+     "courseName": "初級會計(一)",
+     "courseName_en": "Elementary Accounting I",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "113-1",
+     "provenance": "original_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "劉學長（虛構，2025 年畢業）",
+     "snippet": {
+      "text": "1. 這筆交易影響哪兩個（以上）科目？2. 每個科目屬於資產、負債、權益、收入還是費用？3. 增加還是減少？依借貸法則決定借或貸。4. 最後檢查借貸金額是否相等。",
+      "highlights": [
+       "金額",
+       "交易"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "金額",
+       "交易"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      1
+     ],
+     "score": 7.562
+    },
+    {
+     "rid": "R12",
+     "title": "半導體設備真空系統實務｜實驗手冊：抽氣與漏氣檢測",
+     "title_en": "Semiconductor Equipment Vacuum Systems Practice | Lab manual: pump-down and leak detection",
+     "type": "lab",
+     "unit": "page",
+     "number": 5,
+     "total": 6,
+     "unitTitle": "氦氣測漏",
+     "lang": "zh-Hant",
+     "course": "SEMI-VAC",
+     "courseName": "半導體設備真空系統實務",
+     "courseName_en": "Semiconductor Equipment Vacuum Systems Practice",
+     "unitName": "半導體學士學位學程",
+     "unitName_en": "Bachelor Program in Semiconductor",
+     "college": "工學院",
+     "college_en": "College of Engineering",
+     "semester": "114-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "用氦氣噴槍沿著法蘭與接頭噴氦，搭配氦氣測漏儀找出漏點。由上往下、由近往遠逐段檢查。",
+      "highlights": [
+       "找出"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "找出"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      5
+     ],
+     "score": 5.524
+    },
+    {
+     "rid": "R28",
+     "title": "會計資訊系統｜交易循環與內部控制",
+     "title_en": "Accounting Information Systems | Transaction cycles and internal control",
+     "type": "slides",
+     "unit": "slide",
+     "number": 10,
+     "total": 10,
+     "unitTitle": "本章重點",
+     "lang": "zh-Hant",
+     "course": "AIM-AIS",
+     "courseName": "會計資訊系統",
+     "courseName_en": "Accounting Information Systems",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "114-2",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "交易循環說明資料從哪裡來；內部控制確保資料可信。",
+      "highlights": [
+       "交易"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "交易"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      1,
+      2,
+      3,
+      9,
+      10
+     ],
+     "score": 4.594
+    },
+    {
+     "rid": "R23",
+     "title": "初級會計(一)｜會計恆等式與借貸法則",
+     "title_en": "Elementary Accounting I | The accounting equation and debit-credit rules",
+     "type": "slides",
+     "unit": "slide",
+     "number": 3,
+     "total": 12,
+     "unitTitle": "交易對恆等式的影響",
+     "lang": "zh-Hant",
+     "course": "AIM-ACC1",
+     "courseName": "初級會計(一)",
+     "courseName_en": "Elementary Accounting I",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "114-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "例：業主投資現金 100,000 元，資產（現金）增加 100,000，權益（業主資本）也增加 100,000。",
+      "highlights": []
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "交易"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "score": 4.255
+    },
+    {
+     "rid": "R25",
+     "title": "初級會計(二)｜調整分錄練習",
+     "title_en": "Elementary Accounting II | Adjusting entries practice",
+     "type": "exercises",
+     "unit": "page",
+     "number": 1,
+     "total": 5,
+     "unitTitle": "為什麼要做調整分錄",
+     "lang": "zh-Hant",
+     "course": "AIM-ACC2",
+     "courseName": "初級會計(二)",
+     "courseName_en": "Elementary Accounting II",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "113-2",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "在權責發生制下，收入在賺得時認列、費用在發生時認列。期末時有些交易已經發生但還沒入帳，或已經入帳但跨越了期間，就要用調整分錄修正。",
+      "highlights": [
+       "交易"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "交易"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      1
+     ],
+     "score": 3.041
+    }
+   ],
+   "excerpts": [],
+   "stubs": []
+  },
+  "designGuest": {
+   "query": "AI 介面的易用性要注意什麼？",
+   "persona": "P-GUEST",
+   "understanding": {
+    "concepts": [
+     {
+      "id": "K-UXHEUR",
+      "zh": "可用性原則",
+      "en": "Usability heuristics"
+     }
+    ],
+    "alsoSearching": [
+     "可用性原則",
+     "Usability heuristics",
+     "使用性原則",
+     "啟發式評估",
+     "usability heuristics",
+     "heuristic evaluation"
+    ],
+    "types": [],
+    "lang": null
+   },
+   "gateOk": true,
+   "counts": {
+    "resources": 3,
+    "passages": 7
+   },
+   "rows": [
+    {
+     "rid": "R33",
+     "title": "AI 介面可用性檢查清單",
+     "title_en": "Usability Heuristics Checklist for AI Interfaces",
+     "type": "study_guide",
+     "unit": "page",
+     "number": 3,
+     "total": 3,
+     "unitTitle": "Using the checklist",
+     "lang": "en",
+     "course": "AIID-UIUX",
+     "courseName": "AI UI/UX設計",
+     "courseName_en": "AI UI/UX Design",
+     "unitName": "AI創新設計學士學位學程",
+     "unitName_en": "AI Innovation Design",
+     "college": "設計暨藝術學院",
+     "college_en": "College of Design and Arts",
+     "semester": "115-1",
+     "provenance": "original_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "Tran (fictional)",
+     "snippet": {
+      "text": "Walk through each screen with the checklist during a heuristic evaluation, note problems with their severity, and test the most serious ones with real…",
+      "highlights": [
+       "heuristic evaluation"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [
+       "可用性原則 (Usability heuristics)"
+      ],
+      "parts": [],
+      "terms": [
+       "介面",
+       "ai"
+      ],
+      "crossLang": true,
+      "boosts": [
+       "concept"
+      ]
+     },
+     "matchingUnits": [
+      1,
+      2,
+      3
+     ],
+     "score": 86.373
+    },
+    {
+     "rid": "R32",
+     "title": "生成式AI原理與應用｜擴散模型與 Transformer 入門",
+     "title_en": "Generative AI | An introduction to diffusion models and the Transformer",
+     "type": "slides",
+     "unit": "slide",
+     "number": 8,
+     "total": 10,
+     "unitTitle": "著作權與使用規範",
+     "lang": "zh-Hant",
+     "course": "AIID-GENAI",
+     "courseName": "生成式AI原理與應用",
+     "courseName_en": "Generative AI: Principles and Applications",
+     "unitName": "AI創新設計學士學位學程",
+     "unitName_en": "AI Innovation Design",
+     "college": "設計暨藝術學院",
+     "college_en": "College of Design and Arts",
+     "semester": "115-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "使用生成內容時要注意訓練資料與輸出內容的著作權，並遵守課程與學校的 AI 使用規定。",
+      "highlights": [
+       "ai",
+       "要注意"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "要注意",
+       "ai"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      1,
+      2,
+      8
+     ],
+     "score": 21.487
+    },
+    {
+     "rid": "R30",
+     "title": "色彩學｜色彩模型 RGB、CMYK 與 HSV",
+     "title_en": "Color Theory | Color models: RGB, CMYK and HSV",
+     "type": "slides",
+     "unit": "slide",
+     "number": 7,
+     "total": 10,
+     "unitTitle": "色彩模型之間的轉換",
+     "lang": "zh-Hant",
+     "course": "MDC-COLOR",
+     "courseName": "色彩學",
+     "courseName_en": "Color Theory",
+     "unitName": "多媒體數位內容學士學位學程",
+     "unitName_en": "Multimedia Digital Content",
+     "college": "設計暨藝術學院",
+     "college_en": "College of Design and Arts",
+     "semester": "114-2",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "RGB 轉 HSV 時，明度 $V = \\max(R, G, B)$，彩度與色相再由三個通道的最大值與最小值算出。不同軟體的實作細節可能不同，轉換時要注意數值範圍。",
+      "highlights": [
+       "要注意"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "要注意"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      7
+     ],
+     "score": 12.301
+    }
+   ],
+   "excerpts": [],
+   "stubs": []
+  },
+  "statsReserve": {
+   "query": "薪水的平均數比中位數高很多，代表什麼？",
+   "persona": "P-CHEN",
+   "understanding": {
+    "concepts": [
+     {
+      "id": "K-DESCSTAT",
+      "zh": "敘述統計",
+      "en": "Descriptive statistics"
+     }
+    ],
+    "alsoSearching": [
+     "敘述統計",
+     "Descriptive statistics",
+     "描述統計",
+     "標準差",
+     "資料視覺化",
+     "descriptive statistics"
+    ],
+    "types": [],
+    "lang": null
+   },
+   "gateOk": true,
+   "counts": {
+    "resources": 8,
+    "passages": 14
+   },
+   "rows": [
+    {
+     "rid": "R34",
+     "title": "統計學(一)｜敘述統計與資料視覺化",
+     "title_en": "Statistics I | Descriptive statistics and data visualization",
+     "type": "slides",
+     "unit": "slide",
+     "number": 2,
+     "total": 10,
+     "unitTitle": "平均數、中位數與眾數",
+     "lang": "zh-Hant",
+     "course": "AIM-STAT1",
+     "courseName": "統計學(一)",
+     "courseName_en": "Statistics I",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "114-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "平均數受極端值影響大；中位數是排序後位於中間的值，比較穩定；眾數是出現次數最多的值，類別資料也能用。",
+      "highlights": [
+       "平均",
+       "中位數",
+       "平均數"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [
+       "敘述統計 (Descriptive statistics)"
+      ],
+      "parts": [],
+      "terms": [
+       "平均",
+       "中位數"
+      ],
+      "crossLang": false,
+      "boosts": [
+       "concept"
+      ]
+     },
+     "matchingUnits": [
+      2,
+      3,
+      7,
+      8,
+      10
+     ],
+     "score": 82.307
+    },
+    {
+     "rid": "R29",
+     "title": "人工智慧與Python｜用 pandas 整理會計資料",
+     "title_en": "AI and Python | Organizing accounting data with pandas",
+     "type": "slides",
+     "unit": "slide",
+     "number": 7,
+     "total": 10,
+     "unitTitle": "敘述統計",
+     "lang": "zh-Hant",
+     "course": "AIM-AIPY",
+     "courseName": "人工智慧與Python",
+     "courseName_en": "Artificial Intelligence and Python",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "115-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "`df[\"金額\"].describe()` 一次給出筆數、平均數、標準差與四分位數，快速掌握資料的樣子。",
+      "highlights": [
+       "平均",
+       "平均數",
+       "標準差"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [
+       "敘述統計 (Descriptive statistics)"
+      ],
+      "parts": [],
+      "terms": [
+       "平均"
+      ],
+      "crossLang": false,
+      "boosts": [
+       "concept"
+      ]
+     },
+     "matchingUnits": [
+      7
+     ],
+     "score": 67.775
+    },
+    {
+     "rid": "R23",
+     "title": "初級會計(一)｜會計恆等式與借貸法則",
+     "title_en": "Elementary Accounting I | The accounting equation and debit-credit rules",
+     "type": "slides",
+     "unit": "slide",
+     "number": 5,
+     "total": 12,
+     "unitTitle": "借方與貸方",
+     "lang": "zh-Hant",
+     "course": "AIM-ACC1",
+     "courseName": "初級會計(一)",
+     "courseName_en": "Elementary Accounting I",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "114-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "每個帳戶分成左邊的借方與右邊的貸方。借貸只代表左右，不代表增加或減少。",
+      "highlights": [
+       "代表"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "代表"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      5,
+      11
+     ],
+     "score": 7.708
+    },
+    {
+     "rid": "R31",
+     "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+     "title_en": "Digital Image Processing | Notes on histogram equalization and frequency-domain filtering",
+     "type": "note",
+     "unit": "page",
+     "number": 4,
+     "total": 4,
+     "unitTitle": "什麼時候用哪一種？",
+     "lang": "zh-Hant",
+     "course": "MDC-DIP",
+     "courseName": "數位影像處理",
+     "courseName_en": "Digital Image Processing",
+     "unitName": "多媒體數位內容學士學位學程",
+     "unitName_en": "Multimedia Digital Content",
+     "college": "設計暨藝術學院",
+     "college_en": "College of Design and Arts",
+     "semester": "115-1",
+     "provenance": "original_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "黃同學（虛構）",
+     "snippet": {
+      "text": "整張照片太暗、對比度低：先試直方圖等化。雜訊很多：低通濾波，或空間域的平均、中值濾波。邊緣模糊：高通濾波或銳化。彩色照片：轉成 HSV，只對 V 做等化，不要對 RGB 三個通道分別做，顏色會跑掉。",
+      "highlights": [
+       "平均",
+       "很多"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "很多",
+       "平均"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      3,
+      4
+     ],
+     "score": 7.639
+    },
+    {
+     "rid": "R24",
+     "title": "分錄練習筆記",
+     "title_en": "Journal entry practice notes",
+     "type": "note",
+     "unit": "page",
+     "number": 4,
+     "total": 4,
+     "unitTitle": "給學弟妹的提醒",
+     "lang": "zh-Hant",
+     "course": "AIM-ACC1",
+     "courseName": "初級會計(一)",
+     "courseName_en": "Elementary Accounting I",
+     "unitName": "會計與資訊管理學系",
+     "unitName_en": "Accounting and Information Management",
+     "college": "管理學院",
+     "college_en": "College of Management",
+     "semester": "113-1",
+     "provenance": "original_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "劉學長（虛構，2025 年畢業）",
+     "snippet": {
+      "text": "分錄記熟以後，下學期的調整分錄會輕鬆很多。我把當年寫錯的題目也整理在這份筆記裡，大家可以直接拿來練習。",
+      "highlights": [
+       "很多"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "很多"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      4
+     ],
+     "score": 5.639
+    },
+    {
+     "rid": "R18",
+     "title": "工程數學｜傅立葉級數與傅立葉轉換",
+     "title_en": "Engineering Mathematics | Fourier series and the Fourier transform",
+     "type": "slides",
+     "unit": "slide",
+     "number": 3,
+     "total": 12,
+     "unitTitle": "係數的求法",
+     "lang": "zh-Hant",
+     "course": "SEMI-EMATH",
+     "courseName": "工程數學",
+     "courseName_en": "Engineering Mathematics",
+     "unitName": "半導體學士學位學程",
+     "unitName_en": "Bachelor Program in Semiconductor",
+     "college": "工學院",
+     "college_en": "College of Engineering",
+     "semester": "114-1",
+     "provenance": "synthetic_demo",
+     "license": "CC-BY-4.0",
+     "access": "public",
+     "person": "示範教師 A / Demo Lecturer A",
+     "snippet": {
+      "text": "利用正交性：$a_n = \\frac{1}{\\pi}\\int_{-\\pi}^{\\pi} f(x)\\cos nx\\,dx$，$b_n = \\frac{1}{\\pi}\\int_{-\\pi}^{\\pi} f(x)\\sin nx\\,dx$，$a_0$ 為函數的平均值。",
+      "highlights": [
+       "平均"
+      ]
+     },
+     "why": {
+      "sim": null,
+      "concepts": [],
+      "parts": [],
+      "terms": [
+       "平均"
+      ],
+      "crossLang": false,
+      "boosts": []
+     },
+     "matchingUnits": [
+      3
+     ],
+     "score": 3.933
+    }
+   ],
+   "excerpts": [
+    {
+     "text": "平均數受極端值影響大；中位數是排序後位於中間的值，比較穩定；眾數是出現次數最多的值，類別資料也能用。",
+     "rid": "R34",
+     "ref": "slide 2"
+    },
+    {
+     "text": "右偏分布（例如所得）的平均數通常大於中位數，報告時要說清楚用的是哪一個。",
+     "rid": "R34",
+     "ref": "slide 7"
+    },
+    {
+     "text": "`df[\"金額\"].describe()` 一次給出筆數、平均數、標準差與四分位數，快速掌握資料的樣子。",
+     "rid": "R29",
+     "ref": "slide 7"
+    }
+   ],
+   "stubs": []
+  }
+ },
+ "conceptHISTEQ": [
+  {
+   "rid": "R37",
+   "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+   "type": "slides",
+   "course": "數位影像處理",
+   "unit": "slide",
+   "number": 1,
+   "unitTitle": "本週目標"
+  },
+  {
+   "rid": "R31",
+   "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+   "type": "note",
+   "course": "數位影像處理",
+   "unit": "page",
+   "number": 1,
+   "unitTitle": "直方圖等化"
+  }
+ ],
+ "conceptHIST": [
+  {
+   "rid": "R34",
+   "title": "統計學(一)｜敘述統計與資料視覺化",
+   "type": "slides",
+   "course": "統計學(一)",
+   "unit": "slide",
+   "number": 4,
+   "unitTitle": "次數分配表"
+  },
+  {
+   "rid": "R37",
+   "title": "數位影像處理｜影像增強：直方圖與直方圖等化",
+   "type": "slides",
+   "course": "數位影像處理",
+   "unit": "slide",
+   "number": 1,
+   "unitTitle": "本週目標"
+  },
+  {
+   "rid": "R31",
+   "title": "數位影像處理｜直方圖等化與頻域濾波筆記",
+   "type": "note",
+   "course": "數位影像處理",
+   "unit": "page",
+   "number": 1,
+   "unitTitle": "直方圖等化"
+  },
+  {
+   "rid": "R29",
+   "title": "人工智慧與Python｜用 pandas 整理會計資料",
+   "type": "slides",
+   "course": "人工智慧與Python",
+   "unit": "slide",
+   "number": 8,
+   "unitTitle": "用直方圖看金額分布"
+  }
+ ],
+ "restrictedViews": {
+  "P-LIN": {
+   "stubs": [
+    "R14"
+   ],
+   "top": [
+    {
+     "rid": "R15",
+     "title": "電子學(二)｜期中複習指引",
+     "unit": "page",
+     "number": 3,
+     "total": 4,
+     "snippet": "先整理公式表，再做課本習題與實驗數據的分析。這份指引只列出主題，不包含考試題目。",
+     "access": "dyu_internal"
+    }
+   ]
+  },
+  "P-WANG": {
+   "stubs": [],
+   "top": [
+    {
+     "rid": "R14",
+     "title": "電子學(一)｜第 9 週講義",
+     "unit": "slide",
+     "number": 4,
+     "total": 10,
+     "snippet": "半波與全波整流，搭配濾波電容降低漣波。",
+     "access": "course_restricted"
+    }
+   ]
+  },
+  "P-GUEST": {
+   "stubs": [],
+   "top": [
+    {
+     "rid": "R07",
+     "title": "固態電子學｜摻雜濃度與費米能階筆記",
+     "unit": "page",
+     "number": 2,
+     "total": 3,
+     "snippet": "$N_D = 10^{16}\\ \\mathrm{cm^{-3}}$，$n_i = 10^{10}\\ \\mathrm{cm^{-3}}$，$kT = 0.0259$ eV。…",
+     "access": "public"
+    }
+   ]
+  }
+ },
+ "paletteSemi": {
+  "typed": "臨界",
+  "concepts": [
+   {
+    "id": "K-VT",
+    "zh": "臨界電壓",
+    "en": "Threshold voltage",
+    "resources": 8
+   },
+   {
+    "id": "K-SUBTH",
+    "zh": "次臨界導通",
+    "en": "Subthreshold conduction",
+    "resources": 1
+   }
+  ],
+  "courses": []
+ },
+ "searchable": {
+  "resources": 33,
+  "courses": 19
+ }
+}

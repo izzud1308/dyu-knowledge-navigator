@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-11T11:08:25.178Z",
+ "url": "http://localhost:4173/",
+ "chrome": "158.0.8127.107",
+ "machine": {
+  "cpus": 2,
+  "platform": "linux"
+ },
+ "phases": {
+  "cold": {
+   "firstResultsMs": 698,
+   "firstMode": "語意模型下載中 0%\n目前使用關鍵字＋概念",
+   "firstRows": [
+    "R37 3",
+    "R31 4",
+    "R30 6",
+    "R18 10",
+    "R34 7"
+   ],
+   "modelReadyMs": 15282,
+   "rerankMs": 15545,
+   "modeAfter": "混合檢索：語意＋關鍵字",
+   "rowsAfter": [
+    "R37 2",
+    "R31 4",
+    "R30 6",
+    "R34 7",
+    "R18 10"
+   ],
+   "timings": {
+    "downloaded": 135392016,
+    "downloadMs": 8709,
+    "loadMs": 5244,
+    "warmupMs": 346,
+    "threads": 1
+   },
+   "dataTimings": {
+    "fetch": 109,
+    "index": 137
+   },
+   "error": null,
+   "hfResponses": 16,
+   "hosts": [
+    "localhost:4173",
+    "huggingface.co",
+    "us.aws.cdn.hf.co"
+   ],
+   "rendererRssMB": {
+    "beforeModel": 303,
+    "afterModel": 1136
+   },
+   "progressSamples": [
+    [
+     0,
+     0
+    ],
+    [
+     2.1,
+     26142698
+    ],
+    [
+     4.1,
+     84812776
+    ],
+    [
+     6.2,
+     132083471
+    ],
+    [
+     8.4,
+     132083471
+    ],
+    [
+     10.4,
+     135392016
+    ],
+    [
+     12.4,
+     135392016
+    ],
+    [
+     14.5,
+     135392016
+    ]
+   ],
+   "console": [
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  },
+  "queries": {
+   "count": 66,
+   "embedMs": {
+    "median": 40,
+    "p90": 74,
+    "max": 162
+   },
+   "demo": {
+    "Q24": {
+     "mode": "hybrid",
+     "ms": 44.0999999998603,
+     "gateOk": true,
+     "counts": {
+      "resources": 5,
+      "passages": 15
+     },
+     "rows": [
+      {
+       "rid": "R37",
+       "unit": "slide",
+       "n": 2,
+       "sim": 0.885
+      },
+      {
+       "rid": "R31",
+       "unit": "page",
+       "n": 4,
+       "sim": 0.872
+      },
+      {
+       "rid": "R30",
+       "unit": "slide",
+       "n": 6,
+       "sim": 0.866
+      },
+      {
+       "rid": "R34",
+       "unit": "slide",
+       "n": 7,
+       "sim": 0.837
+      },
+      {
+       "rid": "R18",
+       "unit": "slide",
+       "n": 10,
+       "sim": 0.827
+      }
+     ],
+     "evidence": [
+      {
+       "rid": "R37",
+       "ref": "slide 2",
+       "text": "相鄰區域的亮度差太小，人眼就分辨不出細節，這種情況稱為對比度不足。"
+      },
+      {
+       "rid": "R31",
+       "ref": "page 4",
+       "text": "整張照片太暗、對比度低：先試直方圖等化。"
+      }
+     ]
+    },
+    "Q25": {
+     "mode": "hybrid",
+     "ms": 18.399999999906868,
+     "gateOk": true,
+     "counts": {
+      "resources": 3,
+      "passages": 13
+     },
+     "rows": [
+      {
+       "rid": "R09",
+       "unit": "slide",
+       "n": 1,
+       "sim": 0.823
+      },
+      {
+       "rid": "R21",
+       "unit": "page",
+       "n": 3,
+       "sim": 0.796
+      },
+      {
+       "rid": "R10",
+       "unit": "page",
+       "n": 3,
+       "sim": 0.739
+      }
+     ],
+     "evidence": [
+      {
+       "rid": "R09",
+       "ref": "slide 1",
+       "text": "認識三類薄膜沉積（thin-film deposition）方法：物理氣相沉積（PVD）、化學氣相沉積（CVD）與原子層沉積（ALD），並能依需求選擇。"
+      },
+      {
+       "rid": "R09",
+       "ref": "slide 9",
+       "text": "在高深寬比的溝槽中，ALD 覆蓋最均勻，CVD 次之；PVD 具方向性，側壁與底部較薄。"
+      }
+     ]
+    },
+    "E-ACC1": {
+     "mode": "hybrid",
+     "ms": 9.899999999906868,
+     "gateOk": true,
+     "counts": {
+      "resources": 3,
+      "passages": 3
+     },
+     "rows": [
+      {
+       "rid": "R24",
+       "unit": "page",
+       "n": 2,
+       "sim": 0.893
+      },
+      {
+       "rid": "R25",
+       "unit": "page",
+       "n": 4,
+       "sim": 0.874
+      },
+      {
+       "rid": "R23",
+       "unit": "slide",
+       "n": 9,
+       "sim": 0.861
+      }
+     ],
+     "evidence": []
+    },
+    "E-DATA1": {
+     "mode": "hybrid",
+     "ms": 12.399999999906868,
+     "gateOk": true,
+     "counts": {
+      "resources": 6,
+      "passages": 21
+     },
+     "rows": [
+      {
+       "rid": "R29",
+       "unit": "slide",
+       "n": 9,
+       "sim": 0.887
+      },
+      {
+       "rid": "R24",
+       "unit": "page",
+       "n": 1,
+       "sim": 0.855
+      },
+      {
+       "rid": "R28",
+       "unit": "slide",
+       "n": 3,
+       "sim": 0.863
+      },
+      {
+       "rid": "R23",
+       "unit": "slide",
+       "n": 7,
+       "sim": 0.856
+      },
+      {
+       "rid": "R25",
+       "unit": "page",
+       "n": 1,
+       "sim": 0.847
+      },
+      {
+       "rid": "R12",
+       "unit": "page",
+       "n": 5,
+       "sim": 0.821
+      }
+     ],
+     "evidence": []
+    }
+   }
+  },
+  "warm": {
+   "firstResultsMs": 528,
+   "modelReadyMs": 5508,
+   "readyAfterMs": 5231,
+   "rerankMs": 5508,
+   "timings": {
+    "downloaded": 0,
+    "downloadMs": 5,
+    "loadMs": 3907,
+    "warmupMs": 531,
+    "threads": 1
+   },
+   "hfResponsesDuringReload": 0,
+   "rendererRssMB": 1133,
+   "rows": [
+    "R37 2",
+    "R31 4",
+    "R30 6",
+    "R34 7",
+    "R18 10"
+   ]
+  }
+ }
+}

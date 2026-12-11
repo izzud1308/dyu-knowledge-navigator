@@ -1,0 +1,45 @@
+{
+  "name": "dyu-knowledge-navigator",
+  "private": true,
+  "version": "0.4.0",
+  "description": "大葉知識導航 DYU Knowledge Navigator: student competition prototype (not an official Da-Yeh University service).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "npm run assets && vite",
+    "build": "npm run assets && tsc -p . && vite build",
+    "preview": "vite preview",
+    "assets": "node scripts/build-data.mjs && node scripts/copy-runtime.mjs",
+    "data:build": "node scripts/build-data.mjs",
+    "data:embed": "node scripts/embed.mjs",
+    "i18n": "node scripts/i18n-from-copy.mjs",
+    "test": "vitest run",
+    "eval": "node harness/run.mjs --tag final && node harness/verify.mjs eval/results-final.json",
+    "eval:hybrid": "node harness/run.mjs --tag hybrid --vectors eval/vectors.json --tau 0.86 && node harness/verify.mjs eval/results-hybrid.json"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-switch": "^1.2.6",
+    "katex": "^0.16.22",
+    "lucide-react": "^0.544.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.3",
+    "playwright-core": "^1.56.1",
+    "tailwindcss": "^4.1.13",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.6",
+    "vitest": "^3.2.4"
+  }
+}

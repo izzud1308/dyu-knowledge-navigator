@@ -1,0 +1,178 @@
+// Browser test of the real app with the real worker (CLAUDE.md rule 8b). Uses an installed Chrome through playwright-core.
+// Phases: cold (first visit: download, verify, load, re-rank), queries (embeds every test query in the worker and saves
+// eval/vectors-browser.json for τ calibration), warm (second visit from the cache), mobile (390 × 844, touch, 4× CPU
+// throttling on the page), fallback (model host blocked), integrity (a corrupted file is refused), off (switch on).
+// Usage: node scripts/browser-test.mjs --url http://localhost:4173/ [--phases cold,queries,warm,mobile,fallback,integrity,off]
+//        CHROME=/path/to/chrome; PROXY=http://host:port if the machine needs a proxy.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright-core';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const args = process.argv.slice(2);
+const opt = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
+const BASE = opt('--url', 'http://localhost:4173/');
+const PHASES = opt('--phases', 'cold,queries,warm,mobile,fallback,integrity,off').split(',');
+const OUT = path.join(ROOT, opt('--out', 'eval/browser-test.json'));
+const proxy = process.env.PROXY || process.env.HTTPS_PROXY || '';
+const exe = process.env.CHROME || (fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined);
+const Q24 = '照片太暗、對比度很低，怎麼讓細節變清楚？';
+const zh = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/i18n/zh-TW.json'), 'utf8'));
+const result = { date: new Date().toISOString(), url: BASE, chrome: null, machine: { cpus: (await import('node:os')).cpus().length, platform: process.platform }, phases: {} };
+const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
+
+const browser = await chromium.launch({ executablePath: exe, channel: exe ? undefined : 'chrome', headless: true, args: proxy ? [`--proxy-server=${proxy}`] : [] });
+result.chrome = browser.version();
+const rendererRssMB = () => {
+  if (process.platform !== 'linux') return null;
+  try { return Math.round(execSync("ps -eo rss,args | grep -E 'chrom.*--type=renderer' | grep -v grep | awk '{s+=$1} END {print s}'").toString().trim() / 1024); } catch { return null; }
+};
+async function open(ctxOpts = {}, init) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, ...ctxOpts });
+  if (init) await ctx.addInitScript(init);
+  const page = await ctx.newPage();
+  const net = { hf: 0, hfBytes: 0, hosts: new Set(), errors: [] };
+  const onResp = (r) => { const u = new URL(r.url()); net.hosts.add(u.host); if (/hf\.co|huggingface/.test(u.host)) { net.hf += 1; net.hfBytes += Number(r.headers()['content-length'] || 0); } };
+  page.on('response', onResp); ctx.on('response', onResp);
+  page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') net.errors.push(m.text().slice(0, 200)); });
+  page.on('worker', (w) => w.on('console', (m) => { if (m.type() === 'error') net.errors.push(`[worker] ${m.text().slice(0, 200)}`); }));
+  return { ctx, page, net };
+}
+const state = (page) => page.evaluate(() => window.__navTest?.state());
+const modeText = (page) => page.locator('.nv-mode').first().innerText().catch(() => '');
+const topRows = (page) => page.$$eval('.nv-result[data-rid]', (els) => els.slice(0, 6).map((e) => `${e.dataset.rid} ${e.querySelector('.nv-ref__num')?.textContent || ''}`));
+async function waitModel(page, timeoutS = 900) {
+  const samples = []; const t0 = Date.now();
+  for (;;) {
+    const s = await state(page);
+    if (s) samples.push([Math.round((Date.now() - t0) / 100) / 10, s.model.loaded]);
+    if (s && (s.model.status === 'ready' || s.model.status === 'failed' || s.model.status === 'off')) return { s, ms: Date.now() - t0, samples };
+    if (Date.now() - t0 > timeoutS * 1000) return { s, ms: Date.now() - t0, samples, timeout: true };
+    await page.waitForTimeout(250);
+  }
+}
+
+if (PHASES.includes('cold')) {
+  log('cold: first visit, empty cache');
+  const { ctx, page, net } = await open();
+  const t0 = Date.now();
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
+  await page.waitForSelector('.nv-result[data-rid]', { timeout: 30000 });
+  const tFirst = Date.now() - t0;
+  const firstMode = await modeText(page); const firstRows = await topRows(page);
+  const rssBefore = rendererRssMB();
+  const w = await waitModel(page);
+  const tReady = Date.now() - t0;
+  let tRerank = null;
+  for (let i = 0; i < 40; i++) { if ((await modeText(page)).includes(zh['mode.hybrid'])) { tRerank = Date.now() - t0; break; } await page.waitForTimeout(100); }
+  await page.waitForTimeout(400);
+  const after = await topRows(page); const st = await state(page);
+  result.phases.cold = { firstResultsMs: tFirst, firstMode, firstRows, modelReadyMs: tReady, rerankMs: tRerank, modeAfter: await modeText(page), rowsAfter: after,
+    timings: st.model.timings, dataTimings: st.dataTimings, error: st.model.error, hfResponses: net.hf, hosts: [...net.hosts], rendererRssMB: { beforeModel: rssBefore, afterModel: rendererRssMB() },
+    progressSamples: w.samples.filter((_, i) => i % 8 === 0).slice(0, 60), console: net.errors.slice(0, 10) };
+  log('cold', JSON.stringify({ tFirst, tReady, tRerank, timings: st.model.timings, err: st.model.error }));
+
+  if (PHASES.includes('queries') && st.model.status === 'ready') {
+    log('queries: embedding every test query in the worker');
+    const qs = JSON.parse(fs.readFileSync(path.join(ROOT, 'harness/queries.json'), 'utf8')).map((q) => q.query);
+    const extra = ['how do diffusion models work', 'What is the difference between PVD and CVD?', Q24];
+    const uniq = [...new Set([...qs, ...extra])];
+    const queries = {}; const ms = [];
+    for (const q of uniq) { const r = await page.evaluate((x) => window.__navTest.embed(x), q); queries[q] = r.vec; ms.push(r.ms); }
+    const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/vectors.meta.json'), 'utf8'));
+    const buf = fs.readFileSync(path.join(ROOT, 'public/data/vectors.bin')); const f = new Float32Array(buf.buffer, buf.byteOffset, buf.byteLength / 4);
+    const passages = Object.fromEntries(meta.ids.map((id, i) => [id, Array.from(f.subarray(i * meta.dims, (i + 1) * meta.dims))]));
+    fs.writeFileSync(path.join(ROOT, 'eval/vectors-browser.json'), JSON.stringify({ model: meta.model, revision: meta.revision, dtype: meta.dtype, dims: meta.dims, source: `passages: scripts/embed.mjs (Node, one per call); queries: the app's worker in Chrome ${result.chrome}`, passages, queries }));
+    ms.sort((a, b) => a - b);
+    // one full search per demo query through the real page code
+    const demo = {};
+    for (const [id, q, p] of [['Q24', Q24, 'P-CHEN'], ['Q25', 'What is the difference between PVD and CVD?', 'P-LINH'], ['E-ACC1', '公司付了這個月的水電費，帳要怎麼記？', 'P-CHEN'], ['E-DATA1', '怎麼找出帳上金額異常的交易？', 'P-CHEN']]) {
+      demo[id] = await page.evaluate(([x, y]) => window.__navTest.search(x, y, true), [q, p]);
+    }
+    result.phases.queries = { count: uniq.length, embedMs: { median: Math.round(ms[ms.length >> 1]), p90: Math.round(ms[Math.floor(ms.length * 0.9)]), max: Math.round(ms[ms.length - 1]) }, demo };
+    log('queries', uniq.length, 'median ms', result.phases.queries.embedMs.median);
+  }
+
+  if (PHASES.includes('warm')) {
+    log('warm: reload, model from the browser cache');
+    net.hf = 0; net.hfBytes = 0;
+    const t1 = Date.now();
+    await page.reload();
+    await page.waitForSelector('.nv-result[data-rid]', { timeout: 30000 });
+    const tFirst2 = Date.now() - t1;
+    const w2 = await waitModel(page);
+    let tRerank2 = null;
+    for (let i = 0; i < 40; i++) { if ((await modeText(page)).includes(zh['mode.hybrid'])) { tRerank2 = Date.now() - t1; break; } await page.waitForTimeout(100); }
+    const s2 = await state(page);
+    result.phases.warm = { firstResultsMs: tFirst2, modelReadyMs: Date.now() - t1 - (tRerank2 ? Date.now() - t1 - tRerank2 : 0), readyAfterMs: w2.ms + tFirst2, rerankMs: tRerank2, timings: s2.model.timings, hfResponsesDuringReload: net.hf, rendererRssMB: rendererRssMB(), rows: await topRows(page) };
+    log('warm', JSON.stringify(result.phases.warm));
+  }
+  await ctx.close();
+}
+
+if (PHASES.includes('mobile')) {
+  log('mobile: 390 × 844, touch, 4× CPU throttling on the page');
+  const { ctx, page } = await open({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true,
+    userAgent: 'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36' });
+  const cdp = await ctx.newCDPSession(page);
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+  const t0 = Date.now();
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
+  await page.waitForSelector('.nv-result[data-rid]', { timeout: 60000 });
+  const tFirst = Date.now() - t0;
+  fs.mkdirSync(path.join(ROOT, 'qa'), { recursive: true });
+  await page.screenshot({ path: path.join(ROOT, 'qa/mobile-search-lexical.png') });
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  const w = await waitModel(page);
+  await page.waitForTimeout(1500);
+  await page.screenshot({ path: path.join(ROOT, 'qa/mobile-search-hybrid.png') });
+  const lex = await page.evaluate(async (q) => { const t = performance.now(); await window.__navTest.search(q, 'P-CHEN', false); return performance.now() - t; }, Q24);
+  result.phases.mobile = { note: 'Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings.', firstResultsMs: tFirst, horizontalOverflowPx: overflow, lexicalSearchMs: Math.round(lex), model: w.s.model.status, modelReadyMs: w.ms, mode: await modeText(page), rows: await topRows(page) };
+  log('mobile', JSON.stringify(result.phases.mobile));
+  await ctx.close();
+}
+
+if (PHASES.includes('fallback')) {
+  log('fallback: model host blocked');
+  const { ctx, page } = await open();
+  await ctx.route(/huggingface\.co|hf\.co/, (r) => r.abort());
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
+  await page.waitForSelector('.nv-result[data-rid]', { timeout: 30000 });
+  const w = await waitModel(page, 60);
+  await page.waitForTimeout(300);
+  result.phases.fallback = { status: w.s.model.status, error: w.s.model.error, mode: await modeText(page), expected: zh['mode.failed'], rows: await topRows(page) };
+  await page.goto(`${BASE}#/about`); await page.waitForTimeout(300);
+  result.phases.fallback.aboutRow1 = await page.locator('tbody tr').first().innerText();
+  log('fallback', JSON.stringify(result.phases.fallback));
+  await ctx.close();
+}
+
+if (PHASES.includes('integrity')) {
+  log('integrity: tokenizer.json replaced by wrong bytes of the right size');
+  const { ctx, page } = await open();
+  // a file of the right size with the wrong bytes (served locally, so the test needs no network for this file)
+  await ctx.route(/tokenizer\.json$/, (r) => r.fulfill({ status: 200, body: Buffer.alloc(17082730, 32), headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*' } }));
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
+  const w = await waitModel(page, 300);
+  const cached = await page.evaluate(async () => (await (await caches.open('transformers-cache')).keys()).map((k) => k.url.split('/').pop()));
+  result.phases.integrity = { status: w.s.model.status, error: w.s.model.error, cachedFiles: cached, mode: await modeText(page) };
+  log('integrity', JSON.stringify(result.phases.integrity));
+  await ctx.close();
+}
+
+if (PHASES.includes('off')) {
+  log('off: 只用關鍵字＋概念 switched on');
+  const { ctx, page, net } = await open({}, () => localStorage.setItem('dyu-nav-settings', JSON.stringify({ state: { ui: 'zh', persona: 'P-CHEN', lexicalOnly: true, reduceMotion: false }, version: 1 })));
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`);
+  await page.waitForSelector('.nv-result[data-rid]', { timeout: 30000 });
+  await page.waitForTimeout(3000);
+  result.phases.off = { status: (await state(page)).model.status, mode: await modeText(page), expected: zh['mode.off'], hfResponses: net.hf };
+  log('off', JSON.stringify(result.phases.off));
+  await ctx.close();
+}
+
+await browser.close();
+fs.writeFileSync(OUT, JSON.stringify(result, null, 1));
+log('saved', path.relative(ROOT, OUT));

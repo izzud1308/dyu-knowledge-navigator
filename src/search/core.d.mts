@@ -1,0 +1,31 @@
+// Types for the shared search core (core.mjs is plain JavaScript so Node runs it without a build step).
+export type Meta = Record<string, any> & { id: string; title_zh?: string; title_en?: string; type: string; access: string; provenance: string; license_id: string; lang: string; unit_total: number };
+export type Unit = { unit: 'slide' | 'page' | 'section'; number: number; title: string; text: string; captions: string[] };
+export type Resource = { meta: Meta; units: Unit[] };
+export type Chunk = Unit & { id: string; rid: string; meta: Meta; record?: boolean; concepts: string[]; lang: string; has_math: boolean; course: any; unitRec: any; college: any };
+export type Scored = { c: Chunk; s: number; contrib: [string, number, number][]; conceptHit: string[]; partHit?: string[]; boosts: string[]; lex?: number | null; den?: number | null; sim?: number | null };
+export type Understanding = { q: string; qlang: string; concepts: string[]; types: string[]; derivation: boolean; lang: string | null; semester: string | null; intro: boolean; terms: Map<string, number>; expansions: string[] };
+export type Index = { chunks: Chunk[]; N: number; avgdl: number; idf: (t: string) => number };
+export type SearchResult = { u: Understanding; persona: string; filters: { lang: string | null; semester: string | null; type: string | null }; top: Scored[]; groups: { best: Scored; count: number }[]; listed: Scored[]; unlisted: number; gateOk: boolean; coverage: number; stubs: Meta[]; qWords: string[] };
+export type Excerpt = { rid: string; ref: string; text: string; score: number; chunk: string; matched: string[] };
+export type Engine = {
+  atlas: { concepts: any[]; courses: any[]; units: any[]; colleges: any[] };
+  personas: Record<string, any>;
+  meta: { conceptById: Record<string, any>; courseById: Record<string, any>; unitById: Record<string, any>; collegeById: Record<string, any> };
+  linkConcepts: (t: string) => { concept: string; alias: string; start: number }[];
+  buildIndex: (r: Resource[]) => Index;
+  understand: (q: string) => Understanding;
+  search: (index: Index, q: string, o?: { persona?: string; filters?: Record<string, string | null>; dense?: { qv: ArrayLike<number>; pv: Record<string, ArrayLike<number>> } | null; tau?: number | null }) => SearchResult;
+  why: (x: Scored, u: Understanding) => { sim: number | null; concepts: string[]; parts: string[]; terms: string[]; crossLang: boolean; boosts: string[] };
+  excerpts: (index: Index, res: SearchResult, o?: { max?: number }) => { show: boolean; sentences: Excerpt[]; candidates: number };
+  allowedFor: (meta: Meta, persona: string) => boolean;
+};
+export function createEngine(data: { concepts: any[]; courses: any[]; units: any[]; colleges: any[]; conceptEdges: any[]; personas: any[] }): Engine;
+export function parseResource(src: string): Resource;
+export function normalize(s: string): string;
+export function tokenize(s: string): string[];
+export function words(s: string): string[];
+export function contains(text: string, w: string): boolean;
+export function detectLang(s: string): 'zh-Hant' | 'en';
+export function passageText(c: Chunk): string;
+export function queryText(q: string): string;

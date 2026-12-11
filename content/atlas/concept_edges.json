@@ -1,0 +1,372 @@
+[
+ {
+  "id": "E-0001",
+  "from": "K-BAND",
+  "to": "K-FERMI",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0002",
+  "from": "K-FERMI",
+  "to": "K-DOPING",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0003",
+  "from": "K-BAND",
+  "to": "K-DOPING",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0004",
+  "from": "K-NTYPE",
+  "to": "K-DOPING",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0005",
+  "from": "K-PTYPE",
+  "to": "K-DOPING",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0006",
+  "from": "K-DOPING",
+  "to": "K-PN",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0007",
+  "from": "K-PN",
+  "to": "K-MOSCAP",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0008",
+  "from": "K-FERMI",
+  "to": "K-MOSCAP",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0009",
+  "from": "K-MOSCAP",
+  "to": "K-VT",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0010",
+  "from": "K-MOSCAP",
+  "to": "K-MOSFET",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0011",
+  "from": "K-VT",
+  "to": "K-MOSFET",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0012",
+  "from": "K-VT",
+  "to": "K-BODY",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0013",
+  "from": "K-VT",
+  "to": "K-SUBTH",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0014",
+  "from": "K-MOSFET",
+  "to": "K-SMALLSIG",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0015",
+  "from": "K-MOSFET",
+  "to": "K-CMOSINV",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0016",
+  "from": "K-CVD",
+  "to": "K-TFDEP",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0017",
+  "from": "K-PVD",
+  "to": "K-TFDEP",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0018",
+  "from": "K-ALD",
+  "to": "K-TFDEP",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0019",
+  "from": "K-VACUUM",
+  "to": "K-PVD",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0020",
+  "from": "K-VACUUM",
+  "to": "K-CVD",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0021",
+  "from": "K-LITHO",
+  "to": "K-ETCH",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0022",
+  "from": "K-TFDEP",
+  "to": "K-LITHO",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0023",
+  "from": "K-FOURIER",
+  "to": "K-FREQFILT",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0024",
+  "from": "K-COLOR",
+  "to": "K-HISTEQ",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0025",
+  "from": "K-HISTEQ",
+  "to": "K-FREQFILT",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0026",
+  "from": "K-ACCEQ",
+  "to": "K-DEBCRED",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0027",
+  "from": "K-DEBCRED",
+  "to": "K-JOURNAL",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0028",
+  "from": "K-JOURNAL",
+  "to": "K-ADJ",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0029",
+  "from": "K-ADJ",
+  "to": "K-FS",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0030",
+  "from": "K-ACCRUAL",
+  "to": "K-ADJ",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0031",
+  "from": "K-JOURNAL",
+  "to": "K-AIS",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0032",
+  "from": "K-DESCSTAT",
+  "to": "K-PYDATA",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0033",
+  "from": "K-DT",
+  "to": "K-UXHEUR",
+  "type": "related_to",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase3"
+ },
+ {
+  "id": "E-0034",
+  "from": "K-HIST",
+  "to": "K-DESCSTAT",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase4-revision"
+ },
+ {
+  "id": "E-0035",
+  "from": "K-HIST",
+  "to": "K-HISTEQ",
+  "type": "prerequisite_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase4-revision"
+ },
+ {
+  "id": "E-0036",
+  "from": "K-HISTEQ",
+  "to": "K-ENHANCE",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase4-revision"
+ },
+ {
+  "id": "E-0037",
+  "from": "K-FREQFILT",
+  "to": "K-ENHANCE",
+  "type": "part_of",
+  "provenance": "curated",
+  "score": null,
+  "status": "accepted",
+  "added_in": "phase4-revision"
+ }
+]

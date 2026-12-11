@@ -1,0 +1,44 @@
+[
+ {
+  "id": "COL-ENG",
+  "name_zh": "工學院",
+  "name_en": "College of Engineering",
+  "name_en_status": "working"
+ },
+ {
+  "id": "COL-MGT",
+  "name_zh": "管理學院",
+  "name_en": "College of Management",
+  "name_en_status": "working"
+ },
+ {
+  "id": "COL-DA",
+  "name_zh": "設計暨藝術學院",
+  "name_en": "College of Design and Arts",
+  "name_en_status": "working"
+ },
+ {
+  "id": "COL-INT",
+  "name_zh": "國際學院",
+  "name_en": "International College",
+  "name_en_status": "working"
+ },
+ {
+  "id": "COL-BIO",
+  "name_zh": "生物科技暨資源學院",
+  "name_en": "College of Biotechnology and Bioresources",
+  "name_en_status": "working"
+ },
+ {
+  "id": "COL-THM",
+  "name_zh": "觀光餐旅學院",
+  "name_en": "College of Tourism and Hospitality",
+  "name_en_status": "working"
+ },
+ {
+  "id": "COL-NH",
+  "name_zh": "護理暨健康學院",
+  "name_en": "College of Nursing and Health",
+  "name_en_status": "working"
+ }
+]

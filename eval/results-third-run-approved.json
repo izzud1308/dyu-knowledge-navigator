@@ -1,0 +1,962 @@
+[
+ {
+  "id": "Q22",
+  "query": "MOSFET 次臨界 基體效應 筆記",
+  "persona": "P-LIN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-MOSFET",
+    "K-BODY"
+   ],
+   "types": [
+    "note"
+   ],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R15",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "體效",
+      "mosfet",
+      "基體"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 61.889
+   },
+   {
+    "rank": 2,
+    "rid": "R04",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "en",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "mosfet",
+      "臨界",
+      "體效"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 60.389
+   },
+   {
+    "rank": 3,
+    "rid": "R01",
+    "unit": "slide",
+    "number": 1,
+    "total": 14,
+    "lang": "zh-Hant",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 14,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)",
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "臨界",
+      "體效",
+      "mosfet"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 59.765
+   },
+   {
+    "rank": 4,
+    "rid": "R35",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "次臨",
+      "效應",
+      "體效",
+      "基體"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 52.878
+   },
+   {
+    "rank": 5,
+    "rid": "R03",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "EE-ELEC2",
+    "college": "COL-ENG",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "體效",
+      "基體",
+      "臨界"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 45.296
+   },
+   {
+    "rank": 6,
+    "rid": "R22",
+    "unit": "page",
+    "number": 2,
+    "total": 2,
+    "lang": "en",
+    "course": "SEMI-DEVPHY",
+    "college": "COL-ENG",
+    "matches": 2,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "效應",
+      "臨界",
+      "mosfet",
+      "體效"
+     ],
+     "crossLang": true,
+     "boosts": [
+      "concept",
+      "type"
+     ]
+    },
+    "score": 41.968
+   },
+   {
+    "rank": 7,
+    "rid": "R21",
+    "unit": "page",
+    "number": 2,
+    "total": 4,
+    "lang": "mixed",
+    "course": null,
+    "college": null,
+    "matches": 1,
+    "why": {
+     "concepts": [
+      "基體效應 (Body effect)"
+     ],
+     "terms": [
+      "次臨",
+      "效應",
+      "臨界",
+      "體效"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 37.704
+   },
+   {
+    "rank": 8,
+    "rid": "R13",
+    "unit": "page",
+    "number": 1,
+    "total": 5,
+    "lang": "zh-Hant",
+    "course": "EE-ELAB",
+    "college": "COL-ENG",
+    "matches": 5,
+    "why": {
+     "concepts": [
+      "金氧半場效電晶體 (MOSFET)"
+     ],
+     "terms": [
+      "mosfet",
+      "臨界"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 36.655
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R15-p04",
+    "score": 61.889
+   },
+   {
+    "rank": 2,
+    "chunk": "R04-p01",
+    "score": 60.389
+   },
+   {
+    "rank": 3,
+    "chunk": "R15-p01",
+    "score": 60.065
+   },
+   {
+    "rank": 4,
+    "chunk": "R01-s01",
+    "score": 59.765
+   },
+   {
+    "rank": 5,
+    "chunk": "R01-s14",
+    "score": 56.405
+   },
+   {
+    "rank": 6,
+    "chunk": "R35-p03",
+    "score": 52.878
+   },
+   {
+    "rank": 7,
+    "chunk": "R35-p02",
+    "score": 50.418
+   },
+   {
+    "rank": 8,
+    "chunk": "R03-p04",
+    "score": 45.296
+   },
+   {
+    "rank": 9,
+    "chunk": "R03-p02",
+    "score": 42.101
+   },
+   {
+    "rank": 10,
+    "chunk": "R22-p02",
+    "score": 41.968
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R15",
+    "ref": "page 1",
+    "text": "MOSFET 工作區與電流方程式、臨界電壓與基體效應、小訊號模型、共源極與共汲極放大器、CMOS 反相器。",
+    "score": 9.91399223646195,
+    "chunk": "R15-p01",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "效應",
+     "MOSFET",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R01",
+    "ref": "slide 1",
+    "text": "理解 MOS 電容在不同閘極電壓下的三種狀態，推導 MOSFET 的臨界電壓（threshold voltage，亦稱閾值電壓），並說明基體效應。",
+    "score": 9.91399223646195,
+    "chunk": "R01-s01",
+    "matched": [
+     "mosfet",
+     "臨界",
+     "效應",
+     "MOSFET",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R35",
+    "ref": "page 3",
+    "text": "基體效應改變的是臨界電壓，也會改變次臨界區的電流大小。",
+    "score": 6.285272882331887,
+    "chunk": "R35-p03",
+    "matched": [
+     "臨界",
+     "效應",
+     "基體效應"
+    ]
+   },
+   {
+    "rid": "R04",
+    "ref": "page 1",
+    "text": "An n-channel MOSFET has $V_{T0} = 0.6$ V, $\\gamma = 0.5\\ \\mathrm{V^{1/2}}$ and $2\\phi_F = 0.8$ V.",
+    "score": 3.6287193541300633,
+    "chunk": "R04-p01",
+    "matched": [
+     "mosfet",
+     "MOSFET"
+    ]
+   }
+  ],
+  "stubs": [
+   "R14"
+  ],
+  "checks": []
+ },
+ {
+  "id": "C-IMG2",
+  "query": "照片太暗、對比度很低，怎麼讓細節變清楚？",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-ENHANCE"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 0.2,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "對比",
+      "細節",
+      "讓細",
+      "比度"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 77.035
+   },
+   {
+    "rank": 2,
+    "rid": "R38",
+    "unit": "page",
+    "number": 3,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "清楚",
+      "對比",
+      "變清",
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 76.725
+   },
+   {
+    "rank": 3,
+    "rid": "R31",
+    "unit": "page",
+    "number": 4,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "影像增強 (Image enhancement)"
+     ],
+     "terms": [
+      "對比",
+      "照片",
+      "比度",
+      "片太"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 65.358
+   },
+   {
+    "rank": 4,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片",
+      "對比"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 16.036
+   },
+   {
+    "rank": 5,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 10,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "細節"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 10.473
+   },
+   {
+    "rank": 6,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 7,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "清楚"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.871
+   },
+   {
+    "rank": 7,
+    "rid": "R23",
+    "unit": "slide",
+    "number": 3,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "AIM-ACC1",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.961
+   },
+   {
+    "rank": 8,
+    "rid": "R10",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "SEMI-TFE",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 2.937
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R37-s03",
+    "score": 77.035
+   },
+   {
+    "rank": 2,
+    "chunk": "R38-p03",
+    "score": 76.725
+   },
+   {
+    "rank": 3,
+    "chunk": "R37-s02",
+    "score": 73.343
+   },
+   {
+    "rank": 4,
+    "chunk": "R31-p04",
+    "score": 65.358
+   },
+   {
+    "rank": 5,
+    "chunk": "R38-p01",
+    "score": 28.036
+   },
+   {
+    "rank": 6,
+    "chunk": "R30-s06",
+    "score": 16.036
+   },
+   {
+    "rank": 7,
+    "chunk": "R31-p01",
+    "score": 15.817
+   },
+   {
+    "rank": 8,
+    "chunk": "R18-s10",
+    "score": 10.473
+   },
+   {
+    "rank": 9,
+    "chunk": "R30-s07",
+    "score": 6.826
+   },
+   {
+    "rank": 10,
+    "chunk": "R34-s07",
+    "score": 3.871
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R37",
+    "ref": "slide 3",
+    "text": "影像增強（image enhancement）就是把原本的灰階重新對應到新的灰階，讓細節更容易被看見。",
+    "score": 10.035595751829627,
+    "chunk": "R37-s03",
+    "matched": [
+     "細節",
+     "影像增強",
+     "Image enhancement",
+     "image enhancement"
+    ]
+   },
+   {
+    "rid": "R37",
+    "ref": "slide 2",
+    "text": "相鄰區域的亮度差太小，人眼就分辨不出細節，這種情況稱為對比度不足。",
+    "score": 9.135596757963114,
+    "chunk": "R37-s02",
+    "matched": [
+     "對比",
+     "細節",
+     "對比度"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 4",
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "score": 8.28829889757591,
+    "chunk": "R31-p04",
+    "matched": [
+     "照片",
+     "對比",
+     "對比度"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": [
+   {
+    "ok": true,
+    "note": "gate passes"
+   },
+   {
+    "ok": true,
+    "note": "≥ 2 colleges in top 5 (got 3: COL-DA, COL-MGT, COL-ENG)"
+   }
+  ]
+ },
+ {
+  "id": "Q23",
+  "query": "Python 直方圖等化 照片太暗",
+  "persona": "P-CHEN",
+  "understanding": {
+   "qlang": "zh-Hant",
+   "concepts": [
+    "K-PYDATA",
+    "K-HISTEQ"
+   ],
+   "types": [],
+   "derivation": false,
+   "lang": null,
+   "semester": null,
+   "intro": false
+  },
+  "gateOk": true,
+  "coverage": 1,
+  "resources": [
+   {
+    "rank": 1,
+    "rid": "R38",
+    "unit": "page",
+    "number": 1,
+    "total": 3,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [
+      "Python 資料處理 (Data processing with Python)",
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "照片",
+      "太暗",
+      "python",
+      "片太"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 73.118
+   },
+   {
+    "rank": 2,
+    "rid": "R31",
+    "unit": "page",
+    "number": 1,
+    "total": 4,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 4,
+    "why": {
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "直方",
+      "圖等",
+      "等化",
+      "方圖"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 45.053
+   },
+   {
+    "rank": 3,
+    "rid": "R37",
+    "unit": "slide",
+    "number": 1,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "MDC-DIP",
+    "college": "COL-DA",
+    "matches": 12,
+    "why": {
+     "concepts": [
+      "直方圖等化 (Histogram equalization)"
+     ],
+     "terms": [
+      "直方",
+      "方圖",
+      "圖等",
+      "等化"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 45.036
+   },
+   {
+    "rank": 4,
+    "rid": "R29",
+    "unit": "slide",
+    "number": 3,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIPY",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [
+      "Python 資料處理 (Data processing with Python)"
+     ],
+     "terms": [
+      "python"
+     ],
+     "crossLang": false,
+     "boosts": [
+      "concept"
+     ]
+    },
+    "score": 39.966
+   },
+   {
+    "rank": 5,
+    "rid": "R34",
+    "unit": "slide",
+    "number": 5,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-STAT1",
+    "college": "COL-MGT",
+    "matches": 10,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "直方",
+      "方圖"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 12.369
+   },
+   {
+    "rank": 6,
+    "rid": "R30",
+    "unit": "slide",
+    "number": 6,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "MDC-COLOR",
+    "college": "COL-DA",
+    "matches": 1,
+    "why": {
+     "concepts": [],
+     "terms": [
+      "照片"
+     ],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 7.139
+   },
+   {
+    "rank": 7,
+    "rid": "R28",
+    "unit": "slide",
+    "number": 2,
+    "total": 10,
+    "lang": "zh-Hant",
+    "course": "AIM-AIS",
+    "college": "COL-MGT",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.34
+   },
+   {
+    "rank": 8,
+    "rid": "R18",
+    "unit": "slide",
+    "number": 11,
+    "total": 12,
+    "lang": "zh-Hant",
+    "course": "SEMI-EMATH",
+    "college": "COL-ENG",
+    "matches": 3,
+    "why": {
+     "concepts": [],
+     "terms": [],
+     "crossLang": false,
+     "boosts": []
+    },
+    "score": 3.274
+   }
+  ],
+  "passages": [
+   {
+    "rank": 1,
+    "chunk": "R38-p01",
+    "score": 73.118
+   },
+   {
+    "rank": 2,
+    "chunk": "R38-p02",
+    "score": 52.707
+   },
+   {
+    "rank": 3,
+    "chunk": "R31-p01",
+    "score": 45.053
+   },
+   {
+    "rank": 4,
+    "chunk": "R37-s01",
+    "score": 45.036
+   },
+   {
+    "rank": 5,
+    "chunk": "R31-p04",
+    "score": 42.593
+   },
+   {
+    "rank": 6,
+    "chunk": "R29-s03",
+    "score": 39.966
+   },
+   {
+    "rank": 7,
+    "chunk": "R29-s01",
+    "score": 39.188
+   },
+   {
+    "rank": 8,
+    "chunk": "R37-s06",
+    "score": 37.297
+   },
+   {
+    "rank": 9,
+    "chunk": "R34-s05",
+    "score": 12.369
+   },
+   {
+    "rank": 10,
+    "chunk": "R34-s10",
+    "score": 11.83
+   }
+  ],
+  "excerpts": [
+   {
+    "rid": "R37",
+    "ref": "slide 1",
+    "text": "用直方圖等化（histogram equalization）自動拉開亮度分布。",
+    "score": 7.428916478286136,
+    "chunk": "R37-s01",
+    "matched": [
+     "直方",
+     "直方圖等化",
+     "Histogram equalization",
+     "histogram equalization"
+    ]
+   },
+   {
+    "rid": "R38",
+    "ref": "page 1",
+    "text": "我用「照片太暗」去搜尋，找到數位影像處理課的投影片，才知道這個方法叫直方圖等化。",
+    "score": 6.6941013759541725,
+    "chunk": "R38-p01",
+    "matched": [
+     "直方",
+     "照片",
+     "直方圖等化"
+    ]
+   },
+   {
+    "rid": "R31",
+    "ref": "page 4",
+    "text": "整張照片太暗、對比度低：先試直方圖等化。",
+    "score": 6.6941013759541725,
+    "chunk": "R31-p04",
+    "matched": [
+     "直方",
+     "照片",
+     "直方圖等化"
+    ]
+   },
+   {
+    "rid": "R38",
+    "ref": "page 1",
+    "text": "「人工智慧與Python」的期末專題要用一批晚上在校園拍的照片做分類，可是很多照片太暗，連我自己都看不清楚。",
+    "score": 5.895835092354944,
+    "chunk": "R38-p01",
+    "matched": [
+     "python",
+     "照片"
+    ]
+   }
+  ],
+  "stubs": [],
+  "checks": []
+ }
+]

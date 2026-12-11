@@ -1,0 +1,300 @@
+# PROJECT_STATE: DYU Knowledge Navigator 大葉知識導航
+
+**Read this first.** It is the entry point and source of truth for the project, for people and for Claude Code.
+Last updated: 2026-12-11 (end of Phase 4)
+
+---
+
+## 1. Snapshot
+
+| Item | State |
+| --- | --- |
+| Competition | Da-Yeh University × D∞ Academy, "My AI Smart Campus Innovative Application Competition". Teams of 1–2 students. |
+| Deadline | **Fri 18 Dec 2026, 23:00 Taiwan time (22:00 Bangkok).** Plan to submit by 18:00 Taiwan / 17:00 Bangkok. |
+| Submission | Registration form plus one ZIP **≤ 10 MB** (presentation, video, source, other files). The form needs a ≤ 50-character description of a *campus administrative process issue*. Presentation length, video length, language and scoring rubric are not specified. |
+| Product | **DYU Knowledge Navigator**: concept-first discovery of DYU academic material across courses, semesters and departments. It has three pillars (Discovery, Repository, Atlas) on one data model, plus governed student contributions. |
+| Framing | Submitted under **Smart Campus Administration** (resource management, licensing, knowledge preservation, academic support), with **Smart Campus Life** as the student value |
+| AI approach | Real in-browser hybrid retrieval (BM25 + multilingual embeddings) over a precomputed index, plus extractive source excerpts that quote the sources word for word. **No LLM in the competition build** (D-55); the guarded LLM layer stays designed for later. Works without any external AI service. |
+| Interface | Traditional Chinese (zh-TW) by default, with a complete English interface (D-44) |
+| Demo | English narration with burned-in zh-TW subtitles (D-52). Public static deployment approved (D-54). |
+| Problem description | Option C (D-53): 課程教材與學習資源缺乏全校統一的管理、授權與檢索機制，跨課跨學期查找困難。 (37 characters) |
+| Phase | Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · **Phase 4 ✅ (UX/UI design, plus the demo revision, 11 Dec)** · build next |
+| Main demo (D-57) | 陳同學 asks 「照片太暗、對比度很低，怎麼讓細節變清楚？」 → 數位影像處理 and 色彩學 material; the Concept Atlas connects it to 統計學(一) and 工程數學 (three colleges). Semiconductor and accounting material remain as examples and regression tests. |
+| Code | **No app yet.** A tested reference search harness and the drafted demo text exist (`harness/`, `content/`). The build starts from `docs/design/CLAUDE_CODE_HANDOFF.md`. |
+
+**Phase documents and design artifacts:**
+- Phase 1, institutional research and system audit: https://claude.ai/artifact/U6ECyHPqHY3GKHgf2NF5mP
+- Phase 2, product opportunity discovery: https://claude.ai/artifact/5e9EggEf5jpQTrvE7Z2UHp
+- Phase 4, design canvas (19 screens and states): https://claude.ai/artifact/538oU3TQJztk7YDiD16joY
+- Phase 4, design system 大葉知識導航 (tokens, components, brand book): https://claude.ai/artifact/YFaAtPCDh3SPX6XJd3jVp7
+
+---
+
+## 2. Spec pack index (the 19 Phase 3 deliverables)
+
+| # | Deliverable | Where |
+| --- | --- | --- |
+| 1 | Final product definition | PRODUCT_SPEC.md §1 |
+| 2 | Product requirements document | PRODUCT_SPEC.md (all) |
+| 3 | Core product differentiation | PRODUCT_SPEC.md §2 |
+| 4 | Feature priority matrix (P0, P1, P2, Future) | MVP_SCOPE.md §2–5 |
+| 5 | Information architecture | PRODUCT_SPEC.md §8 |
+| 6 | User roles and journeys | PRODUCT_SPEC.md §4–5 |
+| 7 | AI architecture | AI_ARCHITECTURE.md §1–4, §6, §8–12 |
+| 8 | Search and retrieval workflow | AI_ARCHITECTURE.md §5 |
+| 9 | Knowledge Atlas architecture | AI_ARCHITECTURE.md §7; DATA_SCHEMA.md §3 |
+| 10 | Database and metadata schema | DATA_SCHEMA.md |
+| 11 | Demo dataset specification | DEMO_DATA_SPEC.md |
+| 12 | Technology stack comparison | IMPLEMENTATION_PLAN.md §1 |
+| 13 | Recommended prototype architecture | IMPLEMENTATION_PLAN.md §2 |
+| 14 | Future university deployment architecture | IMPLEMENTATION_PLAN.md §3; AI_ARCHITECTURE.md §12 |
+| 15 | Copyright and permission framework | GOVERNANCE.md |
+| 16 | Evaluation plan | EVALUATION_PLAN.md |
+| 17 | Development roadmap | IMPLEMENTATION_PLAN.md §5 |
+| 18 | Competition demo plan | DEMO_PLAN.md |
+| 19 | Updated decision log | This file, §3 |
+
+**Phase 4 deliverables** (in `docs/design/`):
+
+| Deliverable | Where |
+| --- | --- |
+| Design direction, principles and design system | DESIGN_SYSTEM.md; design system artifact |
+| Design tokens | tokens/tokens.json, tokens.css, tailwind-theme.css, components.css |
+| Navigation structure and routes | UI_SPEC.md §1 |
+| Global search behavior and search result design | UI_SPEC.md §2, §4 |
+| Document viewer design | UI_SPEC.md §5 |
+| Explorer, course and Concept Atlas pages | UI_SPEC.md §6–8 |
+| Contribution and review workflows | UI_SPEC.md §9–10 |
+| My Space, Insights, Settings, About | UI_SPEC.md §11–13 |
+| Phone layouts | UI_SPEC.md §14 |
+| Cross-screen consistency rules | UI_SPEC.md §15 |
+| Interface strings (zh-TW and English) | UI_COPY.md |
+| Implementation handoff for Claude Code | CLAUDE_CODE_HANDOFF.md |
+| Reference renders of every artboard | screens/ (19 PNG) |
+| Demonstration strategy, dataset audit, search validation | DEMO_STRATEGY.md |
+| Demo dataset text (drafted, needs human review) | `content/` (33 resources and records; R05, R08 and R11 are assembled with the data. Plus 3 submissions, atlas, personas, figure, sample PDFs) |
+| Reference search implementation and test results | `harness/` (search, run, verify, embed), `eval/` (all runs) |
+
+---
+
+## 3. Decision log
+
+**Status values:**
+- **Adopted:** plan on it.
+- **Proposed:** recommended; proceeds unless you object.
+- **Needs you:** listed in §4.
+- **Superseded:** replaced by a later decision.
+- **Open:** waiting on evidence.
+
+### Phase 1 (10 Dec)
+| Id | Decision | Status now |
+| --- | --- | --- |
+| D-01 | Treat Uedu as an external platform, not DYU infrastructure | Adopted |
+| D-02 | Do not rebuild AI tutoring, quizzes, notes or study groups | Adopted. A *limited* document assistant scoped to retrieved sources is allowed (D-26). |
+| D-03 | Hand off literature and textbook search to the library | Adopted (P1 library hand-off) |
+| D-04 | Center the gap on discovery across courses, semesters and departments | Adopted. Confirmation from IT, library and Uedu is still useful. |
+| D-05 | Use only public DYU data as real data | Adopted |
+| D-06 | Show TronClass, SIS and sign-on as labeled, simulated connectors | Adopted |
+| D-07 | Use EE and semiconductors as the demo domain | Adopted. You confirmed it as primary; other colleges are included (D-31). |
+| D-08 | Treat Chinese–English search as a differentiator | Adopted (P0 cross-language) |
+| D-09 | Keep the assignment organizer and research discovery low priority | Adopted. Organizer scope set by D-25. |
+| D-10 | Choose the primary theme after the concept decision | Superseded by D-21 |
+
+### Phase 2 (10 Dec)
+| Id | Decision | Status now |
+| --- | --- | --- |
+| D-11 | Recommend R: concept-first discovery (C1 built on C3) | **Adopted.** You approved it and named it DYU Knowledge Navigator. |
+| D-12 | Primary theme Smart Campus Life; secondary Administration | **Superseded by D-21** |
+| D-13 | Demo domain EE and semiconductors | Adopted (see D-07) |
+| D-14 | Cross-language search built into R, not a separate product | Adopted |
+| D-15 | Hand off to the library and Uedu rather than rebuild them | Adopted |
+| D-16 | Move student contributions to the roadmap | **Superseded by D-24** |
+| D-17 | Drop C2, C6, C7; keep C8 as Facility backup | Adopted (C8 is no longer needed as a backup) |
+| D-18 | Run the six quick tests before writing the proposal | **Open.** No results reported yet (EVALUATION_PLAN.md §11). |
+
+### Phase 3 (10 Dec)
+| Id | Decision | Rationale | Status |
+| --- | --- | --- | --- |
+| D-19 | One platform, three pillars (Discovery, Repository, Atlas) on one data model; central promise "find knowledge without knowing where it is; it doesn't leave with graduates" | Your Phase 3 direction; avoids three half-products | Adopted |
+| D-20 | AI level **B+**: real hybrid retrieval with precomputed embeddings in the browser; optional LLM off by default | Demonstrable without keys or credits; honest "semantic" claim; works offline | Adopted. The LLM layer is not in the competition build or the video (D-55). |
+| D-21 | Submit under Smart Campus Administration; present student value as Smart Campus Life | The form asks for an administrative process issue; you asked to strengthen this angle | Adopted |
+| D-22 | Stack: Vite + React + TypeScript static SPA, hash routing, Tailwind + shadcn/ui, Transformers.js `multilingual-e5-small` (q8) in a Web Worker, no backend | Simplest reliable option for Windows, Claude Code and a 10 MB ZIP | Adopted (pack approved 11 Dec), with D-40, D-47 and D-56 |
+| D-23 | Retrieval: custom BM25 with `Intl.Segmenter` + bigrams; reciprocal-rank fusion; transparent boosts; no cross-encoder in the prototype | Explainable "why matched"; small; a reranker is too heavy for the browser | Adopted (pack approved 11 Dec) |
+| D-24 | Student contributions **in the prototype**: six-step wizard, local processing, review → indexed | Your requirement; shows the ecosystem and governance | Adopted |
+| D-25 | Organizer = collections with optional due date and checklist (P1); calendar (P2); full tracker (Future); no claims about official submission | Keeps the "organize" part of the loop without rebuilding the LMS | Adopted; designed in UI_SPEC.md §11 |
+| D-26 | Document assistant scoped to retrieved passages; extractive by default; optional LLM with a code-level citation guard | Avoids a generic chatbot; no fabricated citations | Adopted in part: the extractive mode is P0 and shown automatically (D-43); the LLM mode is deferred (D-55) |
+| D-27 | OpenStax resources become **link-only records** (no text, embeddings or prompts) | OpenStax pages forbid ingestion into LLM or generative AI offerings without permission | Adopted |
+| D-28 | External AI receives only passages marked `external_ai_ok` (team CC BY content, CC BY-SA excerpts). Never NC, internal or restricted material. | License and privacy safety; free-tier providers may use inputs to improve their products | Adopted |
+| D-29 | Restricted-access demo uses synthetic content only; client-side enforcement is labeled as a demonstration; partitions are loaded per persona | A static site cannot protect files; honesty | Adopted |
+| D-30 | Atlas stored as relational JSON (future: PostgreSQL); no graph database | Small graph, 1–2 hop queries | Adopted |
+| D-31 | Synthetic materials mapped to verified course names, with banners, placeholder instructors and simulated offerings. Content in Engineering, Management, and Design and Arts. International College at unit level. | Realistic search without inventing official material | Adopted |
+| D-32 | 16 requested pages merged into 9 core screens plus Insights, Settings and About | Less navigation; search-first | Adopted; all 12 screens designed in Phase 4 |
+| D-33 | Video: S1 + S4, S2, S5, plus a coverage view, ≈ 2:30 | Strongest real capabilities in the least time | Superseded by D-68 for the video structure; originally adopted, with D-43, D-50 and D-52 (DEMO_PLAN.md §2) |
+| D-34 | ZIP plan ≈ 9.2 MB (video ≤ 5.5, PDF ≤ 1.8, source ≤ 0.8, data ≤ 0.8, docs ≤ 0.3); no model weights; `dist/` only if room | 10 MB limit with margin | Adopted |
+| D-35 | Problem description: option A (48 characters) recommended; C as the strictly observed alternative | DEMO_PLAN.md §6 | **Superseded by D-53** (you chose C) |
+| D-36 | Keep the MIT OCW excerpt (CC BY-NC-SA, not sent to external AI). Switch it to a link record if the team considers a prize competition commercial use. | Adds a credible open English source | Adopted (pack approved 11 Dec); the commercial-use question stays with the team (§4) |
+| D-37 | Use a darker text shade of the green (e.g. #087B61) for small text and buttons; keep #098C6E for large accents | #098C6E reaches only 4.21:1 on white (below 4.5:1 for normal text) | Adopted (D-39) |
+
+### Phase 4 (11 Dec)
+| Id | Decision | Rationale | Status |
+| --- | --- | --- | --- |
+| D-38 | Visual direction "academic editorial + precise tool": serif page titles (Noto Serif TC), IBM Plex Sans and Noto Sans TC for the interface, a paper-and-ink palette built on DYU green, search as the centerpiece | Credible for a university, clearly more modern than the current site, and not a generic SaaS dashboard | Adopted |
+| D-39 | Color tokens: jade (brand #098C6E; text and buttons jade-700 #087B61), ink neutrals, amber only for demo or synthetic content, pencil blue-grey only for AI suggestions, highlighter yellow only for matches; all pairs measured | One meaning per color; WCAG AA (DESIGN_SYSTEM.md §3.2) | Adopted |
+| D-40 | Fonts load from Google Fonts at runtime (Plex Sans and Mono, Noto Sans TC, Noto Serif TC) with system fallbacks; no font files bundled | The serif titles and Plex need webfonts; Chinese fonts would break the ZIP budget; Google slices CJK fonts by unicode range. Changes the Phase 3 "system fonts only" row. | Adopted |
+| D-41 | Navigation: top bar on desktop (no sidebar), bottom tab bar on phones, `/` or Ctrl K for quick search | Keeps the full 1280 width for results and the viewer; search one key away | Adopted |
+| D-42 | Search filters as a chip bar above the results instead of a left facet rail | Leaves the side column for source excerpts and keeps excerpts readable at 1280 | Adopted |
+| D-43 | Extractive source excerpts (來源摘錄) appear automatically on the results page: P1-01 Mode A becomes P0-16 | Your priority on source-grounded answers; shows real AI value with no generated text | Adopted |
+| D-44 | Complete English interface: P1-07 becomes P0-17 | Your decision: zh-TW default with a complete English toggle | Adopted |
+| D-45 | Viewer in three zones (page rail, document, info panel) with a match bar and a citation box | Evidence in context, with rights and provenance visible without scrolling | Adopted |
+| D-46 | Explorer as Miller columns (college → unit → detail) | Shows the real structure of all 45 units in one view | Adopted |
+| D-47 | Concept graph drawn with a fixed-slot layout (HTML + SVG), not React Flow; React Flow only if P2-06 (global map) is built | One-hop and two-hop graphs need no physics or library; smaller bundle; exact match to the design | Adopted |
+| D-48 | Contribution wizard: AI suggestions shown as pencil (dashed) chips that the student confirms to ink (solid); the license step has no default and no AI suggestion | Makes human confirmation visible; license decided only by the student | Adopted |
+| D-49 | Review as a split view (queue and detail) with a six-item checklist; one seeded flagged submission (SUB-SEED-01, 「期中考古題整理」) so integrity flags are visible | Shows governance without waiting for a bad upload; the seed is synthetic and never approved in the demo | Adopted |
+| D-50 | Record the video with a 1280 × 720 viewport at 100% browser zoom (was 110–125%); sharpen with OS display scaling and editor zoom-ins | Browser zoom would switch to the narrower tablet layouts and differ from the design | Adopted |
+| D-51 | Wordmark: 知 seal + 大葉知識導航 / DYU Knowledge Navigator; DYU's official logo and emblem are not used | Avoids implying an official service | Adopted |
+| D-52 | Narration in English with burned-in Traditional Chinese subtitles | Your decision | Adopted |
+| D-53 | Problem description: option C (37 characters) | Your decision; closest to the Phase 1 evidence | Adopted |
+| D-54 | Public static deployment with synthetic, original and appropriately licensed open content only | Your decision; easiest for judges | Adopted |
+| D-55 | No LLM in the competition build. Settings shows AI explanations as not enabled; About lists them as 未啟用. The Mode B design and the citation guard stay documented for later (F-14). | Your decision: prioritize hybrid retrieval and extractive, source-grounded answers | Adopted |
+| D-56 | Use Radix primitives directly with the design-system CSS instead of shadcn/ui's pre-styled components | The design system ships its own component styles; shadcn/ui would add a second, conflicting token set | Adopted |
+
+### Phase 4 revision: demonstration strategy (11 Dec)
+| Id | Decision | Rationale | Status |
+| --- | --- | --- | --- |
+| D-57 | Main demo: the "photo too dark" image-enhancement thread with P-CHEN and the query 「照片太暗、對比度很低，怎麼讓細節變清楚？」. The MOSFET example becomes S6 (technical depth, regression). | Scored highest of 7 candidates (DEMO_STRATEGY.md §3). Understandable to any judge; one topic connects three colleges. Tested: top 3 R37, R31, R30, with three verbatim excerpts. | Adopted |
+| D-58 | Smallest content additions: R37 (DIP slides + a computed figure), R38 (contribution sample), concepts K-HIST and K-ENHANCE, 4 curated edges, provenance `bibliographic`. R35 stays as a second sample for regression. | One resource on the topic was not enough; K-HIST bridges Statistics and Image Processing | Adopted |
+| D-59 | Concept Atlas demo concept: 直方圖等化. The one AI-inferred edge is shown as illustrative until the build computes it. | Every node names its college; prerequisites are curated, textbook-standard relations | Adopted |
+| D-60 | Multilingual demo: Linh asks "What is the difference between PVD and CVD?" | Tested (keyword + concept): the 3 listed results are Chinese slides (R09), a Chinese note (R10) and the bilingual glossary (R21), with 2 verbatim excerpts from R09; keeps engineering visible without repeating the main topic | Adopted |
+| D-61 | Homepage: 4 tested examples from 4 programmes in 3 colleges; placeholder 「用自己的話問，或輸入概念、課程」 | Shows a university-wide platform and invites natural questions | Adopted |
+| D-62 | Coverage demo: cross-college data, image and statistics table (plus the devices table); the coordinator persona is university-wide (simulated 教務處) | The administration story should cross departments | Adopted |
+| D-63 | Search refinements found by testing are part of the design (AI_ARCHITECTURE.md §5.2a). `harness/search.mjs` is the reference implementation. | Removed false matches (曝光 → lithography; 調整 → accounting), noise bigrams, and record length bias | Adopted |
+| D-64 | PDF text must be normalized (NFC, then NFKC on CJK radical blocks) | Chrome-made PDFs gave radical look-alikes for 11 common characters | Adopted |
+| D-65 | Formats: MVP = Markdown or text (build) and born-digital PDF (uploads). PPTX and DOCX are feasible (prototype) but future. Scanned PDF and binary PPT are not supported. | Do not claim untested formats | Adopted |
+| D-66 | Schedule weekdays corrected: 11 Dec 2026 is a Friday (Fri 11 … Fri 18) | The Phase 3 table was off by one day | Adopted |
+| D-67 | Listing rule: a result is listed only if a passage can show why it matched (concept, curated part, query word, or hybrid sim ≥ τ); why-signals show words, not bigrams; coverage counts follow the viewer's permissions | Before it, alias bigrams listed unrelated resources (物理 in 半導體物理 for the PVD question), and the coverage table counted course-restricted R14 against UI_SPEC §12. No check changed (84 / 90) | Adopted |
+| D-68 | Final demonstration structure: deep dive A (陳同學, dark photo) plus three short demonstrations: business (unusual transactions → Python course), engineering (Linh, PVD vs CVD), design (signed-out visitor → English AI-interface checklist). Core message "One University. Every Discipline. One Search." Replaces D-33's video structure | Second review on 11 Dec: everyday accounting questions rank the right passage first but fail the evidence gate in keyword mode (E-ACC1–3), so A stays primary; the three supporting queries pass every check (DEMO_STRATEGY.md §9) | Adopted |
+| D-69 | Hybrid retrieval tested: multilingual-e5-small q8, RRF k = 60, evidence threshold τ = 0.86 (calibrated on 4 positive and 8 negative development queries, English and Chinese). The video is recorded in hybrid mode; the business demonstration becomes 「公司付了這個月的水電費，帳要怎麼記？」 with 「怎麼找出帳上金額異常的交易？」 as the no-model fallback | Hybrid passes 117 / 124 checks against 110 for keyword mode, fixes the everyday questions (C-IMG1, E-ACC1–3, E-UX1) and keeps 0 leaks; regressions Q02 and the 記帳 expansion are documented (DEMO_STRATEGY.md §7.4, §9.7) | Adopted |
+
+---
+
+## 4. Confirmed decisions and open items
+
+**Confirmed by you at the start of Phase 4 (11 Dec):**
+1. **Interface language:** zh-TW by default, with a complete English interface (D-44).
+2. **Narration:** English, with Traditional Chinese subtitles (D-52).
+3. **LLM:** kept disabled. The build prioritizes hybrid retrieval and extractive, source-grounded answers (D-43, D-55).
+4. **Public demo:** yes, as a static site with synthetic, original and appropriately licensed open content (D-54).
+5. **Problem description:** option C (D-53).
+
+**Resolved 11 Dec:** the embedding model now downloads (huggingface.co → us.aws.cdn.hf.co, both allowed). Size and sha256 verified; hybrid retrieval tested in Node with τ = 0.86 (DEMO_STRATEGY.md §7.4). Still to check in the browser build: speed, caching and the ≈ 135 MB first download.
+
+**Still open (not blocking the build):**
+- Human technical review of the drafted demo text (`content/`), by subject.
+- Team member names and departments for the About page and the slides (placeholders are in place).
+- The Chinese product name: 大葉知識導航 is used throughout the design. Say if you want a different name before the build reaches the About page.
+- Whether a prize competition counts as commercial use for the MIT OCW excerpt (D-36). If yes, R05 becomes a link record.
+- Results of the Phase 2 quick tests (D-18), if you ran any.
+- One verified International College course name, if you want content there.
+
+---
+
+## 5. Recommended final prototype scope (summary)
+
+- **P0, must work in the demo:**
+  - Global search with visible query understanding.
+  - Extractive source excerpts on the results page (P0-16).
+  - Complete zh-TW and English interface (P0-17).
+  - Hybrid multilingual retrieval with filters.
+  - Passage results with exact page or slide and "why matched".
+  - Resource viewer with math.
+  - Repository browse.
+  - Explore, Course and Concept pages, with a provenance-labeled prerequisite graph.
+  - Contribution wizard → review → indexed.
+  - Permission-partitioned index with restricted stubs.
+  - Real versus simulated labels and an About page.
+  - Persona switcher.
+- **P1, if on schedule:**
+  - Related resources.
+  - Collections with due date and checklist.
+  - Library hand-off.
+  - Curriculum coverage view.
+  - Settings.
+  - Responsive layout.
+- **Simulated and labeled:** login and roles, TronClass/lecturer publishing, access requests, reviewer identity, persistence beyond this browser.
+- **Not built:** real authentication, backend, OCR, PPTX/DOCX parsing, image search, analytics, LLM explanations (deferred, D-55).
+
+Details: MVP_SCOPE.md.
+
+---
+
+## 6. Phase 4 design and handoff to the build
+
+**Design in one paragraph:**
+- An academic, editorial look with the precision of a tool: serif page titles, a calm paper background, DYU green used sparingly for actions and the current item.
+- Search is the centerpiece. The results page shows what the system understood, why each passage matched and the exact slide or page, with the source excerpts panel beside the results.
+- Trust is made visible with two visual languages:
+  - Amber marks demo, synthetic and simulated content.
+  - Pencil (dashed blue-grey) marks AI suggestions until a person confirms them in ink.
+
+**Where it lives:**
+
+| What | Where |
+| --- | --- |
+| Live design canvas (Core, More, States, Parts pages) | https://claude.ai/artifact/538oU3TQJztk7YDiD16joY |
+| Design system artifact (tokens, 18 component previews, brand book) | https://claude.ai/artifact/YFaAtPCDh3SPX6XJd3jVp7 |
+| Specifications, tokens, renders | `docs/design/` (index in §2) |
+
+**Start the build with** `docs/design/CLAUDE_CODE_HANDOFF.md`. It has the setup, the component contract, the build order, QA steps, the updated `CLAUDE.md` and the 11–18 Dec schedule.
+
+**Changes Phase 4 made to Phase 3 documents:**
+- MVP_SCOPE.md: P0-16 and P0-17 added; P1-01 split; F-14 added.
+- PRODUCT_SPEC.md: S2, FR-D8, FR-X5, FR-X6 and §8 updated.
+- AI_ARCHITECTURE.md: §2, §6, §8 and §11 updated for D-43 and D-55.
+- IMPLEMENTATION_PLAN.md: libraries, layout, build order, schedule, packaging and README text.
+- DEMO_PLAN.md: script with English narration and zh-TW subtitles, recording setup, subtitle specification, option C.
+- DEMO_DATA_SPEC.md: SUB-SEED-01, seeded collections, author display rule.
+- DATA_SCHEMA.md: short badge labels.
+- GOVERNANCE.md: §4, §5, §6 and §10 aligned with D-55 and the Phase 4 strings.
+- EVALUATION_PLAN.md: source excerpt checks; the citation guard tests move with the LLM mode.
+
+---
+
+## 7. ID conventions
+| Prefix | Meaning | Defined in |
+| --- | --- | --- |
+| `P0-xx`, `P1-xx`, `P2-xx`, `F-xx` | Features by priority | MVP_SCOPE.md |
+| `FR-xx` | Functional requirements | PRODUCT_SPEC.md §6 |
+| `S1`–`S5` | User scenarios | PRODUCT_SPEC.md §5 |
+| `COL-`, `U-`, course ids (e.g. `SEMI-DEVPHY`) | Institutional records | DEMO_DATA_SPEC.md §3–4 |
+| `K-xxx` | Concepts | DEMO_DATA_SPEC.md §5 |
+| `R01`–`R36` | Demo resources | DEMO_DATA_SPEC.md §6 |
+| `P-xxx` | Fictional personas | DEMO_DATA_SPEC.md §8 |
+| `Q01`–`Q22` | Test queries | EVALUATION_PLAN.md §2 |
+| `SUB-xx` | Submissions (runtime; `SUB-SEED-01` is seeded) | DEMO_DATA_SPEC.md §8 |
+| `D-xx` | Decisions | This file §3 |
+
+---
+
+## 8. Open risks
+| Risk | Level | Mitigation |
+| --- | --- | --- |
+| 7-day build for 1–2 people | High | Strict P0; cut order fixed (CLAUDE_CODE_HANDOFF.md §11); submit a day early |
+| Complete English interface adds work | Medium | Every string is already written (UI_COPY.md); a key-parity test catches gaps |
+| Google Fonts blocked on the judges' network | Low | System font fallbacks, checked during QA (CLAUDE_CODE_HANDOFF.md §8) |
+| Model download fails on the judges' network | Medium | Graceful "Keyword + concepts" mode; `fetch-model` for offline; the video as backup |
+| Synthetic content mistaken for official material | Medium | Banners, About page, placeholder instructors, narration line at the close |
+| Technical errors in authored content | Medium | Reference formulas and team review (DEMO_DATA_SPEC.md §9) |
+| Problem need not evidenced at DYU | Medium | Run the survey and quick tests; present results only as collected |
+| Judges see overlap with Uedu or NotebookLM | Medium | Differentiation table and prepared answers (DEMO_PLAN.md §7) |
+| License misstep with open content | Low–medium | Handling rules (DEMO_DATA_SPEC.md §7); OpenStax link-only; validation rules |
+
+---
+
+## 9. How to resume
+
+- **In a new chat:** share this file and say which phase to run.
+- **In Claude Code:**
+  - Put the pack in `docs/`, with the Phase 4 files in `docs/design/`.
+  - Create `CLAUDE.md` from CLAUDE_CODE_HANDOFF.md §10.
+  - Work feature by feature using MVP_SCOPE.md ids.
+- **When a decision changes:** add a new `D-xx` row and mark the old one Superseded. Never delete rows.

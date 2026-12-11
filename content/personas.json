@@ -1,0 +1,95 @@
+[
+ {
+  "id": "P-GUEST",
+  "display_zh": "訪客",
+  "display_en": "Guest",
+  "roles": [
+   "guest"
+  ],
+  "unit_id": null,
+  "year": null,
+  "enrolled": [],
+  "ui_lang": "zh-TW",
+  "fictional": true
+ },
+ {
+  "id": "P-LIN",
+  "display_zh": "林同學（虛構）",
+  "display_en": "Lin (fictional)",
+  "roles": [
+   "student"
+  ],
+  "unit_id": "U-SEMI",
+  "year": 3,
+  "enrolled": [],
+  "ui_lang": "zh-TW",
+  "fictional": true
+ },
+ {
+  "id": "P-LINH",
+  "display_zh": "Linh（虛構）",
+  "display_en": "Linh (fictional)",
+  "roles": [
+   "student"
+  ],
+  "unit_id": "U-SEMI",
+  "year": 2,
+  "enrolled": [],
+  "ui_lang": "en",
+  "fictional": true
+ },
+ {
+  "id": "P-CHEN",
+  "display_zh": "陳同學（虛構）",
+  "display_en": "Chen (fictional)",
+  "roles": [
+   "student"
+  ],
+  "unit_id": "U-AIM",
+  "year": 2,
+  "enrolled": [],
+  "ui_lang": "zh-TW",
+  "fictional": true
+ },
+ {
+  "id": "P-WANG",
+  "display_zh": "王同學（虛構）",
+  "display_en": "Wang (fictional)",
+  "roles": [
+   "student"
+  ],
+  "unit_id": "U-EE",
+  "year": 2,
+  "enrolled": [
+   "EE-ELEC1"
+  ],
+  "ui_lang": "zh-TW",
+  "fictional": true
+ },
+ {
+  "id": "P-REV",
+  "display_zh": "審核人員（虛構）",
+  "display_en": "Reviewer (fictional)",
+  "roles": [
+   "reviewer"
+  ],
+  "unit_id": null,
+  "year": null,
+  "enrolled": [],
+  "ui_lang": "zh-TW",
+  "fictional": true
+ },
+ {
+  "id": "P-COORD",
+  "display_zh": "課程規劃（虛構）",
+  "display_en": "Coordinator (fictional)",
+  "roles": [
+   "coordinator"
+  ],
+  "unit_id": null,
+  "year": null,
+  "enrolled": [],
+  "ui_lang": "zh-TW",
+  "fictional": true
+ }
+]

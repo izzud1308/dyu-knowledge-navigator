@@ -1,0 +1,10 @@
+node_modules/
+dist/
+models/
+public/ort/
+qa/
+eval/vectors*.json
+.env*
+!.env.example
+*.log
+.DS_Store

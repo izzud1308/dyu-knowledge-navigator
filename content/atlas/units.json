@@ -1,0 +1,38 @@
+[
+ {
+  "id": "U-EE",
+  "college_id": "COL-ENG",
+  "name_zh": "電機工程學系",
+  "name_en": "Electrical Engineering"
+ },
+ {
+  "id": "U-SEMI",
+  "college_id": "COL-ENG",
+  "name_zh": "半導體學士學位學程",
+  "name_en": "Bachelor Program in Semiconductor"
+ },
+ {
+  "id": "U-AIM",
+  "college_id": "COL-MGT",
+  "name_zh": "會計與資訊管理學系",
+  "name_en": "Accounting and Information Management"
+ },
+ {
+  "id": "U-MDC",
+  "college_id": "COL-DA",
+  "name_zh": "多媒體數位內容學士學位學程",
+  "name_en": "Multimedia Digital Content"
+ },
+ {
+  "id": "U-AIID",
+  "college_id": "COL-DA",
+  "name_zh": "AI創新設計學士學位學程",
+  "name_en": "AI Innovation Design"
+ },
+ {
+  "id": "U-GEC",
+  "college_id": null,
+  "name_zh": "通識教育中心",
+  "name_en": "General Education Center"
+ }
+]

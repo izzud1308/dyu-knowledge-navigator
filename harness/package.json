@@ -1,0 +1,9 @@
+{
+  "name": "dyu-navigator-search-harness",
+  "private": true,
+  "description": "Reference search pipeline and tests for DYU Knowledge Navigator. Keyword + concept mode needs no dependencies; embed.mjs needs @huggingface/transformers.",
+  "engines": { "node": ">=20" },
+  "optionalDependencies": {
+    "@huggingface/transformers": "^3.8.1"
+  }
+}
