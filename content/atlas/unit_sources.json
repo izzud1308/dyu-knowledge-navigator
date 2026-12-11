@@ -1,0 +1,35 @@
+{
+ "note": "Where each unit's course names come from (DEMO_DATA_SPEC.md §3). ColleGo pages were updated in Oct 2026; only 042083 has an exact date in the Phase 4 spec.",
+ "U-EE": {
+  "kind": "collego",
+  "code": "042005",
+  "date": "2026-10"
+ },
+ "U-SEMI": {
+  "kind": "collego",
+  "code": "042083",
+  "date": "2026-10-29"
+ },
+ "U-AIM": {
+  "kind": "collego",
+  "code": "042022",
+  "date": "2026-10"
+ },
+ "U-AIID": {
+  "kind": "collego",
+  "code": "042039",
+  "date": "2026-10"
+ },
+ "U-MDC": {
+  "kind": "curriculum",
+  "unit_zh": "多媒體數位內容學程",
+  "unit_en": "Multimedia Digital Content",
+  "year": "113",
+  "host": "mdc.dyu.edu.tw"
+ },
+ "U-GEC": {
+  "kind": "syllabus",
+  "host": "syl.dyu.edu.tw",
+  "semester": "114-2"
+ }
+}

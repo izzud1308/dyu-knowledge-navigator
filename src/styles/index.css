@@ -49,3 +49,19 @@
   .nv-viewer__rail > p { display: none; }
   .nv-slide { padding: 20px; aspect-ratio: auto; min-height: 220px; }
 }
+
+/* Explorer Miller columns (UI_SPEC.md §6): 236 · 272 · detail; one level at a time on phones */
+.nv-miller { display: grid; grid-template-columns: 236px 272px minmax(0, 1fr); min-height: 480px; overflow: hidden; }
+.nv-miller__col { border-right: 1px solid var(--border-hairline); padding: 12px 8px; overflow-y: auto; max-height: 72vh; }
+.nv-miller__h { margin: 0 0 6px; padding: 4px 12px; color: var(--text-secondary); }
+.nv-miller__item { display: flex; width: 100%; flex-direction: column; align-items: flex-start; gap: 2px; padding: 8px 12px; border-radius: var(--radius-md); text-align: left; font: 400 14px/20px var(--font-sans); }
+.nv-miller__item:hover { background: var(--bg-subtle); }
+.nv-miller__item.is-selected { background: var(--bg-selected); color: var(--jade-800); font-weight: 600; }
+.nv-concept-lists { display: none; }
+@media (max-width: 767.98px) {
+  .nv-miller { grid-template-columns: minmax(0, 1fr); }
+  .nv-miller__col.is-parent, .nv-miller .is-hidden-sm { display: none; }
+  .nv-miller__col { border-right: 0; max-height: none; }
+  .nv-graph { display: none; }
+  .nv-concept-lists { display: block; }
+}

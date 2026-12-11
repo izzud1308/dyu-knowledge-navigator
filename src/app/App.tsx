@@ -8,6 +8,9 @@ import SearchPage from '../pages/Search';
 import Settings from '../pages/Settings';
 import About from '../pages/About';
 import ResourcePage from '../pages/Resource';
+import ConceptPage from '../pages/Concept';
+import CoursePage from '../pages/Course';
+import ExplorePage from '../pages/Explore';
 import { ToastRegion } from '../components/ui/Toast';
 
 function Layout() {
@@ -38,6 +41,11 @@ export default function App() {
     <Route path="settings" element={<Settings />} />
     <Route path="about" element={<About />} />
     <Route path="r/:id" element={<ResourcePage />} />
+    <Route path="concept/:id" element={<ConceptPage />} />
+    <Route path="course/:id" element={<CoursePage />} />
+    <Route path="explore" element={<ExplorePage />} />
+    <Route path="explore/:college" element={<ExplorePage />} />
+    <Route path="explore/:college/:unit" element={<ExplorePage />} />
     <Route path="*" element={<NotBuilt />} />
   </Route></Routes></HashRouter>);
 }

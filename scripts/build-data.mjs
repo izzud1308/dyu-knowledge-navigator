@@ -42,6 +42,6 @@ const write = (name, data) => { fs.writeFileSync(path.join(OUT, name), JSON.stri
 console.log([
   write('corpus.json', { resources }),
   write('submissions.json', { submissions }),
-  write('atlas.json', { concepts: json('atlas/concepts.json'), courses: json('atlas/courses.json'), units: json('atlas/units.json'), colleges: json('atlas/colleges.json'), conceptEdges: json('atlas/concept_edges.json'), courseConcepts: json('atlas/course_concepts.json') }),
+  write('atlas.json', { concepts: json('atlas/concepts.json'), courses: json('atlas/courses.json'), units: json('atlas/units.json'), colleges: json('atlas/colleges.json'), conceptEdges: json('atlas/concept_edges.json'), courseConcepts: json('atlas/course_concepts.json'), courseRelations: json('atlas/course_relations.json'), unitsOverview: json('atlas/units_overview.json'), unitSources: json('atlas/unit_sources.json') }),
   write('personas.json', json('personas.json')),
 ].join(' · '));

@@ -29,7 +29,7 @@ describe('permissions on the Search page (leak test)', () => {
   const engine = createEngine({ ...atlas, personas });
   const index = engine.buildIndex(corpus.resources);
   const resources = Object.fromEntries(corpus.resources.map((r: any) => [r.meta.id, r]));
-  const d = { status: 'ready', engine, index, resources, resourceList: corpus.resources, pv: null, courseConcepts: atlas.courseConcepts, conceptEdges: atlas.conceptEdges, personaList: personas, timings: {} } as unknown as DataState;
+  const d = { status: 'ready', engine, index, resources, resourceList: corpus.resources, pv: null, courseConcepts: atlas.courseConcepts, conceptEdges: atlas.conceptEdges, courseRelations: atlas.courseRelations, unitsOverview: atlas.unitsOverview, unitSources: atlas.unitSources, personaList: personas, timings: {} } as unknown as DataState;
   const queries: { query: string }[] = JSON.parse(fs.readFileSync('harness/queries.json', 'utf8'));
   const hidden = corpus.resources.filter((r: any) => r.meta.access !== 'public');
   it('rows, passages and excerpts only come from resources the persona may read', () => {

@@ -715,3 +715,28 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | set.sem.enable | 啟用語意搜尋 | Turn on semantic search |
 | action.saved | 已儲存 | Saved |
 | license.allRights (license badge for ALL-RIGHTS-RESERVED) | 保留所有權利 | All rights reserved |
+| explore.source | 名稱：大葉大學學術單位總覽（{date} 查閱） | Name: DYU overview of academic units (checked {date}) |
+| explore.other | 其他（院外單位） | Other units (outside colleges) |
+| explore.count | {n} 個單位 | {n} units |
+| explore.zhOnly | 總覽只有中文名稱 | The overview gives Chinese names only |
+| course.sourceSyllabus | 課名：大葉大學課程大綱（{semester}，{host}） | Course name: DYU syllabus ({semester}, {host}) |
+| course.resourcesCount | {n} 份 | {n} |
+| course.conceptRow | {n} 份資源 | {n} resources |
+| course.rel.basis.numbered_series | 官方課程清單中的編號系列 | Numbered series in the official course list |
+| course.rel.basis.year_order | 官方課程地圖的年級順序（非先修規定） | Year order in the official course map (not a stated prerequisite) |
+| course.rel.none | 還沒有可顯示的課程關係。 | No course relations to show yet. |
+| concept.notFound | 找不到這個概念。 | This concept could not be found. |
+| concept.symbols | 符號 | Symbols |
+| graph.more | 另外 {n} 個 | {n} more |
+| graph.related | 相關 | Related |
+| graph.aiNone | 示範資料目前沒有 AI 推論的概念關聯；建置版的 relate 步驟計算後才會出現，並以虛線標示。 | The demo data has no AI-inferred concept links yet; they appear, dashed, once the build's relate step computes them. |
+| path.empty | 這個概念沒有先備概念。 | This concept has no prerequisites. |
+| path.here | 你在這裡 | You are here |
+| domain.semiconductor_devices | 半導體元件 | Semiconductor devices |
+| domain.thin_film_process | 薄膜製程 | Thin-film processes |
+| domain.accounting | 會計 | Accounting |
+| domain.image_processing | 影像處理 | Image processing |
+| domain.data | 資料分析 | Data analysis |
+| domain.design | 設計 | Design |
+| domain.mathematics | 數學 | Mathematics |
+| domain.ai | 人工智慧 | Artificial intelligence |

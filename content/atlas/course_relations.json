@@ -1,0 +1,44 @@
+[
+ {
+  "from": "EE-ELEC1",
+  "to": "EE-ELEC2",
+  "type": "sequence",
+  "provenance": "curriculum_sequence",
+  "basis": "numbered_series"
+ },
+ {
+  "from": "AIM-ACC1",
+  "to": "AIM-ACC2",
+  "type": "sequence",
+  "provenance": "curriculum_sequence",
+  "basis": "numbered_series"
+ },
+ {
+  "from": "AIM-ACC2",
+  "to": "AIM-IACC1",
+  "type": "sequence",
+  "provenance": "curriculum_sequence",
+  "basis": "year_order"
+ },
+ {
+  "from": "SEMI-BASICEE",
+  "to": "SEMI-ELEC",
+  "type": "sequence",
+  "provenance": "curriculum_sequence",
+  "basis": "year_order"
+ },
+ {
+  "from": "SEMI-MSE",
+  "to": "SEMI-TFE",
+  "type": "sequence",
+  "provenance": "curriculum_sequence",
+  "basis": "year_order"
+ },
+ {
+  "from": "SEMI-DEVPHY",
+  "to": "SEMI-EQUIP",
+  "type": "sequence",
+  "provenance": "curriculum_sequence",
+  "basis": "year_order"
+ }
+]

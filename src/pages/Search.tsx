@@ -295,7 +295,9 @@ function FilterBar({ view, params, setParam, post, rows, clearAll }: { view: Sea
 function Browse() {
   const t = useT(); const ui = useSettings((s) => s.ui);
   const d = useData(); const persona = useSettings((s) => s.persona);
-  const list = d.resourceList.filter((r) => d.engine!.allowedFor(r.meta, persona)).sort((a, b) => String(b.meta.semester || '').localeCompare(String(a.meta.semester || '')));
+  const [bp] = useSearchParams(); const unitF = bp.get('unit');
+  const inUnit = (r: (typeof d.resourceList)[number]) => !unitF || r.meta.unit_scope === unitF || d.engine!.meta.courseById[r.meta.course_id]?.unit_id === unitF;
+  const list = d.resourceList.filter((r) => d.engine!.allowedFor(r.meta, persona) && inUnit(r)).sort((a, b) => String(b.meta.semester || '').localeCompare(String(a.meta.semester || '')));
   return (<div style={{ maxWidth: 760 }}>
     <p className="body" style={{ margin: '0 0 14px' }}>{t('results.browseCount', { r: list.length })}</p>
     <div className="nv-results">{list.map((r) => (

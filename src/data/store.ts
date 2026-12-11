@@ -10,10 +10,13 @@ export interface DataState {
   pv: Record<string, Float32Array> | null; // passage vectors (null if missing or made with another model)
   courseConcepts: { course_id: string; concept_id: string }[];
   conceptEdges: { from: string; to: string; type: string; provenance: string; status: string }[];
+  courseRelations: { from: string; to: string; type: string; provenance: string; basis: string }[];
+  unitsOverview: { source: string; checked: string; colleges: { college_id: string | null; units: string[] }[] } | null;
+  unitSources: Record<string, any>;
   personaList: any[];
   timings: Record<string, number>;
 }
-export const useData = create<DataState>(() => ({ status: 'loading', engine: null, index: null, resources: {}, resourceList: [], pv: null, courseConcepts: [], conceptEdges: [], personaList: [], timings: {} }));
+export const useData = create<DataState>(() => ({ status: 'loading', engine: null, index: null, resources: {}, resourceList: [], pv: null, courseConcepts: [], conceptEdges: [], courseRelations: [], unitsOverview: null, unitSources: {}, personaList: [], timings: {} }));
 
 const url = (f: string) => `${import.meta.env.BASE_URL}data/${f}`;
 const getJSON = async (f: string) => { const r = await fetch(url(f)); if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`); return r.json(); };
@@ -29,7 +32,7 @@ export async function loadData() {
     const t2 = performance.now();
     useData.setState({
       status: 'ready', engine, index, resourceList, resources: Object.fromEntries(resourceList.map((r) => [r.meta.id, r])),
-      courseConcepts: atlas.courseConcepts, conceptEdges: atlas.conceptEdges, personaList: personas, timings: { fetch: Math.round(t1 - t0), index: Math.round(t2 - t1) },
+      courseConcepts: atlas.courseConcepts, conceptEdges: atlas.conceptEdges, courseRelations: atlas.courseRelations, unitsOverview: atlas.unitsOverview, unitSources: atlas.unitSources, personaList: personas, timings: { fetch: Math.round(t1 - t0), index: Math.round(t2 - t1) },
     });
     loadVectors();
   } catch (e) {

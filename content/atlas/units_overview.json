@@ -1,0 +1,92 @@
+{
+ "source": "https://www.dyu.edu.tw/overview.html",
+ "checked": "2026-12-10",
+ "note": "All 7 colleges and 39 units, plus the 6 units listed outside colleges, in page order (DEMO_DATA_SPEC.md §3). Names exactly as the overview gives them; the overview shows no English names. Units that hold demo resources also have a record in units.json.",
+ "colleges": [
+  {
+   "college_id": "COL-ENG",
+   "units": [
+    "機械與自動化工程學系",
+    "消防安全學士學位學程",
+    "電機工程學系",
+    "半導體學士學位學程",
+    "資訊工程學系",
+    "環境與安全工程學系"
+   ]
+  },
+  {
+   "college_id": "COL-MGT",
+   "units": [
+    "企業管理學系",
+    "財務金融學系",
+    "會計與資訊管理學系",
+    "商業經營國際學士學位學程",
+    "商業經營國際碩士學位學程",
+    "管理學院博士班",
+    "資訊管理學系",
+    "管理學院碩士在職專班",
+    "會計資訊學系",
+    "教育專業發展研究所"
+   ]
+  },
+  {
+   "college_id": "COL-INT",
+   "units": [
+    "英語學系",
+    "應用日語學系",
+    "歐洲文化與旅遊學士學位學程",
+    "全校國際生大一不分系學士學位學程"
+   ]
+  },
+  {
+   "college_id": "COL-DA",
+   "units": [
+    "傳播藝術學士學位學程",
+    "設計學系",
+    "造形藝術學系",
+    "多媒體數位內容學士學位學程",
+    "空間設計學系",
+    "設藝學院碩士班",
+    "建築研究所",
+    "AI創新設計學士學位學程"
+   ]
+  },
+  {
+   "college_id": "COL-BIO",
+   "units": [
+    "生物醫學系",
+    "藥用植物與食品保健學系"
+   ]
+  },
+  {
+   "college_id": "COL-THM",
+   "units": [
+    "餐旅管理學系",
+    "觀光休閒學系",
+    "烘焙暨飲料調製學士學位學程"
+   ]
+  },
+  {
+   "college_id": "COL-NH",
+   "units": [
+    "護理學系",
+    "學士後護理學系",
+    "醫學工程學系",
+    "職能治療學系",
+    "運動健康管理學系",
+    "視光學系"
+   ]
+  },
+  {
+   "college_id": null,
+   "units": [
+    "師資培育中心",
+    "國際語言中心",
+    "通識教育中心",
+    "華語教學中心",
+    "體育室",
+    "校安中心"
+   ]
+  }
+ ]
+}
