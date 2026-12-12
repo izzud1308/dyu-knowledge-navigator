@@ -10,17 +10,17 @@ Before consent: status consent, mode 「關鍵字＋概念」, consent card show
 
 | Step | Result |
 | --- | --- |
-| Keyword + concept results on screen | 0.7 s after navigation; mode: 關鍵字＋概念 |
-| Model files downloaded and checked | 135.4 MB in 6.4 s (sha256 and size of each file) |
-| Model loaded / warm-up | 2.6 s / 0.2 s (1 thread: no cross-origin isolation on a static host) |
-| List re-ranked once, mode 混合檢索 | 10.3 s after navigation |
+| Keyword + concept results on screen | 0.4 s after navigation; mode: 關鍵字＋概念 |
+| Model files downloaded and checked | 135.4 MB in 6.5 s (sha256 and size of each file) |
+| Model loaded / warm-up | 3.8 s / 0.3 s (1 thread: no cross-origin isolation on a static host) |
+| List re-ranked once, mode 混合檢索 | 11.5 s after navigation |
 | Top rows before → after | R37 3, R31 4, R30 6, R18 10, R34 7 → R37 2, R31 4, R30 6, R34 7, R18 10 |
 | Hosts contacted | localhost:4173, huggingface.co, us.aws.cdn.hf.co |
-| Renderer memory (RSS, page + worker) | 301 MB before the model, 1133 MB after |
+| Renderer memory (RSS, page + worker) | 305 MB before the model, 1161 MB after |
 
 ## Query embedding in the worker
 
-66 test queries, one per call: median 38 ms, 90th percentile 63 ms, max 101 ms. Vectors saved to eval/vectors-browser.json for the τ calibration (eval/browser-calibration.md).
+66 test queries, one per call: median 26 ms, 90th percentile 71 ms, max 175 ms. Vectors saved to eval/vectors-browser.json for the τ calibration (eval/browser-calibration.md).
 
 | Demo query | Mode | Top rows (similarity) | Source excerpts |
 | --- | --- | --- | --- |
@@ -31,11 +31,11 @@ Before consent: status consent, mode 「關鍵字＋概念」, consent card show
 
 ## Second visit (model from the browser cache)
 
-Results on screen 0.5 s; model ready and list re-ranked 3.9 s after reload (load 2.7 s, warm-up 0.3 s). Requests to Hugging Face during the reload: 0. Renderer memory: 1105 MB.
+Results on screen 0.5 s; model ready and list re-ranked 3.8 s after reload (load 2.7 s, warm-up 0.2 s). Requests to Hugging Face during the reload: 0. Renderer memory: 1119 MB.
 
 ## Phone layout (emulated)
 
-Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings. 390 × 844 (measured against 390 px): horizontal overflow 0 px on Search, 0 px on Home; first results 1.7 s; a keyword search on the 4× slower main thread took 80 ms; final mode: 混合檢索：語意＋關鍵字. Screenshots: qa/ (not committed).
+Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings. 390 × 844 (measured against 390 px): horizontal overflow 0 px on Search, 0 px on Home; first results 1.6 s; a keyword search on the 4× slower main thread took 74 ms; final mode: 混合檢索：語意＋關鍵字. Screenshots: qa/ (not committed).
 
 ## Model host blocked
 

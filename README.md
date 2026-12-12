@@ -32,7 +32,7 @@ npm run build      # static site in dist/ (set VITE_BASE=/repo-name/ for GitHub 
 | Command | Does |
 | --- | --- |
 | `npm run data:build` | `content/` → `public/data/*.json` (no model needed) |
-| `npm run data:embed` | Passage vectors → `public/data/vectors.bin`; reuses unchanged ones. Needs the model in `models/` (or `ALLOW_DOWNLOAD=1`) |
+| `npm run data:embed` | Passage vectors → `public/data/vectors.bin` and concept vectors → `public/data/concept-vectors.json`; reuses unchanged ones. Needs the model in `models/` (or `ALLOW_DOWNLOAD=1` for the passage step) |
 | `npm run i18n` | `docs/design/UI_COPY.md` → `src/i18n/*.json` |
 | `node scripts/browser-test.mjs` | Real-browser test with an installed Chrome: first visit, cache, phone layout, failures |
 | `node scripts/calibrate.mjs eval/vectors-browser.json` | Evidence threshold τ on the development queries |
@@ -42,7 +42,7 @@ Model files (`models/`), `node_modules/`, `dist/` and `public/ort/` are never co
 ## Documents
 
 Start with `docs/PROJECT_STATE.md`, then `docs/design/CLAUDE_CODE_HANDOFF.md`. Test results are in `eval/`; the final QA and
-submission-readiness report is `docs/FINAL_QA_REPORT.md`.
+submission-readiness report is `docs/FINAL_QA_REPORT.md`; the AI enhancement report is `docs/AI_ENHANCEMENT_REPORT.md`.
 
 ## Checks
 
@@ -50,6 +50,7 @@ submission-readiness report is `docs/FINAL_QA_REPORT.md`.
 npm test                          # harness baselines, leak tests, i18n keys
 npm run eval:hybrid               # browser hybrid regression from committed vectors (no model needed)
 npm run eval:heldout              # held-out questions (eval/heldout.json), never used for tuning
+npm run eval:ai                   # AI enhancements (D-78): concept suggestions by meaning, from committed vectors
 npm run preview                   # then, in another terminal, against http://localhost:4173/:
 npm run test:routes               # every route, zh and en, 1280 × 720, 820 × 1180 and 390 × 844
 npm run test:e2e                  # contribute → review → searchable (add -- --hybrid for semantic mode)

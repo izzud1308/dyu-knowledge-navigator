@@ -62,7 +62,7 @@ export default function ReviewPage() {
           <Tabs.Trigger value="approved" className="nv-tab">{t('review.tab.approved')}</Tabs.Trigger>
           <Tabs.Trigger value="rejected" className="nv-tab">{t('review.tab.rejected')}</Tabs.Trigger>
         </Tabs.List>
-      </Tabs.Root>
+      <Tabs.Content value={tab}>
       {list.length === 0 ? <div className="nv-empty"><p className="nv-empty__title">{t('review.empty')}</p></div> : (
         <div className="nv-review">
           <nav className="nv-panel" aria-label={t('review.queue')}>
@@ -88,7 +88,7 @@ export default function ReviewPage() {
                 <p className="title-s" style={{ margin: '0 0 6px' }}>{t('review.meta')}</p>
                 <table className="nv-table" style={{ width: '100%' }}><thead><tr><th>{t('review.meta.field')}</th><th>{t('review.meta.student')}</th><th>{t('review.meta.ai')}</th></tr></thead><tbody>
                   <tr><td>{t('viewer.field.course')}</td><td>{nm(engine.meta.courseById[sel.meta.course_id])}</td><td className="nv-sugg--pencil">{sel.ai.courses[0] ? `${nm(engine.meta.courseById[sel.ai.courses[0].id])} · ${t('suggest.courseShared', { n: sel.ai.courses[0].shared })}` : t('review.meta.none')}</td></tr>
-                  <tr><td>{t('suggest.concepts')}</td><td>{(sel.meta.concept_ids || []).map((k: string) => (ui === 'zh' ? K[k]?.label_zh : K[k]?.label_en)).join(ui === 'zh' ? '、' : ', ') || '—'}</td><td>{sel.ai.concepts.map((c) => (ui === 'zh' ? K[c.id]?.label_zh : K[c.id]?.label_en)).join(ui === 'zh' ? '、' : ', ') || t('review.meta.none')}</td></tr>
+                  <tr><td>{t('suggest.concepts')}</td><td>{(sel.meta.concept_ids || []).map((k: string) => (ui === 'zh' ? K[k]?.label_zh : K[k]?.label_en)).join(ui === 'zh' ? '、' : ', ') || '—'}</td><td>{sel.ai.concepts.length ? t('review.meta.byGlossary', { concepts: sel.ai.concepts.map((c) => (ui === 'zh' ? K[c.id]?.label_zh : K[c.id]?.label_en)).join(ui === 'zh' ? '、' : ', ') }) : t('review.meta.none')}{sel.ai.meaning?.length ? <><br /><span className="nv-sugg__meaning">{t('review.meta.byMeaning', { concepts: sel.ai.meaning.map((c) => (ui === 'zh' ? K[c.id]?.label_zh : K[c.id]?.label_en)).join(ui === 'zh' ? '、' : ', ') })}</span></> : null}</td></tr>
                   <tr><td>{t('viewer.field.type')}</td><td>{t(`type.${sel.meta.type}`)}</td><td>{t(`type.${sel.ai.type}`)} · {t('suggest.illustrative')}</td></tr>
                   <tr><td>{t('viewer.field.license')}</td><td><LicenseBadge id={sel.meta.license_id} /></td><td>{t('review.meta.licenseAi')}</td></tr>
                 </tbody></table>
@@ -115,5 +115,7 @@ export default function ReviewPage() {
             {sel.status === 'approved' && <Link className="nv-btn nv-btn--secondary" style={{ marginTop: 12 }} to={`/r/${sel.id}`}>{t('viewer.tab.info')}</Link>}
           </section>}
         </div>)}
+      </Tabs.Content>
+      </Tabs.Root>
     </main>);
 }

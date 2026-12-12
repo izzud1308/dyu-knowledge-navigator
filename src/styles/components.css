@@ -306,6 +306,8 @@
 .nv-sugg--ink { background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--ink-700); }
 .nv-sugg--ink .nv-icon { color: var(--jade-700); }
 .nv-sugg__conf { font: 400 12px/16px var(--font-sans); color: var(--pencil-700); font-variant-numeric: tabular-nums; }
+/* evidence of a suggestion made by the semantic model (D-78), set apart from glossary matches */
+.nv-sugg__meaning { font: 400 12px/16px var(--font-sans); color: var(--jade-800); font-variant-numeric: tabular-nums; }
 .nv-confbar { display: inline-block; width: 36px; height: 4px; border-radius: 2px; background: var(--pencil-100); overflow: hidden; }
 .nv-confbar span { display: block; height: 100%; background: var(--pencil-500); }
 .nv-ailabel { display: inline-flex; align-items: center; gap: 5px; font: 500 12px/16px var(--font-sans); color: var(--pencil-700); }
@@ -440,4 +442,5 @@
 @media (max-width: 559.98px) {
   .nv-qchip { white-space: normal; height: auto; min-height: 28px; padding-top: 4px; padding-bottom: 4px; text-align: left; max-width: 100%; }
   .nv-mode { white-space: normal; }
+  .nv-sugg { white-space: normal; flex-wrap: wrap; height: auto; min-height: 30px; padding-top: 4px; padding-bottom: 4px; max-width: 100%; }
 }

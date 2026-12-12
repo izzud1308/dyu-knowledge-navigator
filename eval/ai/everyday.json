@@ -1,0 +1,186 @@
+{
+ "about": "Everyday-wording evaluation fixtures for the concept suggestions by meaning (D-78). Written by the author on 2026-12-12 before any model score was computed, and frozen: each text describes a concept without using any of its curated labels or aliases, so the glossary cannot find it by construction. 'expected' is the concept described; 'acceptable' lists closely related concepts that are not counted as wrong. Test inputs only; never shown in the app and never used to choose a threshold.",
+ "fixtures": [
+  {
+   "id": "W01",
+   "lang": "zh",
+   "expected": [
+    "K-VT"
+   ],
+   "acceptable": [
+    "K-MOSFET",
+    "K-MOSCAP"
+   ],
+   "text": "電晶體要開始導通，閘極需要加到某個最低電壓；低於這個值時，通道幾乎沒有電流。這個門檻會隨製程與溫度改變。"
+  },
+  {
+   "id": "W02",
+   "lang": "zh",
+   "expected": [
+    "K-HISTEQ"
+   ],
+   "acceptable": [
+    "K-ENHANCE",
+    "K-HIST"
+   ],
+   "text": "照片整體太暗、細節都擠在暗部時，可以把像素亮度的分布重新攤開，讓每個灰階出現的次數差不多，畫面就會變得比較清楚。"
+  },
+  {
+   "id": "W03",
+   "lang": "zh",
+   "expected": [
+    "K-FREQFILT"
+   ],
+   "acceptable": [
+    "K-FOURIER",
+    "K-ENHANCE"
+   ],
+   "text": "想去掉影像上細細的雜訊，可以先把影像轉成由不同快慢的波組成的形式，只保留變化緩慢的成分，再轉回原本的影像。"
+  },
+  {
+   "id": "W04",
+   "lang": "zh",
+   "expected": [
+    "K-FOURIER"
+   ],
+   "acceptable": [
+    "K-FREQFILT"
+   ],
+   "text": "任何週期訊號都可以拆成許多不同頻率的正弦與餘弦波相加，每個成分的大小告訴我們訊號裡哪些頻率比較強。"
+  },
+  {
+   "id": "W05",
+   "lang": "zh",
+   "expected": [
+    "K-CVD"
+   ],
+   "acceptable": [
+    "K-TFDEP",
+    "K-ALD"
+   ],
+   "text": "把含有矽的氣體通進加熱的反應爐，氣體在晶圓表面分解並反應，留下一層均勻的固體膜。"
+  },
+  {
+   "id": "W06",
+   "lang": "zh",
+   "expected": [
+    "K-VACUUM"
+   ],
+   "acceptable": [
+    "K-TFDEP",
+    "K-PVD"
+   ],
+   "text": "開始鍍之前要先把腔室裡的空氣抽掉，壓力降得夠低後再檢查有沒有地方漏氣。"
+  },
+  {
+   "id": "W07",
+   "lang": "zh",
+   "expected": [
+    "K-LITHO"
+   ],
+   "acceptable": [
+    "K-ETCH"
+   ],
+   "text": "在晶圓上塗一層感光材料，透過光罩照光，再用藥水洗掉被照到的部分，電路圖形就轉印到晶圓上了。"
+  },
+  {
+   "id": "W08",
+   "lang": "zh",
+   "expected": [
+    "K-DEBCRED"
+   ],
+   "acceptable": [
+    "K-JOURNAL",
+    "K-ACCEQ"
+   ],
+   "text": "公司用現金買了一台電腦，帳上要同時記錄設備增加與現金減少，兩邊金額必須相等。"
+  },
+  {
+   "id": "W09",
+   "lang": "zh",
+   "expected": [
+    "K-ACCRUAL"
+   ],
+   "acceptable": [
+    "K-ADJ"
+   ],
+   "text": "十二月的水電費要到一月才付款，但這筆費用屬於十二月，所以年底結帳時就要先認列。"
+  },
+  {
+   "id": "W10",
+   "lang": "zh",
+   "expected": [
+    "K-FS"
+   ],
+   "acceptable": [
+    "K-ACCEQ"
+   ],
+   "text": "期末要整理出公司有哪些資產與負債，以及這一年賺了多少、花了多少，交給股東與銀行參考。"
+  },
+  {
+   "id": "W11",
+   "lang": "zh",
+   "expected": [
+    "K-DESCSTAT"
+   ],
+   "acceptable": [
+    "K-HIST"
+   ],
+   "text": "拿到全班的考試成績後，先算出大家的平均落在哪裡、分數分散的程度有多大，再畫成圖看看。"
+  },
+  {
+   "id": "W12",
+   "lang": "zh",
+   "expected": [
+    "K-UXHEUR"
+   ],
+   "acceptable": [
+    "K-DT"
+   ],
+   "text": "評估一個網站好不好用時，可以檢查按鈕的說明是否清楚、出錯時有沒有告訴使用者怎麼修正，以及操作是否前後一致。"
+  },
+  {
+   "id": "W13",
+   "lang": "en",
+   "expected": [
+    "K-GENAI"
+   ],
+   "acceptable": [],
+   "text": "Tools that write a paragraph or draw a picture from a short typed request learn patterns from huge collections of text and images."
+  },
+  {
+   "id": "W14",
+   "lang": "en",
+   "expected": [
+    "K-PN"
+   ],
+   "acceptable": [
+    "K-DOPING",
+    "K-NTYPE",
+    "K-PTYPE",
+    "K-BAND"
+   ],
+   "text": "When a region rich in free electrons meets a region rich in holes, carriers diffuse across the boundary and leave behind a thin zone with almost no mobile charge."
+  },
+  {
+   "id": "W15",
+   "lang": "en",
+   "expected": [
+    "K-PYDATA"
+   ],
+   "acceptable": [
+    "K-DESCSTAT"
+   ],
+   "text": "Before analysing the survey, we load the spreadsheet in a notebook, drop empty rows, fix the date formats and merge two tables by student number."
+  },
+  {
+   "id": "W16",
+   "lang": "zh",
+   "expected": [
+    "K-COLOR"
+   ],
+   "acceptable": [],
+   "text": "螢幕上的每個顏色都由紅、綠、藍三種光的強弱組合而成；印刷時則改用青、洋紅、黃與黑四種油墨。"
+  }
+ ]
+}

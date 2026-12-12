@@ -27,7 +27,12 @@ await page.getByText('R38.pdf').waitFor({ timeout: 30000 });
 await page.getByRole('button', { name: zh['upload.extract'] }).click();
 step('extract', await page.locator('main p.body').first().innerText());
 await page.getByRole('button', { name: zh['nav.next'] }).click();
-// step 3: the suggested concepts, then keep four (accept all, remove the two lowest) and choose 人工智慧與Python
+// step 3, suggestions by meaning (D-78): in hybrid mode wait until the model has compared every page with the concepts;
+// in keyword mode the line offers semantic search instead and nothing is downloaded
+const t3 = Date.now(); const status3 = page.locator('main p[role=status]');
+for (let i = 0; hybrid && i < 240; i++) { const tx = await status3.innerText(); if (tx && tx !== zh['suggest.meaning.busy']) break; await page.waitForTimeout(250); }
+step('meaningSuggestions', { ms: Date.now() - t3, status: await status3.innerText(), chips: await page.$$eval('.nv-sugg', (els) => els.filter((e) => e.querySelector('.nv-sugg__meaning')).map((e) => `${e.querySelector('b')?.textContent} · ${e.querySelector('.nv-sugg__meaning')?.textContent}`)) });
+// then keep four (accept all, remove the lowest: meaning-only suggestions are listed last) and choose 人工智慧與Python
 const chips = await page.$$eval('.nv-sugg b', (els) => els.map((e) => e.textContent));
 step('suggestedConcepts', chips);
 await page.getByRole('button', { name: zh['suggest.acceptAll'] }).click();
@@ -60,6 +65,8 @@ step('Q23beforeApproval', await rows());
 await setPersona('P-REV'); await page.goto(`${BASE}#/review`); await page.reload();
 await page.getByRole('heading', { name: zh['review.title'] }).waitFor();
 step('queue', await page.$$eval('nav[aria-label] button b', (els) => els.map((e) => e.textContent)));
+// the reviewer sees which suggestions came from the glossary and which from the semantic model (D-78)
+step('reviewSuggestions', await page.locator('main table').first().locator('tbody tr').nth(1).locator('td').nth(2).innerText());
 for (let i = 1; i <= 6; i++) await page.getByRole('checkbox', { name: zh[`review.check.${i}`] }).click();
 await page.getByRole('button', { name: zh['review.approve'] }).click();
 await page.getByText(zh['review.toast.approved']).waitFor();

@@ -4,6 +4,7 @@
 // throttling on the page), fallback (model host blocked), integrity (a corrupted file is refused), off (switch on).
 // Usage: node scripts/browser-test.mjs --url http://localhost:4173/ [--phases cold,queries,warm,mobile,fallback,integrity,off]
 //        CHROME=/path/to/chrome; PROXY=http://host:port if the machine needs a proxy.
+import { pageText } from '../src/ai/semantic.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -133,6 +134,13 @@ if (PHASES.includes('cold')) {
     const hv = {};
     for (const q of held) { const r = await page.evaluate((x) => window.__navTest.embed(x), q); hv[q] = Buffer.from(Float32Array.from(r.vec).buffer).toString('base64'); }
     fs.writeFileSync(path.join(ROOT, 'eval/heldout-query-vectors.json'), JSON.stringify({ model: meta.model, revision: meta.revision, dtype: meta.dtype, dims: meta.dims, source: `the app's embedding worker in Chrome ${result.chrome}, one query per call, ${result.date.slice(0, 10)}`, note: 'Held-out questions only (eval/heldout.json). Float32 vectors in base64. Never used to tune τ, boosts or the glossary. Rebuild with scripts/browser-test.mjs (queries phase).', queries: hv }));
+    // AI evaluation fixtures (eval/ai/, D-78): embedded as passages, the way a contribution's pages are, for the
+    // browser-parity check in harness/ai-eval.mjs. Test inputs only; never used to choose a threshold.
+    const fx = ['everyday', 'offtopic'].flatMap((f) => JSON.parse(fs.readFileSync(path.join(ROOT, `eval/ai/${f}.json`), 'utf8')).fixtures);
+    const fxIds = []; const fxVec = []; const fxMs = [];
+    for (const x of fx) { const r = await page.evaluate((s) => window.__navTest.embedPassage(s), pageText(x.title || '', { title: '', text: x.text })); fxIds.push(x.id); fxVec.push(Buffer.from(Float32Array.from(r.vec).buffer).toString('base64')); fxMs.push(r.ms); }
+    fs.writeFileSync(path.join(ROOT, 'eval/ai/fixture-vectors-browser.json'), JSON.stringify({ model: meta.model, revision: meta.revision, note: `The app's embedding worker in Chrome ${result.chrome}, one text per call (scripts/browser-test.mjs).`, timing: { per_text_ms_median: Math.round(fxMs.sort((a, b) => a - b)[fxMs.length >> 1]), texts: fxMs.length }, ids: fxIds, vectors: fxVec }) + '\n');
+    log('fixtures', fxIds.length, 'median ms', Math.round(fxMs[fxMs.length >> 1]));
     ms.sort((a, b) => a - b);
     // one full search per demo query through the real page code
     const demo = {};

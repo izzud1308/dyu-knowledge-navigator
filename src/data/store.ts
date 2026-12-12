@@ -87,7 +87,7 @@ export function syncApproved() {
   void embedApproved();
 }
 const toB64 = (v: Float32Array) => { let s = ''; const u = new Uint8Array(v.buffer, v.byteOffset, v.byteLength); for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); };
-const fromB64 = (b: string) => { const s = atob(b); const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return new Float32Array(u.buffer); };
+export const fromB64 = (b: string) => { const s = atob(b); const u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return new Float32Array(u.buffer); };
 // Vectors kept with approved submissions (same model revision only) join the passage vectors as soon as both exist.
 function mergeStoredVectors() {
   const st = useData.getState();

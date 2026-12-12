@@ -1,0 +1,53 @@
+{
+ "about": "Evaluation fixtures for the AI enhancements (D-78): short off-topic texts written by the author on 2026-12-12 to measure whether concept and related-resource suggestions stay quiet when a document is unrelated to the demo material. They are test inputs only; they are not resources and never appear in the app.",
+ "fixtures": [
+  {
+   "id": "F01",
+   "lang": "zh",
+   "title": "宿舍申請流程",
+   "text": "新生入學前需在系統填寫住宿申請，抽籤結果公布後繳交保證金。入住當天攜帶學生證到宿舍服務台登記，領取鑰匙與網路帳號。"
+  },
+  {
+   "id": "F02",
+   "lang": "zh",
+   "title": "紅燒牛肉麵的做法",
+   "text": "牛腱切塊後先汆燙去血水，再用蔥薑蒜、豆瓣醬炒香，加入醬油與水燉煮一個半小時，最後放入麵條與青菜。"
+  },
+  {
+   "id": "F03",
+   "lang": "zh",
+   "title": "籃球戰術：擋拆與快攻",
+   "text": "擋拆時持球者利用隊友的掩護擺脫防守者，再選擇切入或傳球；搶到籃板後迅速推進形成快攻，可以在對手回防前得分。"
+  },
+  {
+   "id": "F04",
+   "lang": "zh",
+   "title": "日月潭兩天一夜行程",
+   "text": "第一天搭客運到水社碼頭，騎自行車環湖並搭船到伊達邵；第二天清晨看日出，下午參觀文武廟後返程。"
+  },
+  {
+   "id": "F05",
+   "lang": "zh",
+   "title": "病人入院評估",
+   "text": "護理師在病人入院時測量體溫、脈搏、呼吸與血壓，詢問過敏史與用藥紀錄，並評估跌倒與壓傷的風險。"
+  },
+  {
+   "id": "F06",
+   "lang": "en",
+   "title": "Photosynthesis",
+   "text": "Plants convert light energy into chemical energy in their chloroplasts. Carbon dioxide and water are turned into glucose, and oxygen is released."
+  },
+  {
+   "id": "F07",
+   "lang": "en",
+   "title": "The French Revolution",
+   "text": "The French Revolution began in 1789 with the storming of the Bastille and led to the end of the monarchy and the rise of new political ideas."
+  },
+  {
+   "id": "F08",
+   "lang": "zh",
+   "title": "日文五十音",
+   "text": "平假名與片假名各有四十六個基本字母，先背あ行到な行，再搭配單字練習發音，可以記得比較快。"
+  }
+ ]
+}

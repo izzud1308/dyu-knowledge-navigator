@@ -1,0 +1,1943 @@
+{
+ "date": "2026-12-12",
+ "model": "Xenova/multilingual-e5-small",
+ "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+ "passages": 227,
+ "concepts": 39,
+ "splits": {
+  "devDocs": [
+   "R01",
+   "R03",
+   "R07",
+   "R09",
+   "R13",
+   "R15",
+   "R17",
+   "R19",
+   "R21",
+   "R23",
+   "R25",
+   "R27",
+   "R29",
+   "R31",
+   "R33",
+   "R37",
+   "R35"
+  ],
+  "testDocs": [
+   "R02",
+   "R04",
+   "R06",
+   "R10",
+   "R12",
+   "R14",
+   "R16",
+   "R18",
+   "R20",
+   "R22",
+   "R24",
+   "R26",
+   "R28",
+   "R30",
+   "R32",
+   "R34",
+   "R36",
+   "R38"
+  ]
+ },
+ "concept": {
+  "calibration": {
+   "rule": "zero suggestions on dev off-topic fixtures F01–F04, then best micro-F1 on dev resources; ties → higher floor, smaller margin",
+   "devOffTopicMaxScore": 0.832,
+   "chosen": {
+    "floor": 0.87,
+    "margin": 0.05,
+    "k": 3
+   },
+   "dev": {
+    "docs": 17,
+    "shown": 42,
+    "correct": 32,
+    "precision": 0.762,
+    "recall": 0.571,
+    "f1": 0.653,
+    "empty": 2
+   }
+  },
+  "testRanking": {
+   "ml": {
+    "docs": 18,
+    "hit1": 15,
+    "hit3": 18,
+    "p3": 0.574,
+    "mrr": 0.907
+   },
+   "glossary": {
+    "docs": 18,
+    "hit1": 17,
+    "hit3": 18,
+    "p3": 0.63,
+    "mrr": 0.972
+   }
+  },
+  "testShown": {
+   "ml": {
+    "docs": 18,
+    "shown": 34,
+    "correct": 26,
+    "precision": 0.765,
+    "recall": 0.667,
+    "f1": 0.712,
+    "empty": 2
+   },
+   "glossary": {
+    "docs": 18,
+    "shown": 59,
+    "correct": 39,
+    "precision": 0.661,
+    "recall": 1,
+    "f1": 0.796,
+    "empty": 0
+   },
+   "combined": {
+    "docs": 18,
+    "shown": 62,
+    "correct": 39,
+    "precision": 0.629,
+    "recall": 1,
+    "f1": 0.772,
+    "empty": 0
+   }
+  },
+  "perDoc": [
+   {
+    "id": "R02",
+    "gold": [
+     "K-BAND",
+     "K-FERMI"
+    ],
+    "ml": [
+     "K-FERMI",
+     "K-BAND",
+     "K-MOSCAP"
+    ],
+    "mlTop": [
+     "K-FERMI 0.91",
+     "K-BAND 0.902",
+     "K-MOSCAP 0.876"
+    ],
+    "glossary": [
+     "K-BAND",
+     "K-FERMI",
+     "K-DOPING",
+     "K-PN"
+    ]
+   },
+   {
+    "id": "R04",
+    "gold": [
+     "K-VT",
+     "K-BODY"
+    ],
+    "ml": [
+     "K-VT"
+    ],
+    "mlTop": [
+     "K-VT 0.899",
+     "K-BODY 0.867",
+     "K-SUBTH 0.867"
+    ],
+    "glossary": [
+     "K-VT",
+     "K-DOPING",
+     "K-PN",
+     "K-MOSFET",
+     "K-FERMI",
+     "K-MOSCAP",
+     "K-BODY"
+    ]
+   },
+   {
+    "id": "R06",
+    "gold": [
+     "K-DOPING",
+     "K-NTYPE",
+     "K-PTYPE",
+     "K-FERMI"
+    ],
+    "ml": [
+     "K-NTYPE",
+     "K-PTYPE",
+     "K-DOPING"
+    ],
+    "mlTop": [
+     "K-NTYPE 0.916",
+     "K-PTYPE 0.911",
+     "K-DOPING 0.909"
+    ],
+    "glossary": [
+     "K-DOPING",
+     "K-FERMI",
+     "K-PTYPE",
+     "K-NTYPE",
+     "K-BAND"
+    ]
+   },
+   {
+    "id": "R10",
+    "gold": [
+     "K-PVD",
+     "K-VACUUM"
+    ],
+    "ml": [
+     "K-PVD"
+    ],
+    "mlTop": [
+     "K-PVD 0.876",
+     "K-TFDEP 0.864",
+     "K-ETCH 0.862"
+    ],
+    "glossary": [
+     "K-VACUUM",
+     "K-PVD"
+    ]
+   },
+   {
+    "id": "R12",
+    "gold": [
+     "K-VACUUM"
+    ],
+    "ml": [
+     "K-VACUUM"
+    ],
+    "mlTop": [
+     "K-VACUUM 0.902",
+     "K-PVD 0.861",
+     "K-DOPING 0.856"
+    ],
+    "glossary": [
+     "K-VACUUM"
+    ]
+   },
+   {
+    "id": "R14",
+    "gold": [
+     "K-PN",
+     "K-MOSFET"
+    ],
+    "ml": [
+     "K-MOSCAP",
+     "K-VT",
+     "K-MOSFET"
+    ],
+    "mlTop": [
+     "K-MOSCAP 0.902",
+     "K-VT 0.902",
+     "K-MOSFET 0.895"
+    ],
+    "glossary": [
+     "K-MOSFET",
+     "K-PN",
+     "K-SMALLSIG",
+     "K-VT",
+     "K-MOSCAP"
+    ]
+   },
+   {
+    "id": "R16",
+    "gold": [
+     "K-MOSFET",
+     "K-SMALLSIG"
+    ],
+    "ml": [],
+    "mlTop": [
+     "K-SMALLSIG 0.853",
+     "K-MOSCAP 0.85",
+     "K-SUBTH 0.843"
+    ],
+    "glossary": [
+     "K-SMALLSIG",
+     "K-MOSFET"
+    ]
+   },
+   {
+    "id": "R18",
+    "gold": [
+     "K-FOURIER"
+    ],
+    "ml": [
+     "K-FREQFILT",
+     "K-FOURIER"
+    ],
+    "mlTop": [
+     "K-FREQFILT 0.907",
+     "K-FOURIER 0.886",
+     "K-ENHANCE 0.849"
+    ],
+    "glossary": [
+     "K-FOURIER",
+     "K-FREQFILT"
+    ]
+   },
+   {
+    "id": "R20",
+    "gold": [
+     "K-LITHO",
+     "K-ETCH",
+     "K-TFDEP"
+    ],
+    "ml": [
+     "K-TFDEP",
+     "K-LITHO",
+     "K-ETCH"
+    ],
+    "mlTop": [
+     "K-TFDEP 0.898",
+     "K-LITHO 0.898",
+     "K-ETCH 0.889"
+    ],
+    "glossary": [
+     "K-ETCH",
+     "K-LITHO",
+     "K-TFDEP"
+    ]
+   },
+   {
+    "id": "R22",
+    "gold": [
+     "K-VT",
+     "K-MOSCAP"
+    ],
+    "ml": [
+     "K-VT",
+     "K-BODY",
+     "K-MOSFET"
+    ],
+    "mlTop": [
+     "K-VT 0.917",
+     "K-BODY 0.883",
+     "K-MOSFET 0.872"
+    ],
+    "glossary": [
+     "K-MOSCAP",
+     "K-VT",
+     "K-DOPING",
+     "K-FERMI",
+     "K-BODY",
+     "K-PTYPE"
+    ]
+   },
+   {
+    "id": "R24",
+    "gold": [
+     "K-JOURNAL",
+     "K-DEBCRED"
+    ],
+    "ml": [
+     "K-ADJ",
+     "K-JOURNAL",
+     "K-DEBCRED"
+    ],
+    "mlTop": [
+     "K-ADJ 0.909",
+     "K-JOURNAL 0.875",
+     "K-DEBCRED 0.872"
+    ],
+    "glossary": [
+     "K-ADJ",
+     "K-JOURNAL",
+     "K-DEBCRED"
+    ]
+   },
+   {
+    "id": "R26",
+    "gold": [
+     "K-ACCEQ",
+     "K-FS",
+     "K-ACCRUAL",
+     "K-ADJ"
+    ],
+    "ml": [
+     "K-ACCRUAL",
+     "K-ADJ",
+     "K-ACCEQ"
+    ],
+    "mlTop": [
+     "K-ACCRUAL 0.931",
+     "K-ADJ 0.928",
+     "K-ACCEQ 0.927"
+    ],
+    "glossary": [
+     "K-FS",
+     "K-ADJ",
+     "K-ACCEQ",
+     "K-ACCRUAL",
+     "K-DEBCRED",
+     "K-JOURNAL"
+    ]
+   },
+   {
+    "id": "R28",
+    "gold": [
+     "K-AIS",
+     "K-JOURNAL"
+    ],
+    "ml": [
+     "K-AIS"
+    ],
+    "mlTop": [
+     "K-AIS 0.941",
+     "K-JOURNAL 0.872",
+     "K-DEBCRED 0.871"
+    ],
+    "glossary": [
+     "K-AIS",
+     "K-JOURNAL"
+    ]
+   },
+   {
+    "id": "R30",
+    "gold": [
+     "K-COLOR"
+    ],
+    "ml": [
+     "K-COLOR"
+    ],
+    "mlTop": [
+     "K-COLOR 0.923",
+     "K-HISTEQ 0.87",
+     "K-ENHANCE 0.865"
+    ],
+    "glossary": [
+     "K-COLOR"
+    ]
+   },
+   {
+    "id": "R32",
+    "gold": [
+     "K-GENAI"
+    ],
+    "ml": [
+     "K-GENAI"
+    ],
+    "mlTop": [
+     "K-GENAI 0.932",
+     "K-COLOR 0.864",
+     "K-UXHEUR 0.864"
+    ],
+    "glossary": [
+     "K-GENAI"
+    ]
+   },
+   {
+    "id": "R34",
+    "gold": [
+     "K-DESCSTAT",
+     "K-HIST"
+    ],
+    "ml": [
+     "K-HIST",
+     "K-DESCSTAT",
+     "K-HISTEQ"
+    ],
+    "mlTop": [
+     "K-HIST 0.905",
+     "K-DESCSTAT 0.904",
+     "K-HISTEQ 0.876"
+    ],
+    "glossary": [
+     "K-HIST",
+     "K-DESCSTAT"
+    ]
+   },
+   {
+    "id": "R36",
+    "gold": [
+     "K-DOPING"
+    ],
+    "ml": [],
+    "mlTop": [
+     "K-DOPING 0.86",
+     "K-NTYPE 0.844",
+     "K-BAND 0.843"
+    ],
+    "glossary": [
+     "K-DOPING"
+    ]
+   },
+   {
+    "id": "R38",
+    "gold": [
+     "K-HISTEQ",
+     "K-HIST",
+     "K-PYDATA",
+     "K-COLOR",
+     "K-ENHANCE"
+    ],
+    "ml": [
+     "K-HISTEQ",
+     "K-COLOR"
+    ],
+    "mlTop": [
+     "K-HISTEQ 0.896",
+     "K-COLOR 0.878",
+     "K-PYDATA 0.863"
+    ],
+    "glossary": [
+     "K-COLOR",
+     "K-PYDATA",
+     "K-HIST",
+     "K-HISTEQ",
+     "K-DESCSTAT",
+     "K-ENHANCE"
+    ]
+   }
+  ],
+  "everyday": [
+   {
+    "id": "W01",
+    "expected": [
+     "K-VT"
+    ],
+    "shown": [
+     "K-VT",
+     "K-SUBTH"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [
+     "K-SUBTH"
+    ],
+    "top": "K-VT 0.885",
+    "glossary": []
+   },
+   {
+    "id": "W02",
+    "expected": [
+     "K-HISTEQ"
+    ],
+    "shown": [
+     "K-HISTEQ",
+     "K-ENHANCE"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-HISTEQ 0.894",
+    "glossary": []
+   },
+   {
+    "id": "W03",
+    "expected": [
+     "K-FREQFILT"
+    ],
+    "shown": [
+     "K-FREQFILT"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-FREQFILT 0.888",
+    "glossary": []
+   },
+   {
+    "id": "W04",
+    "expected": [
+     "K-FOURIER"
+    ],
+    "shown": [
+     "K-FOURIER"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-FOURIER 0.887",
+    "glossary": []
+   },
+   {
+    "id": "W05",
+    "expected": [
+     "K-CVD"
+    ],
+    "shown": [
+     "K-PVD",
+     "K-CVD"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [
+     "K-PVD"
+    ],
+    "top": "K-PVD 0.889",
+    "glossary": []
+   },
+   {
+    "id": "W06",
+    "expected": [
+     "K-VACUUM"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-VACUUM 0.869",
+    "glossary": []
+   },
+   {
+    "id": "W07",
+    "expected": [
+     "K-LITHO"
+    ],
+    "shown": [
+     "K-LITHO",
+     "K-ETCH",
+     "K-DOPING"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [
+     "K-DOPING"
+    ],
+    "top": "K-LITHO 0.883",
+    "glossary": []
+   },
+   {
+    "id": "W08",
+    "expected": [
+     "K-DEBCRED"
+    ],
+    "shown": [
+     "K-DEBCRED",
+     "K-ACCEQ",
+     "K-AIS"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [
+     "K-AIS"
+    ],
+    "top": "K-DEBCRED 0.876",
+    "glossary": []
+   },
+   {
+    "id": "W09",
+    "expected": [
+     "K-ACCRUAL"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-ACCRUAL 0.851",
+    "glossary": []
+   },
+   {
+    "id": "W10",
+    "expected": [
+     "K-FS"
+    ],
+    "shown": [
+     "K-FS",
+     "K-ADJ"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [
+     "K-ADJ"
+    ],
+    "top": "K-FS 0.886",
+    "glossary": []
+   },
+   {
+    "id": "W11",
+    "expected": [
+     "K-DESCSTAT"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-HISTEQ 0.858",
+    "glossary": []
+   },
+   {
+    "id": "W12",
+    "expected": [
+     "K-UXHEUR"
+    ],
+    "shown": [
+     "K-UXHEUR"
+    ],
+    "hit": true,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-UXHEUR 0.9",
+    "glossary": []
+   },
+   {
+    "id": "W13",
+    "expected": [
+     "K-GENAI"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-GENAI 0.843",
+    "glossary": []
+   },
+   {
+    "id": "W14",
+    "expected": [
+     "K-PN"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-PTYPE 0.84",
+    "glossary": []
+   },
+   {
+    "id": "W15",
+    "expected": [
+     "K-PYDATA"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-PYDATA 0.82",
+    "glossary": []
+   },
+   {
+    "id": "W16",
+    "expected": [
+     "K-COLOR"
+    ],
+    "shown": [],
+    "hit": false,
+    "hit3": true,
+    "wrong": [],
+    "top": "K-COLOR 0.845",
+    "glossary": []
+   }
+  ],
+  "twoTopicPages": [
+   {
+    "id": "W01+W02",
+    "expected": [
+     "K-VT",
+     "K-HISTEQ"
+    ],
+    "segments": 2,
+    "wholePage": [
+     "K-SUBTH",
+     "K-VT",
+     "K-HISTEQ"
+    ],
+    "wholeHits": 2,
+    "wholeWrong": [
+     "K-SUBTH"
+    ],
+    "segmented": [
+     "K-HISTEQ",
+     "K-VT",
+     "K-SUBTH"
+    ],
+    "segHits": 2,
+    "segWrong": [
+     "K-SUBTH"
+    ]
+   },
+   {
+    "id": "W03+W04",
+    "expected": [
+     "K-FREQFILT",
+     "K-FOURIER"
+    ],
+    "segments": 2,
+    "wholePage": [
+     "K-FREQFILT",
+     "K-FOURIER"
+    ],
+    "wholeHits": 2,
+    "wholeWrong": [],
+    "segmented": [
+     "K-FREQFILT",
+     "K-FOURIER"
+    ],
+    "segHits": 2,
+    "segWrong": []
+   },
+   {
+    "id": "W05+W06",
+    "expected": [
+     "K-CVD",
+     "K-VACUUM"
+    ],
+    "segments": 2,
+    "wholePage": [
+     "K-PVD",
+     "K-CVD",
+     "K-VACUUM"
+    ],
+    "wholeHits": 2,
+    "wholeWrong": [],
+    "segmented": [
+     "K-PVD",
+     "K-CVD"
+    ],
+    "segHits": 1,
+    "segWrong": []
+   },
+   {
+    "id": "W07+W08",
+    "expected": [
+     "K-LITHO",
+     "K-DEBCRED"
+    ],
+    "segments": 2,
+    "wholePage": [
+     "K-LITHO",
+     "K-DOPING",
+     "K-ETCH"
+    ],
+    "wholeHits": 1,
+    "wholeWrong": [
+     "K-DOPING"
+    ],
+    "segmented": [
+     "K-LITHO",
+     "K-ETCH",
+     "K-DEBCRED"
+    ],
+    "segHits": 2,
+    "segWrong": []
+   },
+   {
+    "id": "W09+W10",
+    "expected": [
+     "K-ACCRUAL",
+     "K-FS"
+    ],
+    "segments": 2,
+    "wholePage": [],
+    "wholeHits": 0,
+    "wholeWrong": [],
+    "segmented": [
+     "K-FS",
+     "K-ADJ"
+    ],
+    "segHits": 1,
+    "segWrong": []
+   },
+   {
+    "id": "W11+W12",
+    "expected": [
+     "K-DESCSTAT",
+     "K-UXHEUR"
+    ],
+    "segments": 2,
+    "wholePage": [
+     "K-UXHEUR"
+    ],
+    "wholeHits": 1,
+    "wholeWrong": [],
+    "segmented": [
+     "K-UXHEUR"
+    ],
+    "segHits": 1,
+    "segWrong": []
+   },
+   {
+    "id": "W13+W14",
+    "expected": [
+     "K-GENAI",
+     "K-PN"
+    ],
+    "segments": 2,
+    "wholePage": [],
+    "wholeHits": 0,
+    "wholeWrong": [],
+    "segmented": [],
+    "segHits": 0,
+    "segWrong": []
+   },
+   {
+    "id": "W15+W16",
+    "expected": [
+     "K-PYDATA",
+     "K-COLOR"
+    ],
+    "segments": 2,
+    "wholePage": [
+     "K-COLOR",
+     "K-HISTEQ",
+     "K-FS"
+    ],
+    "wholeHits": 1,
+    "wholeWrong": [
+     "K-HISTEQ",
+     "K-FS"
+    ],
+    "segmented": [],
+    "segHits": 0,
+    "segWrong": []
+   }
+  ],
+  "offtopicTest": [
+   {
+    "id": "F05",
+    "shown": [],
+    "top": "K-VACUUM 0.852",
+    "glossary": []
+   },
+   {
+    "id": "F06",
+    "shown": [],
+    "top": "K-CVD 0.817",
+    "glossary": []
+   },
+   {
+    "id": "F07",
+    "shown": [],
+    "top": "K-ACCRUAL 0.764",
+    "glossary": []
+   },
+   {
+    "id": "F08",
+    "shown": [],
+    "top": "K-GENAI 0.836",
+    "glossary": []
+   }
+  ],
+  "offtopicDev": [
+   {
+    "id": "F01",
+    "top": "K-JOURNAL 0.832"
+   },
+   {
+    "id": "F02",
+    "top": "K-ETCH 0.805"
+   },
+   {
+    "id": "F03",
+    "top": "K-PVD 0.824"
+   },
+   {
+    "id": "F04",
+    "top": "K-LITHO 0.795"
+   }
+  ]
+ },
+ "course": {
+  "persona": "P-LIN",
+  "calibration": {
+   "rule": "smallest 0.005 step above the best dev off-topic (F01–F04) neighbour score",
+   "devOffTopicMaxScore": 0.874,
+   "chosen": {
+    "floor": 0.875,
+    "k": 3
+   }
+  },
+  "test": {
+   "docs": 16,
+   "mlHit1": 2,
+   "mlHit3": 7,
+   "glHit1": 11,
+   "glHit3": 16,
+   "mlCollege1": 13,
+   "glCollege1": 15,
+   "mlNone": 1,
+   "glNone": 0
+  },
+  "testEligible": {
+   "docs": 8,
+   "mlHit1": 2,
+   "mlHit3": 7,
+   "glHit1": 6,
+   "glHit3": 8,
+   "mlCollege1": 6,
+   "glCollege1": 7,
+   "mlNone": 1,
+   "glNone": 0
+  },
+  "all": {
+   "docs": 31,
+   "mlHit1": 4,
+   "mlHit3": 15,
+   "glHit1": 20,
+   "glHit3": 29,
+   "mlCollege1": 27,
+   "glCollege1": 30,
+   "mlNone": 1,
+   "glNone": 0
+  },
+  "allEligible": {
+   "docs": 17,
+   "mlHit1": 4,
+   "mlHit3": 15,
+   "glHit1": 13,
+   "glHit3": 17,
+   "mlCollege1": 14,
+   "glCollege1": 16,
+   "mlNone": 1,
+   "glNone": 0
+  },
+  "offtopicTest": [
+   {
+    "id": "F05",
+    "neighbours": [],
+    "best": 0.874
+   },
+   {
+    "id": "F06",
+    "neighbours": [],
+    "best": 0.83
+   },
+   {
+    "id": "F07",
+    "neighbours": [],
+    "best": 0.753
+   },
+   {
+    "id": "F08",
+    "neighbours": [],
+    "best": 0.874
+   }
+  ],
+  "everyday": [
+   {
+    "id": "W01",
+    "neighbours": [
+     "R01 0.892",
+     "R02 0.881"
+    ]
+   },
+   {
+    "id": "W02",
+    "neighbours": [
+     "R37 0.913",
+     "R30 0.894",
+     "R20 0.893"
+    ]
+   },
+   {
+    "id": "W03",
+    "neighbours": [
+     "R37 0.902",
+     "R32 0.9",
+     "R19 0.889"
+    ]
+   },
+   {
+    "id": "W04",
+    "neighbours": [
+     "R18 0.879"
+    ]
+   },
+   {
+    "id": "W05",
+    "neighbours": [
+     "R09 0.896",
+     "R06 0.892",
+     "R07 0.891"
+    ]
+   },
+   {
+    "id": "W06",
+    "neighbours": [
+     "R12 0.913",
+     "R10 0.9"
+    ]
+   },
+   {
+    "id": "W07",
+    "neighbours": [
+     "R20 0.905",
+     "R10 0.891",
+     "R01 0.885"
+    ]
+   },
+   {
+    "id": "W08",
+    "neighbours": [
+     "R23 0.909",
+     "R28 0.898",
+     "R29 0.889"
+    ]
+   },
+   {
+    "id": "W09",
+    "neighbours": [
+     "R24 0.899"
+    ]
+   },
+   {
+    "id": "W10",
+    "neighbours": [
+     "R23 0.899",
+     "R25 0.894",
+     "R24 0.889"
+    ]
+   },
+   {
+    "id": "W11",
+    "neighbours": [
+     "R34 0.886",
+     "R24 0.883",
+     "R29 0.879"
+    ]
+   },
+   {
+    "id": "W12",
+    "neighbours": [
+     "R33 0.901",
+     "R32 0.886",
+     "R12 0.884"
+    ]
+   },
+   {
+    "id": "W13",
+    "neighbours": []
+   },
+   {
+    "id": "W14",
+    "neighbours": []
+   },
+   {
+    "id": "W15",
+    "neighbours": []
+   },
+   {
+    "id": "W16",
+    "neighbours": [
+     "R30 0.906"
+    ]
+   }
+  ],
+  "perDoc": [
+   {
+    "id": "R01",
+    "split": "dev",
+    "course": "SEMI-DEVPHY",
+    "eligible": true,
+    "neighbours": [
+     "R03 0.919",
+     "R13 0.912",
+     "R02 0.91"
+    ],
+    "ml": [
+     "EE-ELEC2",
+     "EE-ELAB",
+     "SEMI-DEVPHY"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-SSE",
+     "EE-SEMIPHYS"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R02",
+    "split": "test",
+    "course": "SEMI-DEVPHY",
+    "eligible": true,
+    "neighbours": [
+     "R06 0.928",
+     "R01 0.92",
+     "R07 0.905"
+    ],
+    "ml": [
+     "EE-SEMIPHYS",
+     "SEMI-DEVPHY",
+     "EE-SSE"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-SSE",
+     "EE-SEMIPHYS"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R03",
+    "split": "dev",
+    "course": "EE-ELEC2",
+    "eligible": true,
+    "neighbours": [
+     "R01 0.931",
+     "R13 0.92",
+     "R22 0.911"
+    ],
+    "ml": [
+     "SEMI-DEVPHY",
+     "EE-ELAB"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-ELEC2",
+     "EE-SEMIPHYS"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R04",
+    "split": "test",
+    "course": "EE-ELEC2",
+    "eligible": true,
+    "neighbours": [
+     "R22 0.922",
+     "R03 0.902",
+     "R01 0.9"
+    ],
+    "ml": [
+     "SEMI-DEVPHY",
+     "EE-ELEC2"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-SSE",
+     "EE-ELEC2"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R06",
+    "split": "test",
+    "course": "EE-SEMIPHYS",
+    "eligible": false,
+    "neighbours": [
+     "R02 0.916",
+     "R07 0.91",
+     "R01 0.904"
+    ],
+    "ml": [
+     "SEMI-DEVPHY",
+     "EE-SSE"
+    ],
+    "glossary": [
+     "EE-SEMIPHYS",
+     "SEMI-DEVPHY",
+     "EE-SSE"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R07",
+    "split": "dev",
+    "course": "EE-SSE",
+    "eligible": false,
+    "neighbours": [
+     "R06 0.932",
+     "R02 0.916",
+     "R01 0.902"
+    ],
+    "ml": [
+     "SEMI-DEVPHY",
+     "EE-SEMIPHYS"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-SEMIPHYS",
+     "EE-SSE"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R09",
+    "split": "dev",
+    "course": "SEMI-TFE",
+    "eligible": true,
+    "neighbours": [
+     "R20 0.906",
+     "R10 0.901",
+     "R02 0.885"
+    ],
+    "ml": [
+     "EE-SEMIPROC",
+     "SEMI-TFE",
+     "SEMI-DEVPHY"
+    ],
+    "glossary": [
+     "SEMI-TFE",
+     "SEMI-VAC",
+     "SEMI-EQUIP"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R10",
+    "split": "test",
+    "course": "SEMI-TFE",
+    "eligible": true,
+    "neighbours": [
+     "R09 0.91",
+     "R20 0.898",
+     "R12 0.89"
+    ],
+    "ml": [
+     "SEMI-TFE",
+     "EE-SEMIPROC",
+     "SEMI-VAC"
+    ],
+    "glossary": [
+     "SEMI-TFE",
+     "SEMI-VAC",
+     "SEMI-EQUIP"
+    ],
+    "mlHit1": true,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R12",
+    "split": "test",
+    "course": "SEMI-VAC",
+    "eligible": false,
+    "neighbours": [
+     "R09 0.906",
+     "R13 0.894",
+     "R10 0.887"
+    ],
+    "ml": [
+     "SEMI-TFE",
+     "EE-ELAB"
+    ],
+    "glossary": [
+     "SEMI-TFE",
+     "SEMI-VAC",
+     "SEMI-EQUIP"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R13",
+    "split": "dev",
+    "course": "EE-ELAB",
+    "eligible": false,
+    "neighbours": [
+     "R15 0.918",
+     "R03 0.915",
+     "R01 0.912"
+    ],
+    "ml": [
+     "EE-ELEC2",
+     "SEMI-DEVPHY"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-ELEC2",
+     "EE-ELAB"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R14",
+    "split": "test",
+    "course": "EE-ELEC1",
+    "eligible": false,
+    "neighbours": [
+     "R15 0.914",
+     "R01 0.904",
+     "R13 0.904"
+    ],
+    "ml": [
+     "EE-ELEC2",
+     "SEMI-DEVPHY",
+     "EE-ELAB"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-ELEC2",
+     "EE-ELEC1"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R15",
+    "split": "dev",
+    "course": "EE-ELEC2",
+    "eligible": true,
+    "neighbours": [
+     "R13 0.918",
+     "R03 0.914",
+     "R01 0.898"
+    ],
+    "ml": [
+     "EE-ELAB",
+     "EE-ELEC2",
+     "SEMI-DEVPHY"
+    ],
+    "glossary": [
+     "EE-ELEC2",
+     "SEMI-DEVPHY",
+     "SEMI-ELEC"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R18",
+    "split": "test",
+    "course": "SEMI-EMATH",
+    "eligible": true,
+    "neighbours": [
+     "R19 0.914",
+     "R37 0.885"
+    ],
+    "ml": [
+     "SEMI-EMATH",
+     "MDC-DIP"
+    ],
+    "glossary": [
+     "SEMI-EMATH",
+     "MDC-DIP"
+    ],
+    "mlHit1": true,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R19",
+    "split": "dev",
+    "course": "SEMI-EMATH",
+    "eligible": true,
+    "neighbours": [
+     "R18 0.925",
+     "R15 0.886",
+     "R37 0.882"
+    ],
+    "ml": [
+     "SEMI-EMATH",
+     "EE-ELEC2",
+     "MDC-DIP"
+    ],
+    "glossary": [
+     "SEMI-EMATH"
+    ],
+    "mlHit1": true,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R20",
+    "split": "test",
+    "course": "EE-SEMIPROC",
+    "eligible": false,
+    "neighbours": [
+     "R09 0.902",
+     "R01 0.893",
+     "R02 0.887"
+    ],
+    "ml": [
+     "SEMI-DEVPHY",
+     "SEMI-TFE"
+    ],
+    "glossary": [
+     "SEMI-PROC",
+     "EE-SEMIPROC",
+     "SEMI-TFE"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R22",
+    "split": "test",
+    "course": "SEMI-DEVPHY",
+    "eligible": true,
+    "neighbours": [
+     "R04 0.923",
+     "R01 0.912",
+     "R03 0.899"
+    ],
+    "ml": [
+     "EE-ELEC2",
+     "SEMI-DEVPHY"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-SEMIPHYS",
+     "EE-SSE"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R23",
+    "split": "dev",
+    "course": "AIM-ACC1",
+    "eligible": true,
+    "neighbours": [
+     "R25 0.899",
+     "R24 0.895",
+     "R29 0.895"
+    ],
+    "ml": [
+     "AIM-ACC2",
+     "AIM-ACC1",
+     "AIM-AIPY"
+    ],
+    "glossary": [
+     "AIM-ACC1",
+     "AIM-ACC2",
+     "AIM-IACC1"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R24",
+    "split": "test",
+    "course": "AIM-ACC1",
+    "eligible": true,
+    "neighbours": [
+     "R25 0.911",
+     "R23 0.9",
+     "R29 0.883"
+    ],
+    "ml": [
+     "AIM-ACC2",
+     "AIM-ACC1",
+     "AIM-AIPY"
+    ],
+    "glossary": [
+     "AIM-ACC1",
+     "AIM-ACC2",
+     "AIM-AIS"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R25",
+    "split": "dev",
+    "course": "AIM-ACC2",
+    "eligible": false,
+    "neighbours": [
+     "R23 0.915",
+     "R24 0.911"
+    ],
+    "ml": [
+     "AIM-ACC1"
+    ],
+    "glossary": [
+     "AIM-ACC2",
+     "AIM-IACC1"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R26",
+    "split": "test",
+    "course": "AIM-ACC1",
+    "eligible": true,
+    "neighbours": [],
+    "ml": [],
+    "glossary": [
+     "AIM-ACC1",
+     "AIM-ACC2",
+     "AIM-IACC1"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": false,
+    "glCollege": true
+   },
+   {
+    "id": "R28",
+    "split": "test",
+    "course": "AIM-AIS",
+    "eligible": false,
+    "neighbours": [
+     "R23 0.896",
+     "R29 0.895",
+     "R25 0.876"
+    ],
+    "ml": [
+     "AIM-ACC1",
+     "AIM-AIPY",
+     "AIM-ACC2"
+    ],
+    "glossary": [
+     "AIM-AIS",
+     "AIM-ACC1"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R29",
+    "split": "dev",
+    "course": "AIM-AIPY",
+    "eligible": false,
+    "neighbours": [
+     "R23 0.898",
+     "R28 0.892",
+     "R34 0.886"
+    ],
+    "ml": [
+     "AIM-ACC1",
+     "AIM-AIS",
+     "AIM-STAT1"
+    ],
+    "glossary": [
+     "AIM-ACC1",
+     "AIM-STAT1",
+     "AIM-AIS"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": false,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R30",
+    "split": "test",
+    "course": "MDC-COLOR",
+    "eligible": false,
+    "neighbours": [
+     "R37 0.895"
+    ],
+    "ml": [
+     "MDC-DIP"
+    ],
+    "glossary": [
+     "MDC-COLOR",
+     "MDC-DIP"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R31",
+    "split": "dev",
+    "course": "MDC-DIP",
+    "eligible": true,
+    "neighbours": [
+     "R37 0.942",
+     "R18 0.91",
+     "R19 0.887"
+    ],
+    "ml": [
+     "SEMI-EMATH",
+     "MDC-DIP"
+    ],
+    "glossary": [
+     "MDC-DIP",
+     "SEMI-EMATH",
+     "AIM-STAT1"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": false,
+    "glCollege": true
+   },
+   {
+    "id": "R32",
+    "split": "test",
+    "course": "AIID-GENAI",
+    "eligible": false,
+    "neighbours": [
+     "R09 0.881",
+     "R15 0.881",
+     "R29 0.879"
+    ],
+    "ml": [
+     "SEMI-TFE",
+     "EE-ELEC2",
+     "AIM-AIPY"
+    ],
+    "glossary": [
+     "AIID-GENAI"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": false,
+    "glCollege": true
+   },
+   {
+    "id": "R33",
+    "split": "dev",
+    "course": "AIID-UIUX",
+    "eligible": false,
+    "neighbours": [
+     "R32 0.884"
+    ],
+    "ml": [
+     "AIID-GENAI"
+    ],
+    "glossary": [
+     "AIID-UIUX"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R34",
+    "split": "test",
+    "course": "AIM-STAT1",
+    "eligible": false,
+    "neighbours": [
+     "R29 0.891",
+     "R37 0.88"
+    ],
+    "ml": [
+     "AIM-AIPY",
+     "MDC-DIP"
+    ],
+    "glossary": [
+     "AIM-STAT1",
+     "MDC-DIP"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R37",
+    "split": "dev",
+    "course": "MDC-DIP",
+    "eligible": true,
+    "neighbours": [
+     "R31 0.931",
+     "R30 0.888",
+     "R18 0.884"
+    ],
+    "ml": [
+     "MDC-DIP",
+     "MDC-COLOR",
+     "SEMI-EMATH"
+    ],
+    "glossary": [
+     "MDC-DIP",
+     "SEMI-EMATH",
+     "AIM-STAT1"
+    ],
+    "mlHit1": true,
+    "mlHit3": true,
+    "glHit1": true,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R35",
+    "split": "dev",
+    "course": "EE-ELEC2",
+    "eligible": true,
+    "neighbours": [
+     "R01 0.936",
+     "R03 0.933",
+     "R13 0.913"
+    ],
+    "ml": [
+     "SEMI-DEVPHY",
+     "EE-ELEC2",
+     "EE-ELAB"
+    ],
+    "glossary": [
+     "SEMI-DEVPHY",
+     "EE-SSE",
+     "EE-ELEC2"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": true,
+    "glCollege": true
+   },
+   {
+    "id": "R38",
+    "split": "test",
+    "course": "AIM-AIPY",
+    "eligible": true,
+    "neighbours": [
+     "R37 0.92",
+     "R31 0.916",
+     "R29 0.88"
+    ],
+    "ml": [
+     "MDC-DIP",
+     "AIM-AIPY"
+    ],
+    "glossary": [
+     "MDC-DIP",
+     "AIM-STAT1",
+     "AIM-AIPY"
+    ],
+    "mlHit1": false,
+    "mlHit3": true,
+    "glHit1": false,
+    "glHit3": true,
+    "mlCollege": false,
+    "glCollege": false
+   },
+   {
+    "id": "SUB-SEED-01",
+    "split": "dev",
+    "course": "EE-ELEC1",
+    "eligible": false,
+    "neighbours": [
+     "R15 0.926",
+     "R03 0.903",
+     "R13 0.903"
+    ],
+    "ml": [
+     "EE-ELEC2",
+     "EE-ELAB"
+    ],
+    "glossary": [
+     "EE-ELEC2",
+     "SEMI-ELEC"
+    ],
+    "mlHit1": false,
+    "mlHit3": false,
+    "glHit1": false,
+    "glHit3": false,
+    "mlCollege": true,
+    "glCollege": true
+   }
+  ]
+ },
+ "leaks": 0,
+ "viewer": {
+  "docs": 33,
+  "p3SharedConcept": 0.677,
+  "randomP3": 0.134,
+  "top3NotInCuratedList": 32,
+  "ofThoseOtherCollege": 7,
+  "slots": 99
+ },
+ "browserParity": {
+  "source": "The app's embedding worker in Chrome 158.0.8127.107, one text per call (scripts/browser-test.mjs).",
+  "fixtures": 24,
+  "sameSuggestions": 24,
+  "sameNeighbours": 22,
+  "differ": [],
+  "maxTopScoreDiff": 0.003,
+  "minCosineNodeBrowser": 0.9984,
+  "browserEmbedMsMedian": 60
+ },
+ "runtime": {
+  "node": "v22.23.5",
+  "rankingPerDocMs": 1.12,
+  "fixtureEmbedding": {
+   "load_ms": 1215,
+   "per_text_ms_median": 11,
+   "texts": 32
+  },
+  "conceptVectorsBytes": 81409
+ }
+}

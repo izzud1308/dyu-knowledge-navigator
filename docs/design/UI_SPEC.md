@@ -579,7 +579,7 @@ The detail column has:
 | --- | --- | --- | --- | --- |
 | 1 | 上傳 Upload | Drop zone (PDF, MD, TXT; ≤ 10 MB) + 「使用範例檔案」 (R38, 3-page PDF) | 擷取內容 | File type and size; scanned PDFs show the error banner |
 | 2 | 擷取內容 Extract | Pages with extracted text; character count; formula count for Markdown and text only (`$…$`). PDFs show `extract.mathWarning` when math-like fragments appear, because typeset math does not survive extraction (DEMO_STRATEGY.md §7.6) | 下一步 | No text → cannot continue |
-| 3 | AI 建議 Suggestions | Concept chips (pencil to ink), course radios (AI suggestion in pencil), type and language (pencil fields), extracted-text preview on the side | 確認並繼續 | At least one concept and a course confirmed |
+| 3 | 建議標籤 Suggested tags | Concept chips (pencil to ink), course radios (suggested by shared concepts, in pencil), type and language (pencil fields), extracted-text preview on the side | 確認並繼續 | At least one concept and a course confirmed |
 | 4 | 確認資訊 Confirm details | Title (suggested from the first heading, pencil until edited or accepted), semester (select, no AI), description (optional) | 下一步 | Title and semester required |
 | 5 | 授權與分享 License and sharing | Four license cards, **none preselected**; display name; three attestations; withdrawal note; summary on the side | 下一步：檢查並送出 | A license chosen and all attestations ticked; the disabled reason is shown next to the button |
 | 6 | 檢查並送出 Check and submit | Duplicate panel (most similar passages with similarity bars; ≥ 0.92 flagged as a possible duplicate), integrity flags (exam keywords), full summary | 送出審核 | None (flags inform the reviewer) |
@@ -587,7 +587,13 @@ The detail column has:
 
 The chips state their reason:
 - **Dictionary matches** show the evidence: 「依別名比對・出現 3 次」.
-- **Embedding matches** show the similarity, computed in the build.
+- **Embedding matches** (D-78, built): only when the semantic model is ready. The pages are split into paragraph-sized
+  segments, embedded in the worker, and compared with the concept vectors; up to three concepts at or above the
+  calibrated floor are added as pencil chips with 「依語意：第 p 頁相似度 s」 (jade text, set apart from the pencil-coloured
+  dictionary evidence). A status line under the chips says what is happening: comparing, the model's note that
+  suggestions by meaning can be wrong, none close enough, loading, failed, or (model off) an offer
+  「啟用語意搜尋（約 135 MB）」 that uses the same consent as elsewhere. Chips wrap below 560 px. Review shows
+  「詞表：…」 and 「依語意：…」 on separate lines.
 - **Type** shows 「AI 建議・示意」 on the artboard; the build shows its classifier's basis. **Language** shows its basis: 「依字元比例判斷：中文字 61%」 for R38 (code blocks excluded).
 - **Course suggestions** show shared concepts: 「共同概念 4 個」.
 

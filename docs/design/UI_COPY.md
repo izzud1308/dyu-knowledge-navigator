@@ -410,7 +410,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | extract.mathWarning | 這份 PDF 裡的數學式可能無法正確擷取。筆記裡公式很多的話，建議改傳 Markdown 或文字檔，並用 $…$ 標示公式。 | Formulas in this PDF may not extract correctly. If your note has many formulas, upload Markdown or text instead, with formulas marked as $…$. |
 | extract.pageNote | 第 {i} 頁，共 {p} 頁。這段文字會被切成段落並建立索引。 | Page {i} of {p}. This text will be split into passages and indexed. |
 | suggest.title | 確認這份筆記的主題 | Confirm what this note covers |
-| suggest.privacy | 建議在瀏覽器內以概念詞表比對產生；相似內容檢查在語意模型就緒時使用模型。檔案不會傳到外部服務。 | Suggestions come from matching the concept glossary in your browser; the similarity check uses the semantic model when it is ready. Your file is not sent to any outside service. |
+| suggest.privacy | 建議都在你的瀏覽器內產生：概念詞表比對，以及語意模型就緒時的語意比對與相似內容檢查。檔案不會傳到外部服務。 | Suggestions are made in your browser: glossary matching and, when the semantic model is ready, matching by meaning and the similarity check. Your file is not sent to any outside service. |
 | suggest.licenseLater | 授權、可見範圍與原創聲明在第 5 步由你決定。 | You decide the license, visibility and originality statement in step 5. |
 | suggest.concepts | 概念 | Concepts |
 | suggest.alias | 依別名比對 | Matched by alias |
@@ -625,7 +625,7 @@ Seeded collections (P-CHEN, demo reset):
 | 關鍵字搜尋、概念擴充與融合排序 / Keyword search, concept expansion and rank fusion | Real | BM25 加上中英概念詞表，結果以融合排序合併 / BM25 plus the bilingual concept glossary, merged by rank fusion |
 | 「理解為」與「為何符合」 / "Understood as" and "Why it matched" | Real | 依規則與計算結果顯示，不是 AI 生成的文字 / Shown from rules and scores, not AI-generated text |
 | 來源摘錄 / Source excerpts | Real | 只擷取原文句子，並標示來源與頁碼 / Quotes original sentences only, with source and page |
-| 投稿的文字擷取、概念建議與相似內容檢查 / Text extraction, concept suggestions and similarity check for submissions | Real | 在瀏覽器內完成，檔案不會上傳；概念建議來自中英概念詞表，模型就緒時以語意相似度檢查重複 / Done in the browser; files are not uploaded. Suggestions come from the bilingual concept glossary; the duplicate check uses the semantic model when it is ready |
+| 投稿的文字擷取、概念建議與相似內容檢查 / Text extraction, concept suggestions and similarity check for submissions | Real | 在瀏覽器內完成，檔案不會上傳；概念建議來自中英概念詞表，語意模型就緒時也依語意建議概念，並檢查重複 / Done in the browser; files are not uploaded. Suggestions come from the bilingual concept glossary and, when the semantic model is ready, also by meaning; the duplicate check uses the same model |
 | AI 推論的概念關聯 / AI-inferred concept relations | Not enabled | 已設計，但示範資料中沒有；畫面上的概念關聯都由作者整理 / Designed, but not in the demo data; every concept relation shown was curated by the author |
 | 登入、角色與身分 / Sign-in, roles and identity | Simulated | 以虛構身分切換，不連接學校帳號 / Switch between fictional personas; no university accounts |
 | 教學平台串接與教師分享 / LMS connection and instructor sharing | Simulated | 以「模擬串接」標示，沒有連接任何學校系統 / Labeled "simulated connection"; not connected to any DYU system |
@@ -650,7 +650,16 @@ The permission rule (applied before retrieval, in the browser for this demo) is 
 | viewer.touchHint | 左右滑動換頁，雙指縮放 | Swipe to change slides; pinch to zoom |
 | viewer.sheet.title | 資訊與授權 | Info and license |
 | viewer.sheet.more | 上滑查看全部 | Swipe up for more |
-| suggest.leadShort | 以下建議由概念詞表比對產生，請確認或修改。授權在第 5 步由你決定。 | These suggestions come from matching the concept glossary: confirm or change them. You choose the license in step 5. |
+| suggest.leadShort | 以下建議由概念詞表比對產生；語意搜尋啟用時，也會依語意建議。請確認或修改。授權在第 5 步由你決定。 | These suggestions come from the concept glossary and, when semantic search is on, from the semantic model: confirm or change them. You choose the license in step 5. |
+| suggest.meaning | 依語意：第 {p} 頁相似度 {score} | By meaning: page {p}, similarity {score} |
+| suggest.meaning.note | 標示「依語意」的建議來自語意搜尋模型：文中不必出現詞表用語，但可能有誤，請逐一確認。 | Suggestions marked "by meaning" come from the semantic search model: they don't need the glossary's words, but they can be wrong, so check each one. |
+| suggest.meaning.busy | 正在用語意模型比對內容與概念… | Comparing the content with the concepts by meaning… |
+| suggest.meaning.none | 語意模型沒有找到夠接近的概念。 | The semantic model found no concept close enough. |
+| suggest.meaning.loading | 語意模型載入中，完成後會加上依語意的建議。 | The semantic model is loading; suggestions by meaning will be added when it is ready. |
+| suggest.meaning.failed | 語意模型無法載入，只顯示詞表比對的建議。 | The semantic model could not load, so only glossary suggestions are shown. |
+| suggest.meaning.off | 啟用語意搜尋後，也會依內容的意思建議概念（文中不必出現詞表用語）。 | With semantic search on, concepts are also suggested by meaning, even when the glossary's words don't appear. |
+| review.meta.byGlossary | 詞表：{concepts} | Glossary: {concepts} |
+| review.meta.byMeaning | 依語意：{concepts} | By meaning: {concepts} |
 | suggest.accept | 接受{concept} | Accept {concept} |
 | suggest.reject | 移除 | Remove |
 

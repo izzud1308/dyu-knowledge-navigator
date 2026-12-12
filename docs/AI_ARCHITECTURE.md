@@ -80,6 +80,16 @@ Every content file must declare `provenance` and `license`. Ingestion fails if e
 | Resource relationships | "Related resources" = cosine between resource centroids plus the number of shared concepts | AI (embeddings) | — |
 | Concept relationships | Curated edges, plus **AI-inferred** `related_to` proposals from `relate.ts`: concept-description embeddings, keeping pairs with cosine above a threshold that are not already curated | AI | AI-inferred edges stay dashed and labeled until a reviewer promotes them |
 
+**What the competition build actually does (D-73, D-77, D-78).** The table above is the design. In the build:
+concept classification uses (1) alias linking for every resource and contribution, and (2) embedding similarity only
+for contributions, only when the user has turned on semantic search: pages are split into paragraph-sized segments and
+compared with precomputed concept vectors (floor 0.87, margin 0.05, at most 3, calibrated on a dev split; evaluated in
+`eval/results-ai.md`, report in `AI_ENHANCEMENT_REPORT.md`). Shipped resources keep their curated tags. Course suggestion
+uses the shared-concept vote only: the vote by similar resources was measured and rejected (right course first for 2 of
+16 test documents, against 11 of 16). Related resources use shared concepts only; resource similarity was measured and
+deferred. No AI-inferred concept relations exist in the data. Duplicate detection runs as designed, with a flag at
+cosine ≥ 0.97.
+
 **Never AI-decided:**
 - Authorship.
 - Copyright ownership.
@@ -317,7 +327,7 @@ A small **neighborhood graph** on each Concept page, drawn with a fixed-slot HTM
 | BM25 keyword retrieval, concept expansion, fusion | **Real** |
 | Query understanding chips | **Real** (rule-based plus dictionary; the About page says so) |
 | Why-matched explanations | **Real** (computed signals) |
-| Contribution suggestions and duplicate check | **Real** (glossary aliases and shared course concepts; duplicate check by embedding similarity ≥ 0.97 when the model is ready, otherwise a labeled TF-IDF placeholder) |
+| Contribution suggestions and duplicate check | **Real** (glossary aliases and shared course concepts; when the model is ready, also concept suggestions by meaning, labelled 「依語意」 (D-78); duplicate check by embedding similarity ≥ 0.97 when the model is ready, otherwise a labeled TF-IDF placeholder) |
 | AI-inferred concept links | **Designed, not in the demo data** (every edge in `concept_edges.json` is curated; the UI shows the dashed style only when such edges exist) |
 | Source excerpts (extractive) | **Real** |
 | LLM explanations | **Not enabled** in the competition build (D-55); Settings and About say so |

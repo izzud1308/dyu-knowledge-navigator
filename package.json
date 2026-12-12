@@ -13,7 +13,7 @@
     "preview": "vite preview",
     "assets": "node scripts/build-data.mjs && node scripts/copy-runtime.mjs",
     "data:build": "node scripts/build-data.mjs",
-    "data:embed": "node scripts/embed.mjs",
+    "data:embed": "node scripts/embed.mjs && node scripts/embed-concepts.mjs",
     "i18n": "node scripts/i18n-from-copy.mjs",
     "test": "vitest run",
     "eval": "node harness/run.mjs --tag final && node harness/verify.mjs eval/results-final.json",
@@ -22,7 +22,8 @@
     "test:browser": "node scripts/browser-test.mjs",
     "test:e2e": "node scripts/e2e-contribute.mjs",
     "test:routes": "node scripts/route-check.mjs",
-    "eval:heldout": "node harness/heldout.mjs"
+    "eval:heldout": "node harness/heldout.mjs",
+    "eval:ai": "node harness/ai-eval.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "3.8.1",

@@ -5,7 +5,8 @@ import type { Meta, Unit } from '../search/core.mjs';
 
 export type Submission = {
   id: string; status: 'pending' | 'approved' | 'rejected'; meta: Meta; units: Unit[];
-  ai: { concepts: { id: string; count: number }[]; courses: { id: string; shared: number }[]; type: string; lang: string; zhPct: number };
+  // concepts: glossary matches; meaning: suggestions by the semantic model (D-78), present only if the model was on
+  ai: { concepts: { id: string; count: number }[]; courses: { id: string; shared: number }[]; type: string; lang: string; zhPct: number; meaning?: { id: string; score: number; page: number }[] };
   attestations: { original_work: boolean; no_exam_content: boolean; no_personal_data: boolean; agreed_policy_version: string };
   flags: string[]; similar: { chunk: string; rid: string; ref: string; score: number; method: 'semantic' | 'tfidf' }[];
   source: { kind: string; name: string }; createdAt: string; decidedAt?: string; reason?: string; seed?: boolean;

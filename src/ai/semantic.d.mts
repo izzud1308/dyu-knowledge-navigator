@@ -1,0 +1,13 @@
+export type Vec = Float32Array | number[];
+export type Passage = { id: string; unit: string; number: number; vec: Vec };
+export type Related = { rid: string; score: number; pair: { from: Passage; to: Passage; sim: number } };
+export type ConceptScore = { id: string; score: number; at: Passage };
+export function pageText(docTitle: string, page: { title: string; text: string }): string;
+export function segments(text: string, max?: number, min?: number): string[];
+export function documentSegments<P extends { text: string }>(pages: P[], cap?: number): { page: P; text: string }[];
+export function dot(a: Vec, b: Vec): number;
+export function profiles(chunks: { id: string; rid: string; unit: string; number: number }[], pv: Record<string, Vec>): Map<string, Passage[]>;
+export function relatedByMeaning(target: Passage[], prof: Map<string, Passage[]>, opts?: { exclude?: Set<string>; allow?: (rid: string) => boolean; k?: number; floor?: number; symmetric?: boolean }): Related[];
+export function conceptScores(target: Passage[], cv: Record<string, Vec>): ConceptScore[];
+export function suggestConcepts(target: Passage[], cv: Record<string, Vec>, opts?: { k?: number; floor?: number; margin?: number }): ConceptScore[];
+export function coursesFromRelated(related: Related[], courseOf: (rid: string) => string | undefined): { id: string; score: number; n: number }[];

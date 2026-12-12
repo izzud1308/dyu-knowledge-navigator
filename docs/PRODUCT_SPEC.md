@@ -202,15 +202,17 @@ All personas are fictional. Course names are verified DYU names (see DEMO_DATA_S
 - **Journey (six steps, as in the brief):**
   1. Uploads the PDF.
   2. Navigator extracts the text page by page.
-  3. AI suggestions:
-     - **Concepts:** dictionary matches, each with its number of mentions.
+  3. Suggestions:
+     - **Concepts:** dictionary matches, each with its number of mentions; when semantic search is on, also up to three
+       concepts by meaning (embedding similarity to the concept definitions, labelled 「依語意」 with page and similarity;
+       D-78, evaluated in `eval/results-ai.md`).
      - **Courses:** ranked by shared concepts. The top one is 數位影像處理; she picks her own course, 人工智慧與Python.
      - **Type and language.**
   4. She confirms the title, semester and description.
   5. She chooses the license (CC BY 4.0, CC BY-NC 4.0, DYU only, or private) and attests that the work is original. The AI never decides rights.
   6. A similarity check runs, and the note is submitted. A reviewer (role switch) approves it, and it becomes searchable at once: the same question now finds her note.
 - **Success:** after approval, the note ranks first for 「Python 直方圖等化 照片太暗」 and second for the S1 question, with its license shown.
-- **Real or simulated:** extraction, suggestions, the similarity check and indexing are real and run in the browser. Accounts, notifications and persistent storage beyond this browser are simulated.
+- **Real or simulated:** extraction, suggestions, the similarity check and indexing are real and run in the browser. Only the suggestions by meaning and the similarity check use the model; the other suggestions are rules. Accounts, notifications and persistent storage beyond this browser are simulated.
 
 ### S6 · Technical depth: a derivation with mathematics (kept from Phase 3)
 - **Persona:** 林同學 (fictional), third year, Semiconductor program.

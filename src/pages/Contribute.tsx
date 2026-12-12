@@ -10,11 +10,14 @@ import { useT } from '../i18n/t';
 import { useSettings } from '../store/settings';
 import { useData } from '../data/store';
 import { DUP_SEMANTIC } from '../search/config';
-import { useModel, embedRaw } from '../search/model';
+import { useModel, embedRaw, consentAndStart } from '../search/model';
 import { useSubmissions, type Submission } from '../store/submissions';
 import { extractFile, ExtractError, type Extracted } from '../contribute/extract';
 import { suggest, examWords } from '../contribute/suggest';
 import { tokenize } from '../search/core.mjs';
+import { documentSegments, pageText, suggestConcepts } from '../ai/semantic.mjs';
+import { loadConceptVectors } from '../ai/conceptVectors';
+import { CONCEPT_FLOOR, CONCEPT_MARGIN, CONCEPT_K } from '../ai/config';
 
 type Lic = 'ccby' | 'ccbync' | 'internal' | 'private';
 const LIC: Record<Lic, { id: string; access: string }> = { ccby: { id: 'CC-BY-4.0', access: 'public' }, ccbync: { id: 'CC-BY-NC-4.0', access: 'public' }, internal: { id: 'DYU-INTERNAL', access: 'dyu_internal' }, private: { id: 'ALL-RIGHTS-RESERVED', access: 'private' } };
@@ -22,8 +25,10 @@ type Draft = {
   file: Extracted | null; concepts: Record<string, 'pencil' | 'ink' | 'rejected'>; course: string | null; courseConfirmed: boolean;
   type: string; lang: string; title: string; titleEdited: boolean; semester: string; desc: string; license: Lic | null; name: string;
   att: [boolean, boolean, boolean]; similar: Submission['similar'] | null; submittedId: string | null;
+  // concept suggestions by meaning (D-78): null until computed; made only when the semantic model is ready
+  meaning: NonNullable<Submission['ai']['meaning']> | null; meaningBusy: boolean;
 };
-const empty = (): Draft => ({ file: null, concepts: {}, course: null, courseConfirmed: false, type: 'note', lang: 'zh-Hant', title: '', titleEdited: false, semester: '', desc: '', license: null, name: '', att: [false, false, false], similar: null, submittedId: null });
+const empty = (): Draft => ({ file: null, concepts: {}, course: null, courseConfirmed: false, type: 'note', lang: 'zh-Hant', title: '', titleEdited: false, semester: '', desc: '', license: null, name: '', att: [false, false, false], similar: null, meaning: null, meaningBusy: false, submittedId: null });
 const useDraft = create<Draft & { set: (p: Partial<Draft>) => void; clear: () => void }>((set) => ({ ...empty(), set: (p) => set(p), clear: () => set(empty()) }));
 
 function cosineTfIdf(a: string, b: string, idf: (t: string) => number) {
@@ -47,13 +52,36 @@ export default function ContributePage() {
   const d = useData(); const engine = d.engine;
   const dr = useDraft(); const set = dr.set;
   const addSub = useSubmissions((s) => s.add);
-  const modelReady = useModel((s) => s.status === 'ready');
+  const modelStatus = useModel((s) => s.status); const modelReady = modelStatus === 'ready';
   const [busy, setBusy] = useState(false); const [err, setErr] = useState<string | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
   const simRef = useRef<() => void>(() => {});
   useEffect(() => { if (step === 6) simRef.current(); });
   const K = engine?.meta.conceptById || {};
   const ai = useMemo(() => (engine && dr.file ? suggest(engine, dr.file.pages, d.courseConcepts) : null), [engine, dr.file, d.courseConcepts]);
+  // Concept suggestions by meaning (D-78): the pages are split into paragraph-sized segments (the unit the floor was
+  // calibrated on), each embedded once in the worker (one text per call) and compared with the shipped concept vectors;
+  // floor and margin from src/ai/config.ts. Only suggestions: the contributor decides.
+  useEffect(() => {
+    const file = dr.file;
+    if (step !== 3 || !modelReady || !file || dr.meaning || dr.meaningBusy) return;
+    set({ meaningBusy: true });
+    void (async () => {
+      const cv = await loadConceptVectors(); const segs = documentSegments(file.pages); const pages = [];
+      for (const [i, sg] of segs.entries()) { const vec = cv && (await embedRaw(pageText(dr.title, { title: sg.page.title, text: sg.text }))); if (!vec) break; pages.push({ id: `${sg.page.number}-${i}`, unit: 'page', number: sg.page.number, vec }); }
+      const cur = useDraft.getState(); if (cur.file !== file) return;
+      if (!cv || !segs.length || pages.length !== segs.length) { set({ meaningBusy: false, meaning: [] }); return; }
+      const meaning = suggestConcepts(pages, cv, { floor: CONCEPT_FLOOR, margin: CONCEPT_MARGIN, k: CONCEPT_K }).map((c) => ({ id: c.id, score: c.score, page: c.at.number }));
+      const added = Object.fromEntries(meaning.filter((c) => !(c.id in cur.concepts)).map((c) => [c.id, 'pencil' as const]));
+      set({ meaning, meaningBusy: false, concepts: { ...cur.concepts, ...added } });
+    })();
+  }, [step, modelReady, dr.file]); // eslint-disable-line react-hooks/exhaustive-deps
+  const conceptList = useMemo(() => {
+    const m = new Map<string, { id: string; count?: number; score?: number; page?: number }>();
+    for (const c of ai?.concepts || []) m.set(c.id, { id: c.id, count: c.count });
+    for (const c of dr.meaning || []) m.set(c.id, { ...(m.get(c.id) || { id: c.id }), score: c.score, page: c.page });
+    return [...m.values()];
+  }, [ai, dr.meaning]);
   const semesters = useMemo(() => [...new Set(['115-2', '115-1', ...d.resourceList.map((r) => r.meta.semester).filter(Boolean)])].sort().reverse() as string[], [d.resourceList]);
   useEffect(() => { if (!dr.name && persona) set({ name: t(`persona.${persona}.name`) }); }, [persona]); // eslint-disable-line react-hooks/exhaustive-deps
   if (d.status !== 'ready' || !engine) return <main id="main" className="nv-container" style={{ padding: 32 }}><div className="nv-skel" style={{ height: 240 }} /></main>;
@@ -104,7 +132,7 @@ export default function ContributePage() {
       meta: { id, title_zh: dr.title.trim(), title_en: '', type: dr.type, course_id: dr.course, semester: dr.semester, lang: dr.lang, concept_ids: accepted, license_id: lic.id, access: lic.access,
         provenance: 'original_demo', representation: 'full_text', external_ai_ok: false, ingest_allowed: true, author_display: `${dr.name} / ${dr.name}`, contributor_id: persona,
         submission_status: 'pending_review', synthetic_banner: false, description: dr.desc.trim() || undefined, unit_total: units.length },
-      ai, attestations: { original_work: dr.att[0], no_exam_content: dr.att[1], no_personal_data: dr.att[1], agreed_policy_version: 'demo-1' },
+      ai: dr.meaning?.length ? { ...ai, meaning: dr.meaning } : ai, attestations: { original_work: dr.att[0], no_exam_content: dr.att[1], no_personal_data: dr.att[2], agreed_policy_version: 'demo-1' },
       flags: words.length ? ['exam_keywords'] : [], similar: dr.similar || [], source: { kind: dr.file.kind, name: dr.file.name }, createdAt: new Date().toISOString(),
     };
     addSub(sub); set({ submittedId: id }); nav('/contribute/done');
@@ -152,28 +180,35 @@ export default function ContributePage() {
             {dr.file.kind === 'pdf' && dr.file.math > 0 && <div className="nv-banner nv-banner--info" style={{ marginBottom: 12 }}><Icon name="Info" />{t('extract.mathWarning')}</div>}
             {dr.file.pages.map((p) => <article key={p.number} className="nv-panel" style={{ padding: 16, marginBottom: 10 }}>
               <p className="body-s" style={{ margin: '0 0 6px', color: 'var(--text-secondary)' }}>{t('extract.pageNote', { i: p.number, p: dr.file!.pages.length })}</p>
-              <pre className="body-s" style={{ whiteSpace: 'pre-wrap', margin: 0, fontFamily: 'var(--font-sans)', maxHeight: 220, overflow: 'auto' }}>{p.text}</pre></article>)}
+              <pre className="body-s" tabIndex={0} style={{ whiteSpace: 'pre-wrap', margin: 0, fontFamily: 'var(--font-sans)', maxHeight: 220, overflow: 'auto' }}>{p.text}</pre></article>)}
           </>}
           {step === 3 && ai && <>
             <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('suggest.licenseLater')}</p>
             <div className="flex items-center justify-between"><p className="title-s" style={{ margin: '12px 0 6px' }}>{t('suggest.concepts')}</p>
               <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => set({ concepts: Object.fromEntries(Object.entries(dr.concepts).map(([k, v]) => [k, v === 'rejected' ? v : 'ink'])) })}>{t('suggest.acceptAll')}</button></div>
-            <div className="flex flex-wrap gap-2">{ai.concepts.filter((c) => dr.concepts[c.id] !== 'rejected').map((c) => (
+            <div className="flex flex-wrap gap-2">{conceptList.filter((c) => dr.concepts[c.id] !== 'rejected').map((c) => (
               <span key={c.id} className={`nv-sugg ${dr.concepts[c.id] === 'ink' ? 'nv-sugg--ink' : 'nv-sugg--pencil'}`}>
                 {dr.concepts[c.id] === 'ink' && <Icon name="Check" size={14} />}<b>{ui === 'zh' ? K[c.id].label_zh : K[c.id].label_en}</b>
-                <span className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('suggest.aliasCount', { n: c.count })}</span>
+                {c.count !== undefined && <span className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('suggest.aliasCount', { n: c.count })}</span>}
+                {c.score !== undefined && <span className="body-s nv-sugg__meaning">{t('suggest.meaning', { p: c.page ?? 1, score: c.score.toFixed(2) })}</span>}
                 {dr.concepts[c.id] !== 'ink' && <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" aria-label={t('suggest.accept', { concept: ui === 'zh' ? K[c.id].label_zh : K[c.id].label_en })} onClick={() => set({ concepts: { ...dr.concepts, [c.id]: 'ink' } })}><Icon name="Check" size={14} /></button>}
                 <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" aria-label={t('suggest.reject')} onClick={() => set({ concepts: { ...dr.concepts, [c.id]: 'rejected' } })}><Icon name="X" size={14} /></button></span>))}</div>
+            <p className="body-s" role="status" style={{ margin: '8px 0 0', color: 'var(--text-secondary)' }}>
+              {modelReady ? (dr.meaningBusy ? t('suggest.meaning.busy') : dr.meaning && !dr.meaning.length ? t('suggest.meaning.none') : dr.meaning ? t('suggest.meaning.note') : null)
+                : modelStatus === 'loading' || modelStatus === 'preparing' ? t('suggest.meaning.loading')
+                : modelStatus === 'failed' ? t('suggest.meaning.failed')
+                : <>{t('suggest.meaning.off')} <button type="button" className="nv-btn nv-btn--ghost nv-btn--sm" onClick={() => consentAndStart()}>{t('state.weak.semOn')}</button></>}
+            </p>
             <p className="title-s" style={{ margin: '18px 0 6px' }}>{t('suggest.course')}</p>
             <div role="radiogroup" aria-label={t('suggest.course')}>{ai.courses.map((c) => { const co = engine.meta.courseById[c.id]; return (
               <label key={c.id} className={`nv-sugg ${dr.course === c.id && dr.courseConfirmed ? 'nv-sugg--ink' : 'nv-sugg--pencil'} flex items-center gap-2`} style={{ marginBottom: 6, cursor: 'pointer' }}>
                 <input type="radio" className="nv-radio" name="course" checked={dr.course === c.id && dr.courseConfirmed} onChange={() => set({ course: c.id, courseConfirmed: true })} />
                 <b>{nm(co)}</b><span className="body-s">{nm(engine.meta.unitById[co.unit_id])} · {t('suggest.courseShared', { n: c.shared })}</span></label>); })}
-              <select className="nv-input" aria-label={t('suggest.searchCourse')} value={ai.courses.some((c) => c.id === dr.course) ? '' : dr.course || ''} onChange={(e) => e.target.value && set({ course: e.target.value, courseConfirmed: true })} style={{ marginTop: 4 }}>
+              <select className="nv-input max-w-full" aria-label={t('suggest.searchCourse')} value={ai.courses.some((c) => c.id === dr.course) ? '' : dr.course || ''} onChange={(e) => e.target.value && set({ course: e.target.value, courseConfirmed: true })} style={{ marginTop: 4 }}>
                 <option value="">{t('suggest.searchCourse')}</option>{engine.atlas.courses.map((c: any) => <option key={c.id} value={c.id}>{nm(c)}</option>)}</select></div>
             <div className="flex flex-wrap gap-4" style={{ marginTop: 16 }}>
-              <div className="nv-field"><span className="nv-field__label">{t('suggest.type')}</span><select className="nv-input nv-field--ai" value={dr.type} onChange={(e) => set({ type: e.target.value })}>{['note', 'slides', 'exercises', 'study_guide', 'lab'].map((x) => <option key={x} value={x}>{t(`type.${x}`) !== `type.${x}` ? t(`type.${x}`) : x}</option>)}</select><span className="nv-field__hint">{t('suggest.illustrative')}</span></div>
-              <div className="nv-field"><span className="nv-field__label">{t('suggest.lang')}</span><select className="nv-input nv-field--ai" value={dr.lang} onChange={(e) => set({ lang: e.target.value })}><option value="zh-Hant">{t('lang.content.zh')}</option><option value="en">{t('lang.content.en')}</option><option value="mixed">{t('lang.content.mixed')}</option></select><span className="nv-field__hint">{t('suggest.langBasis')}：{t('suggest.langPct', { pct: ai.zhPct })}</span></div>
+              <div className="nv-field"><span className="nv-field__label">{t('suggest.type')}</span><select className="nv-input nv-field--ai" aria-label={t('suggest.type')} value={dr.type} onChange={(e) => set({ type: e.target.value })}>{['note', 'slides', 'exercises', 'study_guide', 'lab'].map((x) => <option key={x} value={x}>{t(`type.${x}`) !== `type.${x}` ? t(`type.${x}`) : x}</option>)}</select><span className="nv-field__hint">{t('suggest.illustrative')}</span></div>
+              <div className="nv-field"><span className="nv-field__label">{t('suggest.lang')}</span><select className="nv-input nv-field--ai" aria-label={t('suggest.lang')} value={dr.lang} onChange={(e) => set({ lang: e.target.value })}><option value="zh-Hant">{t('lang.content.zh')}</option><option value="en">{t('lang.content.en')}</option><option value="mixed">{t('lang.content.mixed')}</option></select><span className="nv-field__hint">{t('suggest.langBasis')}：{t('suggest.langPct', { pct: ai.zhPct })}</span></div>
             </div>
           </>}
           {step === 4 && <div className="flex flex-col gap-4">

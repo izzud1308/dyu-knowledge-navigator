@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T06:33:18.073Z",
+ "date": "2026-12-12T06:48:43.950Z",
  "url": "http://localhost:4173/",
  "chrome": "158.0.8127.107",
  "machine": {
@@ -16,12 +16,12 @@
    },
    "afterAccept": {
     "status": "ready",
-    "ms": 9413,
+    "ms": 9393,
     "hfResponses": 16
    }
   },
   "cold": {
-   "firstResultsMs": 716,
+   "firstResultsMs": 432,
    "firstMode": "關鍵字＋概念",
    "firstRows": [
     "R37 3",
@@ -30,8 +30,8 @@
     "R18 10",
     "R34 7"
    ],
-   "modelReadyMs": 10162,
-   "rerankMs": 10306,
+   "modelReadyMs": 11193,
+   "rerankMs": 11489,
    "modeAfter": "混合檢索：語意＋關鍵字",
    "rowsAfter": [
     "R37 2",
@@ -42,14 +42,14 @@
    ],
    "timings": {
     "downloaded": 135392016,
-    "downloadMs": 6444,
-    "loadMs": 2576,
-    "warmupMs": 199,
+    "downloadMs": 6504,
+    "loadMs": 3792,
+    "warmupMs": 253,
     "threads": 1
    },
    "dataTimings": {
-    "fetch": 75,
-    "index": 126
+    "fetch": 65,
+    "index": 137
    },
    "error": null,
    "hfResponses": 16,
@@ -59,8 +59,8 @@
     "us.aws.cdn.hf.co"
    ],
    "rendererRssMB": {
-    "beforeModel": 301,
-    "afterModel": 1133
+    "beforeModel": 305,
+    "afterModel": 1161
    },
    "progressSamples": [
     [
@@ -69,18 +69,22 @@
     ],
     [
      2,
-     26607480
+     26587083
     ],
     [
      4.1,
-     85022159
+     79647193
     ],
     [
      6.1,
-     131971812
+     131854214
     ],
     [
      8.1,
+     135392016
+    ],
+    [
+     10.2,
      135392016
     ]
    ],
@@ -91,14 +95,14 @@
   "queries": {
    "count": 66,
    "embedMs": {
-    "median": 38,
-    "p90": 63,
-    "max": 101
+    "median": 26,
+    "p90": 71,
+    "max": 175
    },
    "demo": {
     "Q24": {
      "mode": "hybrid",
-     "ms": 20,
+     "ms": 28.800000000279397,
      "gateOk": true,
      "counts": {
       "resources": 5,
@@ -151,7 +155,7 @@
     },
     "Q25": {
      "mode": "hybrid",
-     "ms": 14.300000000046566,
+     "ms": 13.300000000279397,
      "gateOk": true,
      "counts": {
       "resources": 3,
@@ -192,7 +196,7 @@
     },
     "E-ACC1": {
      "mode": "hybrid",
-     "ms": 6.599999999860302,
+     "ms": 5,
      "gateOk": true,
      "counts": {
       "resources": 3,
@@ -222,7 +226,7 @@
     },
     "E-DATA1": {
      "mode": "hybrid",
-     "ms": 6.100000000093132,
+     "ms": 8.399999999906868,
      "gateOk": true,
      "counts": {
       "resources": 6,
@@ -271,19 +275,19 @@
    }
   },
   "warm": {
-   "firstResultsMs": 474,
-   "modelReadyMs": 3865,
-   "readyAfterMs": 3594,
-   "rerankMs": 3865,
+   "firstResultsMs": 478,
+   "modelReadyMs": 3820,
+   "readyAfterMs": 3599,
+   "rerankMs": 3820,
    "timings": {
     "downloaded": 0,
     "downloadMs": 1,
-    "loadMs": 2680,
-    "warmupMs": 290,
+    "loadMs": 2718,
+    "warmupMs": 240,
     "threads": 1
    },
    "hfResponsesDuringReload": 0,
-   "rendererRssMB": 1105,
+   "rendererRssMB": 1119,
    "rows": [
     "R37 2",
     "R31 4",
@@ -294,12 +298,12 @@
   },
   "mobile": {
    "note": "Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings.",
-   "firstResultsMs": 1705,
+   "firstResultsMs": 1566,
    "horizontalOverflowPx": 0,
    "homeOverflowPx": 0,
-   "lexicalSearchMs": 80,
+   "lexicalSearchMs": 74,
    "model": "ready",
-   "modelReadyMs": 8394,
+   "modelReadyMs": 9615,
    "mode": "混合檢索：語意＋關鍵字",
    "rows": [
     "R37 2",
