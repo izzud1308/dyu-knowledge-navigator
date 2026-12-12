@@ -110,7 +110,7 @@ Narration is English. Subtitles are Traditional Chinese translations of the narr
 
 | # | Slide | Content source |
 | --- | --- | --- |
-| 1 | Title: DYU Knowledge Navigator 大葉知識導航; tagline; team | PRODUCT_SPEC.md §1 |
+| 1 | Title: DYU Knowledge Navigator 大葉知識導航; tagline; presenter (individual participant) | PRODUCT_SPEC.md §1 |
 | 2 | The administrative problem: no university-wide process to manage, license and search shared course resources. Phase 1 observations only. | PRODUCT_SPEC.md §3; Phase 1 |
 | 3 | Who struggles and how (personas; "find knowledge without knowing where it is") | PRODUCT_SPEC.md §5 |
 | 4 | What exists and the gap: TronClass, Uedu, library, NotebookLM | PRODUCT_SPEC.md §2 |

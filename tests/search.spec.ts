@@ -25,6 +25,16 @@ describe('harness on the shared core', () => {
   });
 });
 
+describe('held-out evaluation (D-77)', () => {
+  // Reproducibility only: the committed report must come out the same from committed files. No score is asserted,
+  // so nothing invites tuning against the held-out set.
+  it.runIf(fs.existsSync('eval/heldout-query-vectors.json') && fs.existsSync('eval/results-heldout.json'))('reproduces eval/results-heldout.json from committed files', () => {
+    run(['harness/heldout.mjs', '--out', 'eval/results-test-heldout']);
+    const strip = (f: string) => { const j = JSON.parse(fs.readFileSync(f, 'utf8')); delete j.date; return j; };
+    expect(strip('eval/results-test-heldout.json')).toEqual(strip('eval/results-heldout.json'));
+  });
+});
+
 describe('permissions on the Search page (leak test)', () => {
   const pub = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
   const atlas = pub('atlas.json'); const personas = pub('personas.json'); const corpus = pub('corpus.json');

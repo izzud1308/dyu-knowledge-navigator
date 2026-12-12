@@ -41,7 +41,7 @@ function writeMd(r) {
     '| Demo query | Mode | Top rows (similarity) | Source excerpts |', '| --- | --- | --- | --- |',
     ...Object.entries(P.queries.demo).map(([k, v]) => `| ${k} | ${v.mode} | ${v.rows.map((x) => `${x.rid} ${x.unit[0]}${x.n} (${x.sim})`).join(', ')} | ${v.evidence.map((e) => `${e.rid} ${e.ref}`).join('; ') || 'not shown (gate or fewer than 2 sentences)'} |`), '');
   if (P.warm) L.push('## Second visit (model from the browser cache)', '', `Results on screen ${s(P.warm.firstResultsMs)}; model ready and list re-ranked ${s(P.warm.rerankMs)} after reload (load ${s(P.warm.timings?.loadMs)}, warm-up ${s(P.warm.timings?.warmupMs)}). Requests to Hugging Face during the reload: ${P.warm.hfResponsesDuringReload}. Renderer memory: ${P.warm.rendererRssMB} MB.`, '');
-  if (P.mobile) L.push('## Phone layout (emulated)', '', `${P.mobile.note} 390 × 844: horizontal overflow ${P.mobile.horizontalOverflowPx} px; first results ${s(P.mobile.firstResultsMs)}; a keyword search on the 4× slower main thread took ${P.mobile.lexicalSearchMs} ms; final mode: ${P.mobile.mode}. Screenshots: qa/ (not committed).`, '');
+  if (P.mobile) L.push('## Phone layout (emulated)', '', `${P.mobile.note} 390 × 844 (measured against 390 px): horizontal overflow ${P.mobile.horizontalOverflowPx} px on Search, ${P.mobile.homeOverflowPx ?? "—"} px on Home; first results ${s(P.mobile.firstResultsMs)}; a keyword search on the 4× slower main thread took ${P.mobile.lexicalSearchMs} ms; final mode: ${P.mobile.mode}. Screenshots: qa/ (not committed).`, '');
   if (P.fallback) L.push('## Model host blocked', '', `Status ${P.fallback.status} (${P.fallback.error?.code}); mode reads 「${P.fallback.mode}」 (expected 「${P.fallback.expected}」); results still shown: ${P.fallback.rows.join(', ')}. About, row 1: ${P.fallback.aboutRow1.replace(/\t/g, ' · ')}.`, '');
   if (P.integrity) L.push('## Corrupted model file', '', `tokenizer.json served with the right size and wrong bytes: status ${P.integrity.status}, ${P.integrity.error?.message}. Files in the cache afterwards: ${P.integrity.cachedFiles.join(', ')} (the bad file was not stored). Mode: 「${P.integrity.mode}」.`, '');
   if (P.off) L.push('## 只用關鍵字＋概念 switched on', '', `Status ${P.off.status}; mode 「${P.off.mode}」; requests to Hugging Face: ${P.off.hfResponses}.`, '');
@@ -128,6 +128,11 @@ if (PHASES.includes('cold')) {
     const b64 = Object.fromEntries(Object.entries(queries).map(([q, v]) => [q, Buffer.from(Float32Array.from(v).buffer).toString('base64')]));
     fs.writeFileSync(path.join(ROOT, 'eval/browser-query-vectors.json'), JSON.stringify({ model: meta.model, revision: meta.revision, dtype: meta.dtype, dims: meta.dims, source: `the app's embedding worker in Chrome ${result.chrome}, one query per call, ${result.date.slice(0, 10)}`, note: 'Float32 vectors in base64. Rebuild with scripts/browser-test.mjs (queries phase).', queries: b64 }));
     execSync('node scripts/assemble-vectors.mjs', { cwd: ROOT });
+    // Held-out set (eval/heldout.json, D-77): embedded the same way but saved separately; never used for tuning.
+    const held = [...new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'eval/heldout.json'), 'utf8')).queries.map((q) => q.query))];
+    const hv = {};
+    for (const q of held) { const r = await page.evaluate((x) => window.__navTest.embed(x), q); hv[q] = Buffer.from(Float32Array.from(r.vec).buffer).toString('base64'); }
+    fs.writeFileSync(path.join(ROOT, 'eval/heldout-query-vectors.json'), JSON.stringify({ model: meta.model, revision: meta.revision, dtype: meta.dtype, dims: meta.dims, source: `the app's embedding worker in Chrome ${result.chrome}, one query per call, ${result.date.slice(0, 10)}`, note: 'Held-out questions only (eval/heldout.json). Float32 vectors in base64. Never used to tune τ, boosts or the glossary. Rebuild with scripts/browser-test.mjs (queries phase).', queries: hv }));
     ms.sort((a, b) => a - b);
     // one full search per demo query through the real page code
     const demo = {};
@@ -167,12 +172,16 @@ if (PHASES.includes('mobile')) {
   const tFirst = Date.now() - t0;
   fs.mkdirSync(path.join(ROOT, 'qa'), { recursive: true });
   await page.screenshot({ path: path.join(ROOT, 'qa/mobile-search-lexical.png') });
-  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  // Against the requested 390 px: phone emulation widens window.innerWidth to the content (D-76).
+  const overflow = await page.evaluate(() => Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - 390);
+  await page.goto(`${BASE}#/`); await page.waitForTimeout(1500);
+  const homeOverflow = await page.evaluate(() => Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - 390);
+  await page.goto(`${BASE}#/search?q=${encodeURIComponent(Q24)}`); await page.waitForSelector('.nv-result[data-rid]', { timeout: 60000 });
   const w = await waitModel(page);
   await page.waitForTimeout(1500);
   await page.screenshot({ path: path.join(ROOT, 'qa/mobile-search-hybrid.png') });
   const lex = await page.evaluate(async (q) => { const t = performance.now(); await window.__navTest.search(q, 'P-CHEN', false); return performance.now() - t; }, Q24);
-  result.phases.mobile = { note: 'Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings.', firstResultsMs: tFirst, horizontalOverflowPx: overflow, lexicalSearchMs: Math.round(lex), model: w.s.model.status, modelReadyMs: w.ms, mode: await modeText(page), rows: await topRows(page) };
+  result.phases.mobile = { note: 'Emulated: layout, touch and 4× slower main thread. The worker is not throttled, so model timings here are not phone timings.', firstResultsMs: tFirst, horizontalOverflowPx: overflow, homeOverflowPx: homeOverflow, lexicalSearchMs: Math.round(lex), model: w.s.model.status, modelReadyMs: w.ms, mode: await modeText(page), rows: await topRows(page) };
   log('mobile', JSON.stringify(result.phases.mobile));
   await ctx.close();
 }

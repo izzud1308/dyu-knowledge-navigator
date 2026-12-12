@@ -20,7 +20,7 @@ Decision summary: **Option B+**. Real hybrid retrieval (BM25 + multilingual embe
 
 ```mermaid
 flowchart TB
-  subgraph Build["Build time (Node scripts, run by the team)"]
+  subgraph Build["Build time (Node scripts, run by the author)"]
     C[content/*.md with front-matter] --> I[ingest.ts: parse, split pages/slides, detect math, language]
     I --> K[link concepts with Atlas aliases]
     K --> CH[chunks.json]
@@ -227,7 +227,7 @@ For each resource, Navigator ranks other resources by a weighted sum of 0.7 × c
 | College, Department/Program | DYU overview page (official public data) |
 | Course | MOE ColleGo course maps and DYU curriculum files (verified names, year level, required status) |
 | Course offering (semester) | Simulated for the demo (labeled) |
-| Concept | Team-curated, with zh and en labels and aliases |
+| Concept | Curated by the author, with zh and en labels and aliases |
 | Resource, Passage | Demo corpus |
 
 | Edge | Meaning | Provenance values (shown in the UI) |
@@ -277,7 +277,7 @@ A small **neighborhood graph** on each Concept page, drawn with a fixed-slot HTM
 
 **Recommendation: B as the foundation, plus C behind a toggle.** **Decision for the competition (D-55): B only.** C stays designed for later (F-14).
 - The demo video shows B working on unscripted queries.
-- Mode B of "Ask these sources" appears only if the team has a key or a local model, and is labeled. (Competition build: not built, D-55.)
+- Mode B of "Ask these sources" appears only if the author has a key or a local model, and is labeled. (Competition build: not built, D-55.)
 - Nothing is pre-written to look generated.
 
 ---

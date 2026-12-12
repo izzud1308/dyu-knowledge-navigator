@@ -4,17 +4,17 @@ Checked 2026-12-12. This is a student competition prototype, not an official Da-
 
 ## 1. Project code
 
-The team has not chosen a license for the project's own code yet. Until it does, the code is shared for the competition review only.
+The author (an individual participant) has not chosen a license for the project's own code yet. Until it does, the code is shared for the competition review only.
 
 ## 2. Demo content (`content/`)
 
 | Content | Who made it | License |
 | --- | --- | --- |
-| Synthetic course slides, exercises and labs (`provenance: synthetic_demo`) | The team, drafted with AI assistance and labeled 合成示範 in the app | CC BY 4.0 |
-| Student notes, glossary and study guides (`original_demo`) | The team, written in the voice of fictional students | CC BY 4.0 or CC BY-NC 4.0, as each file's `license_id` states |
-| Restricted and DYU-internal stand-ins R14 and R15 (`simulated_integration`) | The team; they stand in for lecturer material and are labeled as a simulated connection | Labeled `ALL-RIGHTS-RESERVED` and `DYU-INTERNAL` to exercise the permission rules |
-| Figures for R37 (`content/figures/`) | The team: a synthetic night scene, equalized with OpenCV | CC BY 4.0, with R37 |
-| Sample contribution PDFs R35 and R38 (`content/samples/`) | The team, printed from team-written Markdown | Same as the submissions they belong to |
+| Synthetic course slides, exercises and labs (`provenance: synthetic_demo`) | The author, drafted with AI assistance and labeled 合成示範 in the app | CC BY 4.0 |
+| Student notes, glossary and study guides (`original_demo`) | The author, written in the voice of fictional students | CC BY 4.0 or CC BY-NC 4.0, as each file's `license_id` states |
+| Restricted and DYU-internal stand-ins R14 and R15 (`simulated_integration`) | The author; they stand in for lecturer material and are labeled as a simulated connection | Labeled `ALL-RIGHTS-RESERVED` and `DYU-INTERNAL` to exercise the permission rules |
+| Figures for R37 (`content/figures/`) | The author: a synthetic night scene, equalized with OpenCV | CC BY 4.0, with R37 |
+| Sample contribution PDFs R35 and R38 (`content/samples/`) | The author, printed from Markdown written by the author | Same as the submissions they belong to |
 
 **Not included:** any real lecturer's material, any student's real work, any exam, and any text from a commercial or OpenStax textbook.
 Instructors appear as 示範教師 A/B (Demo Lecturer A/B), and every person in the app is fictional.
@@ -23,15 +23,15 @@ Instructors appear as 示範教師 A/B (Demo Lecturer A/B), and every person in 
 
 | Record | Work | Why it is only a record |
 | --- | --- | --- |
-| R27 | OpenStax, *Principles of Accounting, Volume 1: Financial Accounting* (CC BY-NC-SA 4.0), https://openstax.org/details/books/principles-financial-accounting | OpenStax pages say its books may not be ingested into large language models or generative AI offerings without OpenStax's permission. Navigator stores a team-written description and the link only. |
+| R27 | OpenStax, *Principles of Accounting, Volume 1: Financial Accounting* (CC BY-NC-SA 4.0), https://openstax.org/details/books/principles-financial-accounting | OpenStax pages say its books may not be ingested into large language models or generative AI offerings without OpenStax's permission. Navigator stores a description written by the author and the link only. |
 | R36 | OpenStax, *University Physics Volume 3*, §9.6 Semiconductors and Doping (CC BY-NC-SA 4.0), https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping | Same as R27 |
-| R16, R17 | Sedra & Smith, *Microelectronic Circuits*; Neamen, *Semiconductor Physics and Devices* | Commercial textbooks: a bibliographic record and a team-written description only |
+| R16, R17 | Sedra & Smith, *Microelectronic Circuits*; Neamen, *Semiconductor Physics and Devices* | Commercial textbooks: a bibliographic record and a description written by the author only |
 
 The record notes carry OpenStax's line "Access for free at openstax.org". The OpenStax name appears only to identify the publisher; OpenStax logos and book covers are not used.
 
 ## 4. Public facts about DYU
 
-College, department and course names come from DYU's overview of academic units (https://www.dyu.edu.tw/overview.html, checked 2026-12-10) and the Ministry of Education's ColleGo pages, each with the date it was checked (`content/atlas/units_overview.json`, `unit_sources.json`). Names are used as facts. No DYU logo or official artwork is used; the app icon is the team's own.
+College, department and course names come from DYU's overview of academic units (https://www.dyu.edu.tw/overview.html, checked 2026-12-10) and the Ministry of Education's ColleGo pages, each with the date it was checked (`content/atlas/units_overview.json`, `unit_sources.json`). Names are used as facts. No DYU logo or official artwork is used; the app icon is the author's own.
 
 ## 5. Model (downloaded by the browser, not distributed)
 

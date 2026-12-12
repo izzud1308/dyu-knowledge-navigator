@@ -6265,7 +6265,7 @@
     "college": "COL-DA",
     "matches": 7,
     "why": {
-     "sim": 0.869,
+     "sim": 0.87,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -6439,7 +6439,7 @@
     "score": 0.0323,
     "lex": 2,
     "den": 2,
-    "sim": 0.869
+    "sim": 0.87
    },
    {
     "rank": 2,
@@ -6526,7 +6526,7 @@
     "note": "≥ 2 colleges in top 5 (got 2: COL-DA, COL-MGT)"
    }
   ],
-  "topSim": 0.869
+  "topSim": 0.87
  },
  {
   "id": "C-IMG2",
@@ -6557,7 +6557,7 @@
     "college": "COL-DA",
     "matches": 11,
     "why": {
-     "sim": 0.885,
+     "sim": 0.883,
      "concepts": [
       "影像增強 (Image enhancement)"
      ],
@@ -6678,7 +6678,7 @@
     "score": 0.0374,
     "lex": 2,
     "den": 1,
-    "sim": 0.885
+    "sim": 0.883
    },
    {
     "rank": 2,
@@ -6790,7 +6790,7 @@
     "note": "≥ 2 colleges in top 5 (got 3: COL-DA, COL-MGT, COL-ENG)"
    }
   ],
-  "topSim": 0.885
+  "topSim": 0.883
  },
  {
   "id": "C-IMG3",
@@ -6819,7 +6819,7 @@
     "college": "COL-DA",
     "matches": 11,
     "why": {
-     "sim": 0.892,
+     "sim": 0.891,
      "concepts": [],
      "parts": [],
      "terms": [
@@ -6905,7 +6905,7 @@
     "score": 0.0328,
     "lex": 1,
     "den": 1,
-    "sim": 0.892
+    "sim": 0.891
    },
    {
     "rank": 2,
@@ -6988,7 +6988,7 @@
     "note": "gate passes"
    }
   ],
-  "topSim": 0.892
+  "topSim": 0.891
  },
  {
   "id": "C-IMG4",
@@ -7113,26 +7113,26 @@
    {
     "rank": 1,
     "chunk": "R37-s03",
-    "score": 0.0371,
+    "score": 0.0368,
     "lex": 1,
-    "den": 3,
+    "den": 4,
     "sim": 0.784
    },
    {
     "rank": 2,
+    "chunk": "R37-s02",
+    "score": 0.0368,
+    "lex": 2,
+    "den": 3,
+    "sim": 0.784
+   },
+   {
+    "rank": 3,
     "chunk": "R31-p04",
     "score": 0.0365,
     "lex": 4,
     "den": 2,
     "sim": 0.788
-   },
-   {
-    "rank": 3,
-    "chunk": "R37-s02",
-    "score": 0.036,
-    "lex": 2,
-    "den": 6,
-    "sim": 0.782
    },
    {
     "rank": 4,
@@ -8854,7 +8854,7 @@
     "college": "COL-DA",
     "matches": 9,
     "why": {
-     "sim": 0.795,
+     "sim": 0.798,
      "concepts": [
       "影像增強 (Image enhancement)"
      ],
@@ -8926,10 +8926,10 @@
    {
     "rank": 1,
     "chunk": "R37-s02",
-    "score": 0.0368,
+    "score": 0.0374,
     "lex": 2,
-    "den": 3,
-    "sim": 0.795
+    "den": 1,
+    "sim": 0.798
    },
    {
     "rank": 2,
@@ -9016,7 +9016,7 @@
     "note": "≥ 2 cross-language results in top 5 (got 3)"
    }
   ],
-  "topSim": 0.795
+  "topSim": 0.798
  },
  {
   "id": "C-COLOR1",
@@ -9169,9 +9169,9 @@
    {
     "rank": 8,
     "chunk": "R20-s04",
-    "score": 0.0133,
+    "score": 0.0132,
     "lex": null,
-    "den": 15,
+    "den": 16,
     "sim": 0.84
    },
    {
@@ -11757,7 +11757,7 @@
     "college": "COL-DA",
     "matches": 10,
     "why": {
-     "sim": 0.881,
+     "sim": 0.879,
      "concepts": [
       "影像增強 (Image enhancement)"
      ],
@@ -11853,7 +11853,7 @@
     "score": 0.0374,
     "lex": 2,
     "den": 1,
-    "sim": 0.881
+    "sim": 0.879
    },
    {
     "rank": 2,
@@ -11987,7 +11987,7 @@
     "note": "R37 in top 3 (rank 1)"
    }
   ],
-  "topSim": 0.881
+  "topSim": 0.879
  },
  {
   "id": "H-2",
@@ -12853,8 +12853,8 @@
    {
     "rank": 7,
     "chunk": "R37-s09",
-    "score": 0.0237,
-    "lex": 35,
+    "score": 0.0236,
+    "lex": 36,
     "den": 16,
     "sim": 0.776
    },
@@ -13020,26 +13020,26 @@
    {
     "rank": 1,
     "chunk": "R37-s03",
-    "score": 0.0371,
+    "score": 0.0368,
     "lex": 1,
-    "den": 3,
+    "den": 4,
     "sim": 0.784
    },
    {
     "rank": 2,
+    "chunk": "R37-s02",
+    "score": 0.0368,
+    "lex": 2,
+    "den": 3,
+    "sim": 0.784
+   },
+   {
+    "rank": 3,
     "chunk": "R31-p04",
     "score": 0.0365,
     "lex": 4,
     "den": 2,
     "sim": 0.788
-   },
-   {
-    "rank": 3,
-    "chunk": "R37-s02",
-    "score": 0.036,
-    "lex": 2,
-    "den": 6,
-    "sim": 0.782
    },
    {
     "rank": 4,
@@ -13932,7 +13932,7 @@
     "college": "COL-DA",
     "matches": 11,
     "why": {
-     "sim": 0.885,
+     "sim": 0.883,
      "concepts": [
       "影像增強 (Image enhancement)"
      ],
@@ -14053,7 +14053,7 @@
     "score": 0.0374,
     "lex": 2,
     "den": 1,
-    "sim": 0.885
+    "sim": 0.883
    },
    {
     "rank": 2,
@@ -14173,7 +14173,7 @@
     "note": "source excerpts shown"
    }
   ],
-  "topSim": 0.885
+  "topSim": 0.883
  },
  {
   "id": "Q25",
@@ -17032,9 +17032,9 @@
    {
     "rank": 2,
     "chunk": "R37-s10",
-    "score": 0.0278,
+    "score": 0.0276,
     "lex": 2,
-    "den": 26,
+    "den": 27,
     "sim": 0.815
    },
    {

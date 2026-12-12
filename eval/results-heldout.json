@@ -1,0 +1,1133 @@
+{
+ "date": "2026-12-12",
+ "tau": 0.86,
+ "queryVectors": "the app's embedding worker in Chrome 158.0.8127.107, one query per call, 2026-12-12",
+ "passageVectors": "Xenova/multilingual-e5-small@761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+ "summary": {
+  "keyword": {
+   "answerable": 25,
+   "success1": 9,
+   "success3": 11,
+   "noAnswer": 13,
+   "byGroup": {
+    "paraphrase-zh": {
+     "n": 13,
+     "success3": 5
+    },
+    "english-to-zh": {
+     "n": 7,
+     "success3": 2
+    },
+    "typo-short": {
+     "n": 5,
+     "success3": 4
+    }
+   },
+   "offTopic": 11,
+   "offTopicAnswered": 0,
+   "edgeCases": [
+    {
+     "id": "B01",
+     "answered": true,
+     "top": [
+      "R29"
+     ]
+    }
+   ],
+   "resultsShownTop5": 47,
+   "fromOtherCollege": 6
+  },
+  "hybrid": {
+   "answerable": 25,
+   "success1": 17,
+   "success3": 18,
+   "noAnswer": 6,
+   "byGroup": {
+    "paraphrase-zh": {
+     "n": 13,
+     "success3": 12
+    },
+    "english-to-zh": {
+     "n": 7,
+     "success3": 2
+    },
+    "typo-short": {
+     "n": 5,
+     "success3": 4
+    }
+   },
+   "offTopic": 11,
+   "offTopicAnswered": 0,
+   "edgeCases": [
+    {
+     "id": "B01",
+     "answered": true,
+     "top": [
+      "R29"
+     ]
+    }
+   ],
+   "resultsShownTop5": 80,
+   "fromOtherCollege": 10
+  }
+ },
+ "rows": [
+  {
+   "id": "P01",
+   "kind": "paraphrase-zh",
+   "query": "為什麼加了雜質，半導體就比較會導電？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R06",
+    "R07",
+    "R21",
+    "R17",
+    "R36"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R06",
+     "R09",
+     "R02",
+     "R20",
+     "R01"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R06",
+     "R02",
+     "R01",
+     "R20",
+     "R21"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.887
+   }
+  },
+  {
+   "id": "P02",
+   "kind": "paraphrase-zh",
+   "query": "電晶體開關的門檻電壓要怎麼算？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R01",
+    "R03",
+    "R04",
+    "R22",
+    "R13"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R13",
+     "R04",
+     "R15",
+     "R01",
+     "R03"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.883
+   }
+  },
+  {
+   "id": "P03",
+   "kind": "paraphrase-zh",
+   "query": "晶片上的電路圖案是怎麼做出來的？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R20"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R20",
+     "R13",
+     "R15",
+     "R21",
+     "R03"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.867
+   }
+  },
+  {
+   "id": "P04",
+   "kind": "paraphrase-zh",
+   "query": "鍍膜機台要怎麼抽真空、怎麼找漏氣？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R12",
+    "R09",
+    "R10"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R20",
+     "R09",
+     "R21",
+     "R10",
+     "R12"
+    ],
+    "at1": false,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R09",
+     "R20",
+     "R12",
+     "R10",
+     "R21"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.903
+   }
+  },
+  {
+   "id": "P05",
+   "kind": "paraphrase-zh",
+   "query": "客戶先付錢、服務還沒提供，帳要怎麼記？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R25",
+    "R26"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R24",
+     "R25",
+     "R23",
+     "R06",
+     "R09"
+    ],
+    "at1": false,
+    "at3": true,
+    "otherCollege": 2
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R23",
+     "R25",
+     "R24",
+     "R28",
+     "R06"
+    ],
+    "at1": false,
+    "at3": true,
+    "otherCollege": 1,
+    "bestSim": 0.884
+   }
+  },
+  {
+   "id": "P06",
+   "kind": "paraphrase-zh",
+   "query": "資產等於負債加權益是什麼意思？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R23",
+    "R26",
+    "R27"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R23",
+     "R24",
+     "R29",
+     "R28",
+     "R18"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 1,
+    "bestSim": 0.898
+   }
+  },
+  {
+   "id": "P07",
+   "kind": "paraphrase-zh",
+   "query": "為什麼印出來的顏色跟螢幕上看到的不一樣？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R30"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R30",
+     "R37",
+     "R31"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.897
+   }
+  },
+  {
+   "id": "P08",
+   "kind": "paraphrase-zh",
+   "query": "AI 畫圖是怎麼做到的？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R32"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.876
+   }
+  },
+  {
+   "id": "P09",
+   "kind": "paraphrase-zh",
+   "query": "怎麼用程式把很多筆交易資料整理成表格？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R29"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R29",
+     "R24",
+     "R28",
+     "R23",
+     "R34"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.885
+   }
+  },
+  {
+   "id": "P10",
+   "kind": "paraphrase-zh",
+   "query": "平均數會不會被極端值影響？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R34"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R34",
+     "R29",
+     "R10",
+     "R23",
+     "R02"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 2
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R34",
+     "R29",
+     "R23",
+     "R18",
+     "R13"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 2,
+    "bestSim": 0.892
+   }
+  },
+  {
+   "id": "P11",
+   "kind": "paraphrase-zh",
+   "query": "怎麼把一個訊號拆成不同頻率的成分？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R18",
+    "R19",
+    "R31"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R19",
+     "R18",
+     "R30",
+     "R23",
+     "R15"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 1
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R19",
+     "R18",
+     "R37",
+     "R15",
+     "R01"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.859
+   }
+  },
+  {
+   "id": "P12",
+   "kind": "paraphrase-zh",
+   "query": "做 App 介面的時候要檢查哪些好不好用的問題？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R33"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R33",
+     "R10",
+     "R29",
+     "R30",
+     "R15"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 3,
+    "bestSim": 0.872
+   }
+  },
+  {
+   "id": "P13",
+   "kind": "paraphrase-zh",
+   "query": "公司要怎麼避免員工自己核准自己的付款？",
+   "persona": "P-CHEN",
+   "rel": [
+    "R28"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R28",
+     "R25",
+     "R12",
+     "R31"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 2,
+    "bestSim": 0.865
+   }
+  },
+  {
+   "id": "E01",
+   "kind": "english-to-zh",
+   "query": "why does adding impurities make silicon conduct better",
+   "persona": "P-LINH",
+   "rel": [
+    "R06",
+    "R07",
+    "R21",
+    "R17",
+    "R36"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.808
+   }
+  },
+  {
+   "id": "E02",
+   "kind": "english-to-zh",
+   "query": "how are circuit patterns transferred onto a wafer",
+   "persona": "P-LINH",
+   "rel": [
+    "R20",
+    "R21"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.8
+   }
+  },
+  {
+   "id": "E03",
+   "kind": "english-to-zh",
+   "query": "sputtering vs evaporation for thin films",
+   "persona": "P-LINH",
+   "rel": [
+    "R09",
+    "R10",
+    "R21"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R09",
+     "R21",
+     "R20",
+     "R10"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R21",
+     "R09",
+     "R10",
+     "R20"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.809
+   }
+  },
+  {
+   "id": "E04",
+   "kind": "english-to-zh",
+   "query": "what does assets = liabilities + equity mean",
+   "persona": "P-LINH",
+   "rel": [
+    "R23",
+    "R26",
+    "R27"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R23",
+     "R26",
+     "R27",
+     "R22"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 1
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R26",
+     "R23",
+     "R27",
+     "R22"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 1,
+    "bestSim": 0.891
+   }
+  },
+  {
+   "id": "E05",
+   "kind": "english-to-zh",
+   "query": "my photo looks flat and washed out, how do I boost the contrast",
+   "persona": "P-LINH",
+   "rel": [
+    "R37",
+    "R31"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.796
+   }
+  },
+  {
+   "id": "E06",
+   "kind": "english-to-zh",
+   "query": "mean or median for skewed salary data",
+   "persona": "P-LINH",
+   "rel": [
+    "R34"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.801
+   }
+  },
+  {
+   "id": "E07",
+   "kind": "english-to-zh",
+   "query": "how to find a leak in a vacuum chamber",
+   "persona": "P-LINH",
+   "rel": [
+    "R12"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R21"
+    ],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R21"
+    ],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.821
+   }
+  },
+  {
+   "id": "K01",
+   "kind": "typo-short",
+   "query": "histgram equalisation",
+   "persona": "P-LINH",
+   "rel": [
+    "R37",
+    "R31"
+   ],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": 0,
+    "bestSim": 0.786
+   }
+  },
+  {
+   "id": "K02",
+   "kind": "typo-short",
+   "query": "mosfet vth",
+   "persona": "P-CHEN",
+   "rel": [
+    "R01",
+    "R03",
+    "R04",
+    "R22",
+    "R13"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R13",
+     "R03",
+     "R16",
+     "R15",
+     "R04"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R03",
+     "R04",
+     "R16",
+     "R01",
+     "R13"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.824
+   }
+  },
+  {
+   "id": "K03",
+   "kind": "typo-short",
+   "query": "CMYK",
+   "persona": "P-CHEN",
+   "rel": [
+    "R30"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R30",
+     "R37",
+     "R31"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R30",
+     "R37",
+     "R31"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.842
+   }
+  },
+  {
+   "id": "K04",
+   "kind": "typo-short",
+   "query": "pandas",
+   "persona": "P-CHEN",
+   "rel": [
+    "R29"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R29"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R29"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.809
+   }
+  },
+  {
+   "id": "K05",
+   "kind": "typo-short",
+   "query": "借方 貸方",
+   "persona": "P-CHEN",
+   "rel": [
+    "R23",
+    "R24"
+   ],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R23",
+     "R29",
+     "R26",
+     "R24"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R23",
+     "R29",
+     "R24",
+     "R26",
+     "R25"
+    ],
+    "at1": true,
+    "at3": true,
+    "otherCollege": 0,
+    "bestSim": 0.899
+   }
+  },
+  {
+   "id": "N01",
+   "kind": "negative-campus",
+   "query": "宿舍網路要怎麼申請？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.841
+   }
+  },
+  {
+   "id": "N02",
+   "kind": "negative-campus",
+   "query": "圖書館週末幾點關門？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.843
+   }
+  },
+  {
+   "id": "N03",
+   "kind": "negative-campus",
+   "query": "怎麼申請清寒獎學金？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.838
+   }
+  },
+  {
+   "id": "N04",
+   "kind": "negative-campus",
+   "query": "學校附近有什麼好吃的餐廳？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.82
+   }
+  },
+  {
+   "id": "N05",
+   "kind": "negative-campus",
+   "query": "how do I register for courses next semester",
+   "persona": "P-LINH",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.804
+   }
+  },
+  {
+   "id": "N06",
+   "kind": "negative-campus",
+   "query": "期中考時間什麼時候公布？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.845
+   }
+  },
+  {
+   "id": "N07",
+   "kind": "negative-topic",
+   "query": "微積分的極限要怎麼算？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.859
+   }
+  },
+  {
+   "id": "N08",
+   "kind": "negative-topic",
+   "query": "供給與需求曲線是什麼？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.842
+   }
+  },
+  {
+   "id": "N09",
+   "kind": "negative-topic",
+   "query": "日文五十音怎麼背比較快？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.843
+   }
+  },
+  {
+   "id": "N10",
+   "kind": "negative-topic",
+   "query": "how does photosynthesis work",
+   "persona": "P-LINH",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.836
+   }
+  },
+  {
+   "id": "N11",
+   "kind": "negative-topic",
+   "query": "機器學習的過擬合是什麼？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": false,
+    "top": [],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.836
+   }
+  },
+  {
+   "id": "B01",
+   "kind": "edge-case",
+   "query": "Python 的 for 迴圈怎麼寫？",
+   "persona": "P-CHEN",
+   "rel": [],
+   "keyword": {
+    "answered": true,
+    "top": [
+     "R29"
+    ],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null
+   },
+   "hybrid": {
+    "answered": true,
+    "top": [
+     "R29"
+    ],
+    "at1": false,
+    "at3": false,
+    "otherCollege": null,
+    "bestSim": 0.853
+   }
+  }
+ ]
+}

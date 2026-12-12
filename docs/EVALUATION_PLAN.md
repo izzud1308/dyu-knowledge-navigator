@@ -84,6 +84,32 @@ The harness checks are stricter than the metrics below, so its pass counts are n
 
 ---
 
+## 2a. Held-out set (D-77)
+
+The development set above (§2, `harness/queries.json`) was used to build and calibrate the search, so its scores say
+little about questions nobody has tuned for. The held-out set is separate:
+
+- **Questions.** `eval/heldout.json`: 37 questions written during the independent audit (12 Dec) before they were first
+  run: 13 Chinese paraphrases that avoid the glossary terms, 7 English questions about Chinese material, 5 short,
+  abbreviated or misspelled questions, 11 off-topic questions (N01–N11) and one edge case (B01: a topic that sounds
+  covered but that no resource teaches). Each answerable question lists every resource judged to answer it when the
+  set was written, from reading the content.
+- **Rule.** The set is never used to tune anything: not the model, τ, the evidence gate, ranking, aliases or content.
+  The search core is frozen for this phase (D-77), so the set measures the shipped search.
+- **Vectors.** Query vectors come from the app's own worker in Chrome (`scripts/browser-test.mjs` writes
+  `eval/heldout-query-vectors.json`, one query per call); passage vectors are the shipped `public/data/vectors.bin`.
+- **Runner.** `npm run eval:heldout` (`harness/heldout.mjs`) runs the shipped core in keyword + concept mode and in
+  hybrid mode with τ read from `src/search/config.ts`, and writes `eval/results-heldout.md` and `.json`. `npm test`
+  re-runs it and fails if the committed results no longer reproduce.
+- **Metrics.** Right answer first and in the top 3 (answerable questions only); answerable questions with no answer at
+  all; the same by group; off-topic questions answered (N01–N11 only); the edge case on its own line; and the share of
+  listed results (top 5) from a college unrelated to the question.
+- **Limitations.** 37 questions on a 33-resource demo corpus by one author: a single question moves a rate by 4–8
+  points. The questions were written by someone who knew the corpus, which may make them easier than real student
+  questions. Off-topic coverage is 11 questions; B01 shows that a wrong answer is possible when a question shares
+  vocabulary with a resource (R29 covers pandas, not Python loops), so the result is "0 of 11 off-topic questions
+  answered", never "no false positives".
+
 ## 3. Metrics
 
 Let rel(r) be the grade of the resource at rank r (0 if not relevant).
@@ -166,7 +192,7 @@ For Q01–Q08, open each of the top 5 results with its cited page or slide. Reco
 - (c) the license and provenance badges match DEMO_DATA_SPEC.md;
 - (d) each source excerpt sentence shown for the query supports the query, not just shares its words.
 
-Two team members check independently and record disagreements. Expected effort: about 45 minutes.
+The author checks each item and records the result; a second, independent check is recommended if a qualified reviewer is available. Expected effort: about 45 minutes.
 
 ---
 
@@ -224,10 +250,11 @@ Record the hardware (CPU, RAM), OS, browser version and network for each run.
 | 2026-12-11 | (no repo yet) | Harness hybrid run (`eval/results-hybrid.md`): Xenova/multilingual-e5-small q8 in Node, RRF k = 60, τ = 0.86, same 74 queries | 4 / 4 | — | — | — | Q04, Q25 pass; English sentences find Chinese sources by meaning | Q18 pass | All 10 negatives pass | 0 | 117 / 124 checks; 105 / 105 excerpts verbatim. Fixes C-IMG1, E-ACC1–3, E-UX1; regressions Q02 and the 記帳 expansion (DEMO_STRATEGY.md §7.4). Browser timing not yet measured. |
 | 2026-12-11 | repo, first commit | Browser run (`eval/browser-test.md`, `eval/results-browser-hybrid.md`): the app's worker in headless Chrome, production build; query vectors from the browser, τ = 0.86 recalibrated (`eval/browser-calibration.md`) | 4 / 4 | — | — | — | Q04, Q25 pass | Q18 pass | All 10 negatives pass | 0 | 116 / 124 checks (Q17: R03 4th instead of 3rd); 104 / 104 excerpts verbatim; first visit, cache, blocked host, corrupted file and the off switch all behave as specified. Real phones, Safari, Firefox and the deployed site not yet tested. |
 | 2026-12-12 | after cf1ad3c | Re-run of all three baselines after the R36 license text fix (D-75); Node passage vectors re-made with `harness/embed.mjs` | 4 / 4 | — | — | — | Q04, Q25 pass | Q18 pass | All 10 negatives pass (hybrid) | 0 | Unchanged: keyword + concept 110 / 124 (111 / 111 verbatim), Node hybrid 117 / 124 (105 / 105), Chrome 116 / 124 (104 / 104); the same checks fail as before |
+| 2026-12-12 | implementation phase (D-77) | Held-out set (§2a, `eval/results-heldout.md`): 37 questions never used for tuning; browser query vectors; shipped core, τ = 0.86 | — | — | — | — | English → Chinese 2 / 7 in both modes | — | Off-topic N01–N11: 0 / 11 answered in both modes; edge case B01 answered wrongly in both | 0 | Right answer in top 3: hybrid 18 / 25, keyword + concept 11 / 25; first: 17 / 25 and 9 / 25; no answer: 6 and 13 |
 
 ---
 
-## 11. Problem validation (from Phase 2; status to be filled in by the team)
+## 11. Problem validation (from Phase 2; status to be filled in by the author)
 
 | Quick test | Due | Status | Result (as collected) |
 | --- | --- | --- | --- |

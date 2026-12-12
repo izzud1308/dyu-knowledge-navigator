@@ -49,8 +49,9 @@ submission-readiness report is `docs/FINAL_QA_REPORT.md`.
 ```
 npm test                          # harness baselines, leak tests, i18n keys
 npm run eval:hybrid               # browser hybrid regression from committed vectors (no model needed)
+npm run eval:heldout              # held-out questions (eval/heldout.json), never used for tuning
 npm run preview                   # then, in another terminal, against http://localhost:4173/:
-npm run test:routes               # every route, zh and en, 1280 × 720 and 390 × 844
+npm run test:routes               # every route, zh and en, 1280 × 720, 820 × 1180 and 390 × 844
 npm run test:e2e                  # contribute → review → searchable (add -- --hybrid for semantic mode)
 node scripts/ui-check.mjs         # My Space, Insights filters, Settings
 node scripts/browser-test.mjs     # model download, cache, fallbacks, phone layout
@@ -62,4 +63,4 @@ The browser scripts need an installed Chrome (`CHROME=/path/to/chrome` if it is 
 
 See `LICENSES.md`: demo content licenses, OpenStax and textbook records (links only), public DYU sources, the
 embedding model (MIT, downloaded by the browser), third-party packages and fonts. The license for the project's own code
-is still to be chosen by the team.
+is still to be chosen by the author.

@@ -2,7 +2,7 @@
 
 Status: Phase 4 · Date: 2026-12-12 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan time (22:00 Bangkok)
 
-**For:** Claude Code and the team.
+**For:** Claude Code and the author (individual entry).
 
 **What this covers:**
 - How to turn the Phase 4 design into the React app planned in IMPLEMENTATION_PLAN.md.
@@ -31,7 +31,7 @@ Status: Phase 4 · Date: 2026-12-12 · Deadline: Fri 18 Dec 2026, 23:00 Taiwan t
 2. UI_SPEC.md wins for behavior and layout.
 3. DESIGN_SYSTEM.md and `src/styles/` win for visual values.
 4. The screenshots in `docs/design/screens/` show the intended result.
-5. The live canvas is the team's reference: https://claude.ai/artifact/538oU3TQJztk7YDiD16joY (Claude Code cannot open it).
+5. The live canvas is the author's reference: https://claude.ai/artifact/538oU3TQJztk7YDiD16joY (Claude Code cannot open it).
 
 Record any conflict you resolve in PROJECT_STATE.md §3 as a new `D-xx` row.
 
@@ -94,7 +94,7 @@ harness/  eval/                                        # reference search implem
 - `tailwindcss@4`, `@tailwindcss/vite`.
 - `vitest`, `tsx`, `gray-matter`.
 
-**Optional dev, for visual QA:** `@playwright/test`, `@axe-core/playwright`. They download browsers, so install them only if the team agrees.
+**Optional dev, for visual QA:** `@playwright/test`, `@axe-core/playwright`. They download browsers, so install them only if the author agrees.
 
 **Not in the competition build:** `@xyflow/react`, any LLM SDK, any toast or command-palette library. The palette is a Radix Dialog with a list; toasts are one `aria-live` region.
 
@@ -478,7 +478,7 @@ Screenshots taken during QA go in `qa/`, which is git-ignored and never zipped.
 
 ## Engineering rules
 13. Keep dependencies minimal. Ask before adding a runtime package above 100 KB minified.
-14. Cross-platform scripts only (the team uses Windows). No bash-only commands.
+14. Cross-platform scripts only (the author uses Windows). No bash-only commands.
 15. One feature per session, named by its MVP_SCOPE.md id (e.g. "P0-04 result rows per UI_SPEC §4").
 ```
 

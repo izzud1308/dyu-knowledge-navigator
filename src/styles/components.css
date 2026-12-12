@@ -258,7 +258,8 @@
 /* Result list */
 .nv-results { background: var(--bg-surface); border: 1px solid var(--border-hairline); border-radius: var(--radius-lg); overflow: hidden; }
 .nv-result { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 8px; padding: 18px 20px 16px; border-top: 1px solid var(--border-hairline); }
-.nv-result:first-child { border-top: 0; }
+.nv-results > :first-child, .nv-results > :first-child > .nv-result { border-top: 0; }
+.nv-results > [role="listitem"] { display: block; }
 .nv-result:hover, .nv-result.is-hover { background: var(--ink-25); }
 .nv-result.is-selected { background: var(--jade-50); box-shadow: inset 2px 0 0 var(--brand); }
 .nv-result__head { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
@@ -327,8 +328,8 @@
   min-width: 92px; padding: 8px 12px; border-radius: var(--radius-md);
   background: var(--bg-surface); border: 1px solid var(--ink-300);
 }
-.nv-node__zh { font: 600 14px/20px var(--font-sans); color: var(--text-primary); white-space: nowrap; }
-.nv-node__en { font: 400 11px/14px var(--font-sans); color: var(--text-tertiary); white-space: nowrap; }
+.nv-node__zh { font: 600 14px/20px var(--font-sans); color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.nv-node__en { font: 400 11px/14px var(--font-sans); color: var(--text-tertiary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .nv-node.is-current { border: 2px solid var(--brand); background: var(--jade-50); padding: 7px 11px; }
 .nv-node--ai { border-style: dashed; border-color: var(--pencil-500); background: var(--pencil-50); }
 .nv-edge { fill: none; stroke-width: 1.5; }
@@ -342,6 +343,7 @@
 .nv-legend__item { display: inline-flex; align-items: center; gap: 6px; }
 .nv-legend__line { width: 22px; height: 0; border-top: 1.5px solid var(--ink-700); }
 .nv-legend__line--pencil { border-top: 1.5px dashed var(--pencil-500); }
+.nv-legend__line--dotted { border-top: 1.5px dotted var(--ink-700); }
 .nv-legend__line--official { border-top: 2px solid var(--jade-700); }
 
 /* Stepper */
@@ -375,6 +377,8 @@
 .nv-banner--restricted .nv-icon { color: var(--rust-700); }
 .nv-banner--error { background: var(--red-50); border-color: var(--red-300); color: var(--red-700); }
 .nv-banner--error .nv-icon { color: var(--red-700); }
+.nv-banner--semantic { background: var(--jade-50); border-color: var(--jade-200); color: var(--jade-800); }
+.nv-banner--semantic .nv-icon { color: var(--jade-700); }
 
 /* Empty and loading */
 .nv-empty { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 520px; }
@@ -431,3 +435,9 @@
 .nv-switch.is-on { background: var(--action); }
 .nv-switch.is-on::after { left: 18px; }
 .nv-switch.is-disabled { background: var(--ink-150); }
+
+/* Narrow screens: one-line chips and mode labels wrap rather than widening their column (P0-2). */
+@media (max-width: 559.98px) {
+  .nv-qchip { white-space: normal; height: auto; min-height: 28px; padding-top: 4px; padding-bottom: 4px; text-align: left; max-width: 100%; }
+  .nv-mode { white-space: normal; }
+}

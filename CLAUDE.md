@@ -36,5 +36,5 @@
 
 ## Engineering rules
 13. Keep dependencies minimal. Ask before adding a runtime package above 100 KB minified.
-14. Cross-platform scripts only (the team uses Windows). No bash-only commands.
+14. Cross-platform scripts only (the author uses Windows). No bash-only commands.
 15. One feature per session, named by its MVP_SCOPE.md id (e.g. "P0-04 result rows per UI_SPEC §4").

@@ -81,9 +81,9 @@ All additions are labelled synthetic or original, and every one is listed in DEM
 | Addition | Why it is needed | Label |
 | --- | --- | --- |
 | R37 數位影像處理｜影像增強：直方圖與直方圖等化 (12 slides, 114-2) | Only one resource (R31) covered the technique; one search result is not a demonstration | Synthetic demo content |
-| Figure for R37 slide 8: a team-made night scene, before and after equalization, with histograms | Makes the result visible to non-specialists. Computed with OpenCV `equalizeHist` on a synthetic image; nothing is drawn by hand. | Original, CC BY 4.0 |
+| Figure for R37 slide 8: an author-made night scene, before and after equalization, with histograms | Makes the result visible to non-specialists. Computed with OpenCV `equalizeHist` on a synthetic image; nothing is drawn by hand. | Original, CC BY 4.0 |
 | R38 contribution sample 用 Python 讓太暗的照片變清楚 (3 pages; PDF in `content/samples/`) | Closes the story: the student who found the knowledge shares her own note | Original (fictional student) |
-| Concepts K-HIST 直方圖 and K-ENHANCE 影像增強 | K-HIST is the bridge between Statistics and Image Processing. K-ENHANCE is the everyday entry point (對比度, contrast). | Team-curated |
+| Concepts K-HIST 直方圖 and K-ENHANCE 影像增強 | K-HIST is the bridge between Statistics and Image Processing. K-ENHANCE is the everyday entry point (對比度, contrast). | Curated by the author |
 | 4 curated edges: K-HIST part_of K-DESCSTAT; K-HIST → K-HISTEQ; K-HISTEQ part_of K-ENHANCE; K-FREQFILT part_of K-ENHANCE | Textbook-standard relations | Curated |
 | Provenance value `bibliographic` for textbook records (R16, R17) | The Phase 3 catalog used "metadata", which is not in the schema's enum | Schema fix |
 
@@ -150,7 +150,7 @@ The test queries were fixed **before** any text was written (harness/queries.jso
 
 ### Results (keyword + concept mode; 5 resources, 15 matching passages)
 1. R37 · 投影片 3 / 12 「灰階影像與像素值」 · 數位影像處理 · 114-2 · 合成示範
-2. R31 · 第 4 頁 / 4 「什麼時候用哪一種？」 · 數位影像處理 · 115-1 · 團隊原創 (學生筆記：黃同學（虛構）)
+2. R31 · 第 4 頁 / 4 「什麼時候用哪一種？」 · 數位影像處理 · 115-1 · 作者原創 (學生筆記：黃同學（虛構）)
 3. R30 · 投影片 6 / 10 「只調亮度、不改變顏色」 · 色彩學 · 114-2 · 合成示範
 4. R18 · 投影片 10 / 12 · 工程數學 (weak match)
 5. R34 · 投影片 7 / 10 · 統計學(一) (weak match)
@@ -481,7 +481,7 @@ All changes are general fixes, logged for transparency. Every run is kept in `ev
 | Failures | Host blocked → 「關鍵字＋概念（語意模型無法載入）」 and About row 1 「未啟用」; a wrong file → refused before caching; switch on → 「關鍵字＋概念（已關閉語意模型）」 and no download |
 | Phone layout (emulated 390 × 844) | No horizontal overflow; bottom tab bar; stacked rows |
 
-**Deployed site (11 Dec, 23:00, GitHub Pages, the team's Chrome 158, 8 cores):** after consent (D-71) the 135 MB model downloaded and was checked in 14 s and was ready in 21 s; the main query gave the same list and excerpts as above; the whole contribution demo ran through the interface (sample PDF → suggestions → license → submit → reviewer checklist → approve) and the new note was then first for Q23 and for the main query in hybrid mode, with no console errors. `scripts/route-check.mjs` visits all 23 routes in both languages at 1280 × 720 and 390 × 844 with no untranslated key, overflow or page error.
+**Deployed site (11 Dec, 23:00, GitHub Pages, the author's Chrome 158, 8 cores):** after consent (D-71) the 135 MB model downloaded and was checked in 14 s and was ready in 21 s; the main query gave the same list and excerpts as above; the whole contribution demo ran through the interface (sample PDF → suggestions → license → submit → reviewer checklist → approve) and the new note was then first for Q23 and for the main query in hybrid mode, with no console errors. `scripts/route-check.mjs` visits all 23 routes in both languages at 1280 × 720 and 390 × 844 with no untranslated key, overflow or page error.
 
 **Still pending:** real phones (iPhone Safari and a mid-range Android, especially memory), Safari and Firefox on desktop, and a slow network.
 
@@ -491,7 +491,7 @@ All changes are general fixes, logged for transparency. Every run is kept in `ev
 1b. **Hybrid regressions:** Q02 (short textbook records outrank slides) and the 記帳 expansion (C-ACC1, E-ACC5).
 2. **Weak word matches:** results 4–5 of the main query are weak in keyword mode. Check them again in hybrid mode before recording.
 3. **Open-licensed excerpts:** R05, R08 and R11 need verbatim text at assembly.
-4. **Human review:** all authored text needs a technical check by the team (accounting, device physics, image processing).
+4. **Human review:** all authored text needs a technical check by the author (accounting, device physics, image processing).
 5. **Illustrative AI numbers on the artboards** are labelled 示意 (relation scores and similarity) until the build computes them.
 6. **PPTX and DOCX** are recommendations, not MVP features.
 7. **English questions and excerpts:** in keyword + concept mode an English question gets source excerpts only when the Chinese passage shares a Latin term (Q25 does, through PVD and CVD). Q04, Q07, Q10, Q11 and C-IMG4 list the right Chinese resources but show no excerpt panel. Embeddings do not change this (excerpts are extractive); the build may add the glossary terms to the excerpt scoring.

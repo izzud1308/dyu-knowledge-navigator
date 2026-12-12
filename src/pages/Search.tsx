@@ -7,14 +7,14 @@ import { Icon } from '../components/ui/Icon';
 import { useT } from '../i18n/t';
 import { useSettings } from '../store/settings';
 import { useData, ensureVectors } from '../data/store';
-import { useModel, embedQuery, modelPct } from '../search/model';
+import { useModel, embedQuery, modelPct, consentAndStart } from '../search/model';
 import { runSearch, type Row, type SearchView, type CoreFilters } from '../search/engine';
 import { RERANK_MS } from '../search/config';
 import { SearchMode } from '../components/search/SearchMode';
 import { ResultItem } from '../components/search/ResultItem';
 import { EvidencePanel } from '../components/search/EvidencePanel';
 import { tpl } from '../components/common/tpl';
-import { ConsentCard } from '../components/search/ConsentCard';
+import { ConsentCard, useConsentDismissed } from '../components/search/ConsentCard';
 import { useCollections } from '../store/collections';
 import { TYPE_ICON } from '../components/ui/Icon';
 import { ProvenanceBadge, LicenseBadge, AccessBadge } from '../components/common/Badges';
@@ -186,8 +186,8 @@ export default function SearchPage() {
                 <div className="nv-empty"><p className="nv-empty__title">{t('state.noFilterResults')}</p><button className="nv-btn nv-btn--secondary" type="button" onClick={() => setParams(new URLSearchParams({ q, lang: '', sem: '' }))}>{t('filter.clearAll')}</button></div>
               ) : (
                 <div className="nv-results" role="list" aria-label={t('a11y.results')}>
-                  {visible.map((r, i) => <ResultItem key={r.key} ref={(el) => { if (el) rowRefs.current.set(r.key, el); else rowRefs.current.delete(r.key); }} row={r} q={q} selected={i === selected} pos={i + 1} count={rows.length} onSelect={() => setSelected(i)} />)}
-                  {view.stubs.map((m) => <StubRow key={m.id} meta={m} />)}
+                  {visible.map((r, i) => <div role="listitem" key={r.key}><ResultItem ref={(el) => { if (el) rowRefs.current.set(r.key, el); else rowRefs.current.delete(r.key); }} row={r} q={q} selected={i === selected} pos={i + 1} count={rows.length} onSelect={() => setSelected(i)} /></div>)}
+                  {view.stubs.map((m) => <div role="listitem" key={m.id}><StubRow meta={m} /></div>)}
                 </div>)}
               {!showAll && rows.length > 6 && <div className="flex justify-center" style={{ marginTop: 14 }}><button className="nv-btn nv-btn--secondary" type="button" onClick={() => setShowAll(true)}>{t(group === 'passage' ? 'results.passageMore' : 'results.more', { n: rows.length - 6 })}</button></div>}
             </div>
@@ -221,11 +221,19 @@ function StubRow({ meta }: { meta: any }) {
 
 function WeakState({ view }: { view: SearchView }) {
   const t = useT(); const ui = useSettings((s) => s.ui);
-  const atlas = useData((s) => s.engine?.atlas);
+  const engine = useData((s) => s.engine); const list = useData((s) => s.resourceList);
+  const status = useModel((s) => s.status); const cardDismissed = useConsentDismissed();
+  // Coverage counts only courses (and their colleges) that have demo material, not the whole atlas (P0-4).
+  const courses = new Set(list.map((r) => r.meta.course_id).filter((id) => id && engine?.meta.courseById[id]));
+  const colleges = new Set([...courses].map((id) => engine?.meta.unitById[engine.meta.courseById[id].unit_id]?.college_id).filter(Boolean));
   return (
     <div className="nv-empty" style={{ maxWidth: 640 }}>
       <p className="nv-empty__title">{t('state.weak.title')}</p>
-      <p className="nv-empty__body">{t('state.weak.body', { q: view.q, c: atlas?.colleges.length ?? 0, n: atlas?.courses.length ?? 0 })}</p>
+      <p className="nv-empty__body">{t('state.weak.body', { q: view.q, c: colleges.size, n: courses.size })}</p>
+      {((status === 'consent' && cardDismissed) || status === 'off') && <div className="nv-banner nv-banner--semantic" role="note" style={{ alignItems: 'center', flexWrap: 'wrap' }}><Icon name="Info" /><span className="body-s" style={{ flex: '1 1 240px' }}>{t('state.weak.semOff')}</span>
+        <button type="button" className="nv-btn nv-btn--primary nv-btn--sm" onClick={consentAndStart}>{t('state.weak.semOn')}</button></div>}
+      {status === 'failed' && <div className="nv-banner" role="note" style={{ alignItems: 'center', flexWrap: 'wrap' }}><Icon name="Info" /><span className="body-s" style={{ flex: '1 1 240px' }}>{t('state.weak.semFailed')}</span>
+        <Link className="nv-btn nv-btn--secondary nv-btn--sm" to="/settings">{t('state.weak.semSettings')}</Link></div>}
       {view.related.length > 0 && <div className="flex flex-wrap items-center gap-2" style={{ margin: '12px 0' }}><span className="body-s">{t('state.weak.related')}</span>
         {view.related.map((c) => <Link key={c.id} className="nv-qchip nv-qchip--concept" to={`/concept/${c.id}`} style={{ paddingRight: 10 }}>{ui === 'zh' ? c.zh : c.en}</Link>)}</div>}
       <div className="flex flex-wrap gap-2" style={{ marginTop: 12 }}>

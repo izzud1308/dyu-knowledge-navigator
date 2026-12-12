@@ -1,0 +1,347 @@
+{
+ "about": "Held-out evaluation set (D-77). Written on 2026-12-12 during the independent audit, before any of these questions was run. Expected answers were chosen from the corpus topic map (resource titles and concept tags), not from results. This set is never used to tune τ, boosts, the glossary or any other parameter; tuning uses harness/queries.json only.",
+ "metrics": "Answerable questions (rel not empty): a right answer is any resource in rel; success@1 and success@3 count questions whose first or top three listed results include one. Off-topic questions N01–N11 (rel empty): the right outcome is no answer (the evidence gate fails or nothing is listed). Edge case B01 is reported separately.",
+ "queries": [
+  {
+   "id": "P01",
+   "persona": "P-CHEN",
+   "query": "為什麼加了雜質，半導體就比較會導電？",
+   "rel": [
+    "R06",
+    "R07",
+    "R21",
+    "R17",
+    "R36"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P02",
+   "persona": "P-CHEN",
+   "query": "電晶體開關的門檻電壓要怎麼算？",
+   "rel": [
+    "R01",
+    "R03",
+    "R04",
+    "R22",
+    "R13"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P03",
+   "persona": "P-CHEN",
+   "query": "晶片上的電路圖案是怎麼做出來的？",
+   "rel": [
+    "R20"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P04",
+   "persona": "P-CHEN",
+   "query": "鍍膜機台要怎麼抽真空、怎麼找漏氣？",
+   "rel": [
+    "R12",
+    "R09",
+    "R10"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P05",
+   "persona": "P-CHEN",
+   "query": "客戶先付錢、服務還沒提供，帳要怎麼記？",
+   "rel": [
+    "R25",
+    "R26"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P06",
+   "persona": "P-CHEN",
+   "query": "資產等於負債加權益是什麼意思？",
+   "rel": [
+    "R23",
+    "R26",
+    "R27"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P07",
+   "persona": "P-CHEN",
+   "query": "為什麼印出來的顏色跟螢幕上看到的不一樣？",
+   "rel": [
+    "R30"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P08",
+   "persona": "P-CHEN",
+   "query": "AI 畫圖是怎麼做到的？",
+   "rel": [
+    "R32"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P09",
+   "persona": "P-CHEN",
+   "query": "怎麼用程式把很多筆交易資料整理成表格？",
+   "rel": [
+    "R29"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P10",
+   "persona": "P-CHEN",
+   "query": "平均數會不會被極端值影響？",
+   "rel": [
+    "R34"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P11",
+   "persona": "P-CHEN",
+   "query": "怎麼把一個訊號拆成不同頻率的成分？",
+   "rel": [
+    "R18",
+    "R19",
+    "R31"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P12",
+   "persona": "P-CHEN",
+   "query": "做 App 介面的時候要檢查哪些好不好用的問題？",
+   "rel": [
+    "R33"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "P13",
+   "persona": "P-CHEN",
+   "query": "公司要怎麼避免員工自己核准自己的付款？",
+   "rel": [
+    "R28"
+   ],
+   "kind": "paraphrase-zh"
+  },
+  {
+   "id": "E01",
+   "persona": "P-LINH",
+   "query": "why does adding impurities make silicon conduct better",
+   "rel": [
+    "R06",
+    "R07",
+    "R21",
+    "R17",
+    "R36"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "E02",
+   "persona": "P-LINH",
+   "query": "how are circuit patterns transferred onto a wafer",
+   "rel": [
+    "R20",
+    "R21"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "E03",
+   "persona": "P-LINH",
+   "query": "sputtering vs evaporation for thin films",
+   "rel": [
+    "R09",
+    "R10",
+    "R21"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "E04",
+   "persona": "P-LINH",
+   "query": "what does assets = liabilities + equity mean",
+   "rel": [
+    "R23",
+    "R26",
+    "R27"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "E05",
+   "persona": "P-LINH",
+   "query": "my photo looks flat and washed out, how do I boost the contrast",
+   "rel": [
+    "R37",
+    "R31"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "E06",
+   "persona": "P-LINH",
+   "query": "mean or median for skewed salary data",
+   "rel": [
+    "R34"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "E07",
+   "persona": "P-LINH",
+   "query": "how to find a leak in a vacuum chamber",
+   "rel": [
+    "R12"
+   ],
+   "kind": "english-to-zh"
+  },
+  {
+   "id": "K01",
+   "persona": "P-LINH",
+   "query": "histgram equalisation",
+   "rel": [
+    "R37",
+    "R31"
+   ],
+   "kind": "typo-short"
+  },
+  {
+   "id": "K02",
+   "persona": "P-CHEN",
+   "query": "mosfet vth",
+   "rel": [
+    "R01",
+    "R03",
+    "R04",
+    "R22",
+    "R13"
+   ],
+   "kind": "typo-short"
+  },
+  {
+   "id": "K03",
+   "persona": "P-CHEN",
+   "query": "CMYK",
+   "rel": [
+    "R30"
+   ],
+   "kind": "typo-short"
+  },
+  {
+   "id": "K04",
+   "persona": "P-CHEN",
+   "query": "pandas",
+   "rel": [
+    "R29"
+   ],
+   "kind": "typo-short"
+  },
+  {
+   "id": "K05",
+   "persona": "P-CHEN",
+   "query": "借方 貸方",
+   "rel": [
+    "R23",
+    "R24"
+   ],
+   "kind": "typo-short"
+  },
+  {
+   "id": "N01",
+   "persona": "P-CHEN",
+   "query": "宿舍網路要怎麼申請？",
+   "rel": [],
+   "kind": "negative-campus"
+  },
+  {
+   "id": "N02",
+   "persona": "P-CHEN",
+   "query": "圖書館週末幾點關門？",
+   "rel": [],
+   "kind": "negative-campus"
+  },
+  {
+   "id": "N03",
+   "persona": "P-CHEN",
+   "query": "怎麼申請清寒獎學金？",
+   "rel": [],
+   "kind": "negative-campus"
+  },
+  {
+   "id": "N04",
+   "persona": "P-CHEN",
+   "query": "學校附近有什麼好吃的餐廳？",
+   "rel": [],
+   "kind": "negative-campus"
+  },
+  {
+   "id": "N05",
+   "persona": "P-LINH",
+   "query": "how do I register for courses next semester",
+   "rel": [],
+   "kind": "negative-campus"
+  },
+  {
+   "id": "N06",
+   "persona": "P-CHEN",
+   "query": "期中考時間什麼時候公布？",
+   "rel": [],
+   "kind": "negative-campus"
+  },
+  {
+   "id": "N07",
+   "persona": "P-CHEN",
+   "query": "微積分的極限要怎麼算？",
+   "rel": [],
+   "kind": "negative-topic"
+  },
+  {
+   "id": "N08",
+   "persona": "P-CHEN",
+   "query": "供給與需求曲線是什麼？",
+   "rel": [],
+   "kind": "negative-topic"
+  },
+  {
+   "id": "N09",
+   "persona": "P-CHEN",
+   "query": "日文五十音怎麼背比較快？",
+   "rel": [],
+   "kind": "negative-topic"
+  },
+  {
+   "id": "N10",
+   "persona": "P-LINH",
+   "query": "how does photosynthesis work",
+   "rel": [],
+   "kind": "negative-topic"
+  },
+  {
+   "id": "N11",
+   "persona": "P-CHEN",
+   "query": "機器學習的過擬合是什麼？",
+   "rel": [],
+   "kind": "negative-topic"
+  },
+  {
+   "id": "B01",
+   "persona": "P-CHEN",
+   "query": "Python 的 for 迴圈怎麼寫？",
+   "rel": [],
+   "kind": "edge-case",
+   "note": "No resource teaches Python loops; R29 covers pandas for accounting data. The right outcome is no answer. Reported separately from N01–N11."
+  }
+ ]
+}

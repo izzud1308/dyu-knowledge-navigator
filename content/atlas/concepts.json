@@ -25,7 +25,7 @@
   "level": "intro",
   "definition_zh": "固體中電子可以佔據的能量範圍；導帶與價帶之間的能隙決定材料是導體、半導體或絕緣體。",
   "definition_en": "The ranges of energy electrons can occupy in a solid; the gap between the valence and conduction bands sets whether a material conducts.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-FERMI",
@@ -49,7 +49,7 @@
   "level": "intermediate",
   "definition_zh": "電子佔據機率為一半的能階，用來描述半導體中載子的多寡。",
   "definition_en": "The energy at which an electron state has a 50% chance of being occupied; it summarizes carrier populations in a semiconductor.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-DOPING",
@@ -77,7 +77,7 @@
   "level": "intro",
   "definition_zh": "在半導體中加入少量雜質原子，以控制電子或電洞的濃度。",
   "definition_en": "Adding small amounts of impurity atoms to a semiconductor to control its electron or hole concentration.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-NTYPE",
@@ -96,7 +96,7 @@
   "level": "intro",
   "definition_zh": "以施體雜質摻雜、電子為多數載子的半導體。",
   "definition_en": "A semiconductor doped with donors, in which electrons are the majority carriers.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-PTYPE",
@@ -115,7 +115,7 @@
   "level": "intro",
   "definition_zh": "以受體雜質摻雜、電洞為多數載子的半導體。",
   "definition_en": "A semiconductor doped with acceptors, in which holes are the majority carriers.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-PN",
@@ -140,7 +140,7 @@
   "level": "intermediate",
   "definition_zh": "p 型與 n 型半導體相接處，形成空乏區與內建電位。",
   "definition_en": "The boundary between p-type and n-type regions, where a depletion region and built-in potential form.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-MOSCAP",
@@ -166,7 +166,7 @@
   "level": "intermediate",
   "definition_zh": "金屬、氧化層與半導體疊成的電容結構，是理解 MOSFET 的基礎。",
   "definition_en": "A metal–oxide–semiconductor stack that behaves as a capacitor; the basis for understanding the MOSFET.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-MOSFET",
@@ -185,7 +185,7 @@
   "level": "intermediate",
   "definition_zh": "以閘極電壓控制通道導電的電晶體，是積體電路最常用的元件。",
   "definition_en": "A transistor whose channel conduction is controlled by the gate voltage; the most common device in integrated circuits.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-VT",
@@ -210,7 +210,7 @@
   "level": "intermediate",
   "definition_zh": "MOSFET 通道開始形成強反轉、元件開始導通所需的閘極電壓。",
   "definition_en": "The gate voltage at which a MOSFET channel reaches strong inversion and the device starts to conduct.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-BODY",
@@ -232,7 +232,7 @@
   "level": "advanced",
   "definition_zh": "源極與基體之間的電壓使臨界電壓改變的現象。",
   "definition_en": "The shift in threshold voltage caused by a voltage between source and body.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-SUBTH",
@@ -254,7 +254,7 @@
   "level": "advanced",
   "definition_zh": "閘極電壓低於臨界電壓時仍存在的微小電流，隨閘極電壓呈指數變化。",
   "definition_en": "The small current that still flows below threshold, rising exponentially with gate voltage.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-SMALLSIG",
@@ -276,7 +276,7 @@
   "level": "intermediate",
   "definition_zh": "在工作點附近把電晶體近似成線性元件的電路模型。",
   "definition_en": "A linear circuit model of a transistor around its operating point.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-CMOSINV",
@@ -294,7 +294,7 @@
   "level": "intermediate",
   "definition_zh": "由一顆 nMOS 與一顆 pMOS 組成、輸出與輸入相反的基本邏輯閘。",
   "definition_en": "The basic logic gate made of one nMOS and one pMOS transistor, whose output is the inverse of its input.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-TFDEP",
@@ -316,7 +316,7 @@
   "level": "intro",
   "definition_zh": "在基板表面形成奈米到微米厚度材料層的製程總稱。",
   "definition_en": "The family of processes that form nanometre- to micrometre-thick layers of material on a substrate.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-CVD",
@@ -337,7 +337,7 @@
   "level": "intermediate",
   "definition_zh": "氣相前驅物在基板表面發生化學反應而成膜的方法。",
   "definition_en": "Deposition in which gaseous precursors react on the substrate surface to form a film.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-PVD",
@@ -360,7 +360,7 @@
   "level": "intermediate",
   "definition_zh": "以物理方式（如濺鍍、蒸鍍）把材料原子從來源移到基板上的方法。",
   "definition_en": "Deposition that moves atoms physically from a source to the substrate, as in sputtering or evaporation.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-ALD",
@@ -376,7 +376,7 @@
   "level": "advanced",
   "definition_zh": "以兩種前驅物交替、每次只長一層原子的自限制沉積法。",
   "definition_en": "A self-limiting method that alternates two precursors and grows one atomic layer per cycle.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-VACUUM",
@@ -401,7 +401,7 @@
   "level": "intro",
   "definition_zh": "提供並維持低壓環境的腔體、幫浦與量測設備。",
   "definition_en": "The chambers, pumps and gauges that create and hold a low-pressure environment.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-LITHO",
@@ -422,7 +422,7 @@
   "level": "intermediate",
   "definition_zh": "用光把光罩圖案轉移到光阻上的製程。",
   "definition_en": "The process that transfers a mask pattern onto photoresist with light.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-ETCH",
@@ -445,7 +445,7 @@
   "level": "intermediate",
   "definition_zh": "把沒有被光阻保護的材料去除的製程。",
   "definition_en": "The process that removes material not protected by photoresist.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-PACKAGE",
@@ -464,7 +464,7 @@
   "level": "intro",
   "definition_zh": "把晶片封進保護外殼並測試其功能的後段製程。",
   "definition_en": "Back-end steps that enclose chips in a protective package and test them.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-FOURIER",
@@ -487,7 +487,7 @@
   "level": "intermediate",
   "definition_zh": "把訊號分解成不同頻率的正弦波來分析的方法。",
   "definition_en": "Analysing a signal by decomposing it into sinusoids of different frequencies.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-ENHANCE",
@@ -516,7 +516,7 @@
   "level": "intro",
   "definition_zh": "調整影像的亮度、對比或清晰度，讓細節更容易看清楚的處理方法總稱。",
   "definition_en": "Methods that adjust an image's brightness, contrast or sharpness so its details are easier to see.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-FREQFILT",
@@ -539,7 +539,7 @@
   "level": "intermediate",
   "definition_zh": "先把影像轉到頻率域，再保留或削弱特定頻率成分的處理方法。",
   "definition_en": "Processing an image in the frequency domain by keeping or weakening selected frequency components.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-HISTEQ",
@@ -560,7 +560,7 @@
   "level": "intro",
   "definition_zh": "依灰階值的累積分布重新對應亮度，讓像素在整個灰階範圍分布得更平均，以提高對比。",
   "definition_en": "Remapping grey levels through their cumulative distribution so pixel values spread across the full range, raising contrast.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-COLOR",
@@ -588,7 +588,7 @@
   "level": "intro",
   "definition_zh": "用數值描述顏色的方式，例如螢幕用的 RGB、印刷用的 CMYK，以及依色相、彩度、明度描述的 HSV。",
   "definition_en": "Ways of describing colour with numbers, such as RGB for screens, CMYK for print and HSV by hue, saturation and value.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-GENAI",
@@ -612,7 +612,7 @@
   "level": "intro",
   "definition_zh": "能根據學到的資料分布產生新文字、影像或聲音的 AI 模型。",
   "definition_en": "AI models that generate new text, images or audio from the data distribution they have learned.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-UXHEUR",
@@ -633,7 +633,7 @@
   "level": "intro",
   "definition_zh": "評估介面是否好用的經驗法則，例如讓使用者知道系統狀態、容易復原錯誤。",
   "definition_en": "Rules of thumb for judging whether an interface is easy to use, such as showing system status and making errors easy to undo.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-DT",
@@ -650,7 +650,7 @@
   "level": "intro",
   "definition_zh": "以使用者需求為中心，反覆經過同理、定義、發想、原型、測試的解題方法。",
   "definition_en": "A user-centred way of solving problems by cycling through empathizing, defining, ideating, prototyping and testing.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-ACCEQ",
@@ -669,7 +669,7 @@
   "level": "intro",
   "definition_zh": "資產等於負債加權益，是所有複式記帳的基礎。",
   "definition_en": "Assets equal liabilities plus equity: the basis of all double-entry bookkeeping.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-DEBCRED",
@@ -691,7 +691,7 @@
   "level": "intro",
   "definition_zh": "每筆交易同時記入借方與貸方、且金額相等的記帳規則。",
   "definition_en": "The rule that every transaction is recorded on both the debit and credit sides in equal amounts.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-JOURNAL",
@@ -713,7 +713,7 @@
   "level": "intro",
   "definition_zh": "依借貸法則把交易記錄在日記簿上的一筆記錄。",
   "definition_en": "A record of a transaction in the journal, following the debit and credit rules.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-ACCRUAL",
@@ -733,7 +733,7 @@
   "level": "intermediate",
   "definition_zh": "收入在賺得時、費用在發生時認列，而不是在收付現金時。",
   "definition_en": "Recognizing revenue when earned and expenses when incurred, rather than when cash moves.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-ADJ",
@@ -755,7 +755,7 @@
   "level": "intermediate",
   "definition_zh": "期末為了讓收入與費用落在正確期間而補記的分錄，例如預付、應計與折舊。",
   "definition_en": "Entries made at period end so revenue and expenses land in the right period, such as prepaids, accruals and depreciation.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-FS",
@@ -777,7 +777,7 @@
   "level": "intro",
   "definition_zh": "呈現企業財務狀況與經營成果的報表，例如資產負債表與綜合損益表。",
   "definition_en": "Reports of a company's financial position and performance, such as the balance sheet and income statement.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-AIS",
@@ -798,7 +798,7 @@
   "level": "intermediate",
   "definition_zh": "蒐集、處理並提供會計資訊的系統，包含交易循環與內部控制。",
   "definition_en": "Systems that collect, process and report accounting information, including transaction cycles and internal controls.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-PYDATA",
@@ -820,7 +820,7 @@
   "level": "intro",
   "definition_zh": "用 Python（例如 pandas）讀取、清理、彙總與繪製資料。",
   "definition_en": "Reading, cleaning, summarizing and plotting data with Python tools such as pandas.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-DESCSTAT",
@@ -842,7 +842,7 @@
   "level": "intro",
   "definition_zh": "用平均數、標準差與圖表摘要一組資料的特徵。",
   "definition_en": "Summarizing a dataset with measures such as the mean and standard deviation, and with charts.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  },
  {
   "id": "K-HIST",
@@ -866,6 +866,6 @@
   "level": "intro",
   "definition_zh": "把數值分成區間、以長條高度表示各區間資料個數的圖；累積相對次數則表示「小於等於某值」的資料比例。",
   "definition_en": "A chart that groups values into bins and shows how many fall in each; the cumulative relative frequency gives the share of values at or below each level.",
-  "definition_source": "team_authored"
+  "definition_source": "author_written"
  }
 ]

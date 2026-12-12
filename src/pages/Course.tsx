@@ -67,7 +67,7 @@ export default function CoursePage() {
             <span className="nv-badge nv-badge--official"><Icon name="Landmark" size={14} />{t('badge.officialCourse')}</span></div>
           {sourceLine && <p className="body-s" style={{ margin: '6px 0 0', color: 'var(--text-tertiary)' }}>{sourceLine}</p>}
         </div>
-        <div className="flex gap-2"><Link className="nv-btn nv-btn--primary" to={`/search?q=${encodeURIComponent(c.name_zh)}`}><Icon name="Search" />{t('course.search')}</Link>
+        <div className="flex flex-wrap gap-2"><Link className="nv-btn nv-btn--primary" to={`/search?q=${encodeURIComponent(c.name_zh)}`}><Icon name="Search" />{t('course.search')}</Link>
           <Link className="nv-btn nv-btn--secondary" to="/contribute/1"><Icon name="PenLine" />{t('course.share')}</Link></div>
       </div>
       <Tabs.Root value={tab} onValueChange={setTab}>

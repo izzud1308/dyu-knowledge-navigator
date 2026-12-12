@@ -151,7 +151,7 @@ All personas are fictional. Course names are verified DYU names (see DEMO_DATA_S
   - The top 3 resources answer the question, each with an exact slide or page.
   - At least two verbatim excerpts.
   - Tested in keyword + concept mode (DEMO_STRATEGY.md §4).
-- **Real or simulated:** retrieval is real. Materials are synthetic or team-original and labeled.
+- **Real or simulated:** retrieval is real. Materials are synthetic or author-original and labeled.
 
 ### S2 · An international student searching across languages
 - **Persona:** Linh (fictional), an international student from Vietnam in the Semiconductor program, whose course materials are mostly in Chinese. Her interface is set to English.
@@ -263,7 +263,7 @@ P0 = essential, P1 = supporting, P2 = optional (see MVP_SCOPE.md).
 | --- | --- | --- | --- |
 | FR-A1 | Explore hierarchy | All 7 colleges and verified units; demo coverage counts; empty units say "No demo resources yet" | P0 |
 | FR-A2 | Course page | Verified fields with a source link; concepts with provenance labels; resources by semester (timeline); related courses | P0 |
-| FR-A3 | Concept page | zh and en labels; a short definition with its citation or a "team-authored" label; a prerequisite and related-concept graph with a provenance legend; where it is taught; top resources | P0 |
+| FR-A3 | Concept page | zh and en labels; a short definition with its citation or an "author-written" label; a prerequisite and related-concept graph with a provenance legend; where it is taught; top resources | P0 |
 | FR-A4 | Coverage view | Concept × course matrix for a program; cells show resource counts and mapping provenance | P1 |
 | FR-A5 | Global atlas map | Graph of all concepts | P2 |
 
@@ -420,7 +420,7 @@ flowchart TD
 1. Every resource carries a **provenance** label and a **license**. There are no exceptions.
 2. Synthetic material is mapped to real course names only to show the architecture. It displays a banner: *"Synthetic demo content. Not official course material."*
 3. No real lecturer names appear on synthetic material. Instructors appear as "Demo lecturer (placeholder)".
-4. Metadata fields record their source: `verified` (official source), `curated` (team), `ai_suggested` or `confirmed` (by a human).
+4. Metadata fields record their source: `verified` (official source), `curated` (author), `ai_suggested` or `confirmed` (by a human).
 5. Restricted items never show content excerpts and are never passed to AI.
 
 ## 10. Out of scope

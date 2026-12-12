@@ -1,7 +1,7 @@
 # Copyright, Permission and Governance Framework
 
 Status: Phase 3, updated in Phase 4 · Date: 2026-12-11
-**Not legal advice.** This framework is a design proposal from a student team. A production service at DYU would need review by DYU's legal advisers, Academic Affairs, the Library and the Computer Center.
+**Not legal advice.** This framework is a design proposal from an individual student participant. A production service at DYU would need review by DYU's legal advisers, Academic Affairs, the Library and the Computer Center.
 
 ---
 
@@ -128,13 +128,13 @@ Restricted text is never scored, excerpted, sent in a prompt or citable. Each la
   - Off by default, and labeled when on.
   - Sends at most six passages, only from resources with `external_ai_ok: true`.
 - **What `external_ai_ok` allows:**
-  - Team-owned synthetic or original content under CC BY.
+  - Author-owned synthetic or original content under CC BY.
   - CC BY-SA open excerpts (e.g. Wikipedia).
   - **Never** NC-licensed material, DYU-internal or restricted material, or OpenStax content (which is not ingested at all).
 - **Provider terms matter:**
   - On Google's *unpaid* Gemini API tier, Google uses submitted content and responses to improve its products.
   - Google's API terms also set an 18+ age requirement.
-  - So the free tier is acceptable **only** for the synthetic or open demo passages above, operated by an adult team member. It is not acceptable for real student or lecturer content.
+  - So the free tier is acceptable **only** for the synthetic or open demo passages above, operated by the (adult) participant. It is not acceptable for real student or lecturer content.
   - A local model (e.g. through Ollama) keeps data on the laptop.
 - **Production:** a campus-hosted model, or a contract that forbids training on DYU data and sets data residency and retention. Decided by DYU IT and Legal.
 - **Keys:**
@@ -200,7 +200,7 @@ The full zh-TW and English string table is `docs/design/UI_COPY.md`. These are t
 | Where | 中文 | English |
 | --- | --- | --- |
 | Synthetic item banner | 合成示範內容，非官方課程教材。 | Synthetic demo content. Not official course material. |
-| Provenance badges | 官方公開資料／開放授權／團隊原創／合成示範／模擬串接 | Official public data / Open licensed / Original demo / Synthetic demo / Simulated integration |
+| Provenance badges | 官方公開資料／開放授權／作者原創／合成示範／模擬串接 | Official public data / Open licensed / Original demo / Synthetic demo / Simulated integration |
 | Simulated integration (tooltip) | 模擬串接：示範授課教師在教學平台分享教材的流程。 | Simulated integration: shows how a lecturer could share material from the LMS. |
 | AI-suggested field (dashed pencil style until a person confirms it) | AI 建議 {score} | AI suggestion {score} |
 | AI-inferred relation | AI 推論，待確認 | AI-inferred, unconfirmed |

@@ -120,7 +120,7 @@ export default function ConceptPage() {
             </>)}
             <div className="nv-legend flex flex-wrap items-center gap-4" style={{ marginTop: 12 }}>
               <span className="nv-legend__item"><span className="nv-legend__line" />{t('legend.curated')}</span>
-              <span className="nv-legend__item"><span className="nv-legend__line nv-legend__line--pencil" />{t('legend.ai')}</span>
+              <span className="nv-legend__item"><span className="nv-legend__line nv-legend__line--dotted" />{t('legend.related')}</span>
             </div>
             <p className="body-s" style={{ margin: '8px 0 0', color: 'var(--text-tertiary)' }}>{t('graph.aiNone')}</p>
           </section>

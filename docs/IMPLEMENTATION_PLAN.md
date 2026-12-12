@@ -66,7 +66,7 @@ flowchart TB
 ### Repository layout
 ```
 dyu-knowledge-navigator/
-├─ README.md                  # run, real vs simulated, licenses, team
+├─ README.md                  # run, real vs simulated, licenses, participant
 ├─ CLAUDE.md                  # rules for Claude Code (see §6)
 ├─ package.json · package-lock.json · .nvmrc · .gitattributes · .env.example
 ├─ vite.config.ts · tsconfig.json · index.html · tailwind/postcss config
@@ -228,7 +228,7 @@ Phase 3 `CLAUDE.md` rules (superseded):
 5. Label anything simulated in the UI, using the strings in GOVERNANCE.md §10.
 6. Do not describe keyword matching as semantic. Use the mode indicator states exactly: "Keyword + concepts", "Hybrid".
 7. Keep dependencies minimal. Ask before adding a package above 100 KB minified.
-8. Use only cross-platform scripts: no bash-only commands, because the team uses Windows.
+8. Use only cross-platform scripts: no bash-only commands, because the author uses Windows.
 
 **Suggested session pattern:**
 - One feature per session, following MVP_SCOPE.md ids, e.g. "Implement P0-03 per AI_ARCHITECTURE.md §5".

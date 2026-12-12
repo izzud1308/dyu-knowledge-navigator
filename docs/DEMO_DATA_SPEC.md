@@ -1,12 +1,12 @@
 # Demo Dataset Specification
 
-Status: Phase 3, updated in Phase 4 · Date: 2026-12-11 · Owner: team (content authoring on 11–13 Dec, see CLAUDE_CODE_HANDOFF.md §11)
+Status: Phase 3, updated in Phase 4 · Date: 2026-12-11 · Owner: the author (content authoring on 11–13 Dec, see CLAUDE_CODE_HANDOFF.md §11)
 
 ## 1. Rules
 
 1. **Real where it is public.** College, unit and course names come only from official public sources checked in Phase 1 or Phase 3. Each record keeps its source URL.
 2. **Course materials are never presented as official.**
-   - Demo materials are either open-licensed excerpts used under their licenses, the team's own original notes, or synthetic material written by the team.
+   - Demo materials are either open-licensed excerpts used under their licenses, the author's own original notes, or synthetic material written by the author.
    - Synthetic material is mapped to real course names only to show how the system works. It always carries the banner *「合成示範內容，非官方課程教材」/ "Synthetic demo content. Not official course material."*
 3. **No real people on synthetic content.**
    - Instructors appear as placeholders (示範教師 A / Demo Lecturer A).
@@ -18,7 +18,7 @@ Status: Phase 3, updated in Phase 4 · Date: 2026-12-11 · Owner: team (content 
 6. **Meaningful search.**
    - Every test query in EVALUATION_PLAN.md has at least two relevant resources.
    - The corpus includes realistic distractors, such as "materiality threshold" in accounting, which must not match "threshold voltage".
-7. **Technical accuracy.** Every synthetic or original item is checked by a team member against an open reference before it ships (§9).
+7. **Technical accuracy.** Every synthetic or original item is to be checked by the author against an open reference before it ships (§9); until then it says "needs a human technical review".
 
 ## 2. Coverage summary
 
@@ -113,7 +113,7 @@ No syllabus prerequisite fields were collected, so no relation is labeled `prere
 
 ## 5. Concepts (`concepts.json`)
 
-Aliases below are the minimum. Authors may add more. Each concept needs a one- or two-sentence definition in each language, marked `team_authored`.
+Aliases below are the minimum. Authors may add more. Each concept needs a one- or two-sentence definition in each language, marked `author_written`.
 
 | Id | 中文 | English | Key aliases and symbols | Domain | Level |
 | --- | --- | --- | --- | --- | --- |
@@ -191,7 +191,7 @@ Aliases below are the minimum. Authors may add more. Each concept needs a one- o
 `relate.ts` proposes additional `ai_inferred` edges. They are shown dashed, with their score and the evidence passages. Do not hand-write AI scores.
 
 ### Course → concept coverage (`course_concepts.json`)
-Prototype provenance is `curated`, with the UI note "Team-curated from the course title; syllabus not checked".
+Prototype provenance is `curated`, with the UI note "Curated by the author from the course title; syllabus not checked".
 
 | Course | Concepts |
 | --- | --- |
@@ -223,7 +223,7 @@ Prototype provenance is `curated`, with the UI note "Team-curated from the cours
 **Column key:**
 - **Prov.:**
   - SYN = synthetic_demo
-  - ORI = original_demo (the team's own notes, written as a student would)
+  - ORI = original_demo (the author's own notes, written as a student would)
   - OPEN = open_licensed
   - SIM = simulated_integration
 - **Access:**
@@ -232,10 +232,10 @@ Prototype provenance is `curated`, with the UI note "Team-curated from the cours
   - crs = course_restricted
 - **Size:** slides (s) or pages (p).
 
-All team-owned items (SYN, ORI, SIM) are © the team. Licensing:
+All author-owned items (SYN, ORI, SIM) are © the author. Licensing:
 - SYN items use CC BY 4.0.
 - Each ORI item uses the license its fictional contributor "chose", as shown in the table.
-- ORI notes are shown with a fictional student author from an allow-list (e.g. 張同學（虛構）), as 「學生筆記：張同學（虛構）」. Their provenance badge still reads 團隊原創 / Original demo (Phase 4).
+- ORI notes are shown with a fictional student author from an allow-list (e.g. 張同學（虛構）), as 「學生筆記：張同學（虛構）」. Their provenance badge still reads 作者原創 / Original demo (Phase 4).
 - SIM items show the license and access a lecturer would set. This is part of the simulation and is explained on the About page.
 
 | Id | Title | Type | Course · Sem | Lang | Size | Prov. | License | Access | Concepts | Must contain (for test queries) |
@@ -266,17 +266,17 @@ All team-owned items (SYN, ORI, SIM) are © the team. Licensing:
 | R24 | 分錄練習筆記 | note | AIM-ACC1 · 113-1 | zh | 4 p | ORI | CC BY 4.0 | pub | K-JOURNAL, K-DEBCRED | Contributor shown as "graduated 2025 (fictional)" |
 | R25 | 初級會計(二)｜調整分錄練習 | exercises | AIM-ACC2 · 113-2 | zh | 5 p | SYN | CC BY 4.0 | pub | K-ADJ, K-ACCRUAL | 預付、應計、折舊 adjustments |
 | R26 | Introduction to Financial Accounting: Study Guide | study_guide | AIM-ACC1 · 115-1 | en | 6 p | ORI | CC BY 4.0 | pub | K-ACCEQ, K-FS, K-ACCRUAL, K-ADJ | One page on adjusting entries (for Q08). Must also mention "materiality threshold" (distractor for Q01) |
-| R27 | OpenStax *Principles of Accounting, Volume 1: Financial Accounting* | oer | external | en | record | OPEN | LINK-ONLY (book: CC BY-NC-SA 4.0) | pub | K-FS, K-ACCEQ | **Not ingested**; team-written description only |
+| R27 | OpenStax *Principles of Accounting, Volume 1: Financial Accounting* | oer | external | en | record | OPEN | LINK-ONLY (book: CC BY-NC-SA 4.0) | pub | K-FS, K-ACCEQ | **Not ingested**; author-written description only |
 | R28 | 會計資訊系統｜交易循環與內部控制 | slides | AIM-AIS · 114-2 | zh | 10 s | SYN | CC BY 4.0 | pub | K-AIS, K-JOURNAL | |
 | R29 | 人工智慧與Python｜用 pandas 整理會計資料 | slides | AIM-AIPY · 115-1 | zh | 10 s | SYN | CC BY 4.0 | pub | K-PYDATA, K-AIS, K-DESCSTAT, K-HIST | Code snippets as text; groupby on journal data; slide 8: histogram of amounts |
 | R30 | 色彩學｜色彩模型 RGB、CMYK 與 HSV | slides | MDC-COLOR · 114-2 | zh | 10 s | SYN | CC BY 4.0 | pub | K-COLOR | |
 | R31 | 數位影像處理｜直方圖等化與頻域濾波筆記 | note | MDC-DIP · 115-1 | zh | 4 p | ORI | CC BY 4.0 | pub | K-HISTEQ, K-FREQFILT, K-FOURIER, K-HIST | s_k = (L−1) Σ p_r(r_j); p.4 「整張照片太暗、對比度低：先試直方圖等化。」 (demo excerpt) |
 | R32 | 生成式AI原理與應用｜擴散模型與 Transformer 入門 | slides | AIID-GENAI · 115-1 | zh | 10 s | SYN | CC BY 4.0 | pub | K-GENAI | |
-| R33 | Usability Heuristics Checklist for AI Interfaces | study_guide | AIID-UIUX · 115-1 | en | 3 p | ORI | CC BY 4.0 | pub | K-UXHEUR, K-DT | Team's own wording; no copied checklist text |
+| R33 | Usability Heuristics Checklist for AI Interfaces | study_guide | AIID-UIUX · 115-1 | en | 3 p | ORI | CC BY 4.0 | pub | K-UXHEUR, K-DT | The author's own wording; no copied checklist text |
 | R34 | 統計學(一)｜敘述統計與資料視覺化 | slides | AIM-STAT1 · 114-1 | zh | 10 s | SYN | CC BY 4.0 | pub | K-DESCSTAT, K-HIST | Slides 4–6: frequency table, histogram, cumulative relative frequency |
 | R35 | MOSFET 次臨界導通與基體效應筆記 (second sample file) | note | EE-ELEC2 · 115-1 | zh | 3 p (PDF) | ORI | CC BY-NC 4.0 when submitted | **Not indexed** until approved | K-SUBTH, K-BODY, K-VT | Kept for regression Q22 (a math-heavy PDF); not used in the video |
-| R36 | OpenStax *University Physics Volume 3*, §9.6 "Semiconductors and Doping" | oer | external | en | record | OPEN | LINK-ONLY (book: CC BY-NC-SA 4.0, checked 2026-12-12) | pub | K-DOPING | **Not ingested**; team-written description only |
-| R37 | 數位影像處理｜影像增強：直方圖與直方圖等化 | slides | MDC-DIP · 114-2 | zh | 12 s + 1 figure | SYN | CC BY 4.0 | pub | K-ENHANCE, K-HIST, K-HISTEQ, K-COLOR | *Added in the Phase 4 revision (D-58).* Slide 8 figure: team-made synthetic night scene equalized with OpenCV (pixels 14–69 before, 0–255 after). Demo top result. |
+| R36 | OpenStax *University Physics Volume 3*, §9.6 "Semiconductors and Doping" | oer | external | en | record | OPEN | LINK-ONLY (book: CC BY-NC-SA 4.0, checked 2026-12-12) | pub | K-DOPING | **Not ingested**; author-written description only |
+| R37 | 數位影像處理｜影像增強：直方圖與直方圖等化 | slides | MDC-DIP · 114-2 | zh | 12 s + 1 figure | SYN | CC BY 4.0 | pub | K-ENHANCE, K-HIST, K-HISTEQ, K-COLOR | *Added in the Phase 4 revision (D-58).* Slide 8 figure: author-made synthetic night scene equalized with OpenCV (pixels 14–69 before, 0–255 after). Demo top result. |
 | R38 | 用 Python 讓太暗的照片變清楚：直方圖等化實作筆記 (contribution sample) | note | AIM-AIPY · 115-1 | zh | 3 p (PDF) | ORI | Chosen in the demo (CC BY-NC 4.0) | **Not indexed** until approved | K-HISTEQ, K-HIST, K-PYDATA, K-COLOR | *Added in the Phase 4 revision.* Used live in S5 by P-CHEN; code checked by running it |
 
 **Counts:**
@@ -291,7 +291,7 @@ All team-owned items (SYN, ORI, SIM) are © the team. Licensing:
 
 | Source | License or terms | Handling |
 | --- | --- | --- |
-| MIT OpenCourseWare 6.012 (R05) | CC BY-NC-SA 4.0. OCW's terms also allow AI training only with attribution, non-commercial use and ShareAlike. | Excerpt ≤ 6 pages from MIT-authored lecture notes. Skip any page marked as third-party content. Attribution in OCW's citation format: "[Instructor]. 6.012 Microelectronic Devices and Circuits. [Term]. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu. License: Creative Commons BY-NC-SA." Verify the format and term on the course page. The excerpt and its chunks are shared under CC BY-NC-SA 4.0. `external_ai_ok: false`. The team should confirm it is comfortable treating a prize competition entry as non-commercial; otherwise convert R05 to a link record. |
+| MIT OpenCourseWare 6.012 (R05) | CC BY-NC-SA 4.0. OCW's terms also allow AI training only with attribution, non-commercial use and ShareAlike. | Excerpt ≤ 6 pages from MIT-authored lecture notes. Skip any page marked as third-party content. Attribution in OCW's citation format: "[Instructor]. 6.012 Microelectronic Devices and Circuits. [Term]. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu. License: Creative Commons BY-NC-SA." Verify the format and term on the course page. The excerpt and its chunks are shared under CC BY-NC-SA 4.0. `external_ai_ok: false`. The author should confirm it is comfortable treating a prize competition entry as non-commercial; otherwise convert R05 to a link record. |
 | Wikipedia (R08 en, R11 zh) | CC BY-SA 4.0 | Excerpt with title, URL, revision id, "Wikipedia contributors" and a license link. Note that the excerpt (including our chunking) is shared under CC BY-SA 4.0. For Chinese, use the zh-tw variant text. |
 | OpenStax (R27, R36) | Both books are CC BY-NC-SA 4.0 (book pages checked 2026-12-12; R36's book was listed as CC BY 4.0 before). OpenStax pages also state that books may not be ingested into LLMs or generative AI offerings without OpenStax's permission. | **Link records only.** No text in chunks, embeddings or prompts. Show OpenStax's required attribution line on the record, e.g. "Access for free at https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters". Authors must not paste OpenStax text into AI tools when writing synthetic content. |
 | Commercial textbooks (R16, R17) | All rights reserved | Bibliographic record (title, authors, publisher, edition, ISBN), verified against a publisher or library record at assembly. Link to the DYU library catalog search (webpac.dyu.edu.tw). Never claim the library holds a copy unless checked. |
@@ -345,7 +345,7 @@ The text of the dataset now exists in `content/` of the Phase 4 pack:
 
 **Still to do at assembly:**
 - Copy the open excerpts R05 (MIT OCW), R08 and R11 (Wikipedia) verbatim from their sources, and record their revision ids.
-- Have a team member check each subject's text.
+- Have the author (or a qualified reviewer) check each subject's text.
 - Write `atlas/course_relations.json` (§4) and `licenses.json` (DATA_SCHEMA.md); they are not in the pack yet.
 
 The retrieval tests in DEMO_STRATEGY.md §7 ran on this text.

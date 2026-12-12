@@ -56,7 +56,7 @@ Display labels for provenance (zh / en). Phase 4 badges use the short form; bann
 | --- | --- | --- | --- |
 | `official_public` | 官方公開資料 | Official public data | 官方公開資料 / Official public data |
 | `open_licensed` | 開放授權資源 | Open licensed | 開放授權 / Open licensed |
-| `original_demo` | 團隊原創示範 | Original demo content | 團隊原創 / Original demo |
+| `original_demo` | 作者原創示範 | Original demo content | 作者原創 / Original demo |
 | `synthetic_demo` | 合成示範內容 | Synthetic demo content | 合成示範 / Synthetic demo |
 | `simulated_integration` | 模擬系統串接 | Simulated integration | 模擬串接 / Simulated integration |
 
@@ -118,7 +118,7 @@ Display labels for provenance (zh / en). Phase 4 badges use the short form; bann
 | `aliases_en` | string[] | yes | `["threshold voltage","turn-on voltage"]` |
 | `symbols` | string[] | no | `["V_T","V_{TH}","Vth"]` |
 | `definition_zh` / `definition_en` | string | yes | One or two sentences |
-| `definition_source` | `team_authored` \| url | yes | Shown under the definition |
+| `definition_source` | `author_written` \| url | yes | Shown under the definition |
 | `domain` | string | yes | `semiconductor_devices`, `thin_film_process`, `accounting`, `image_processing`… |
 | `level` | `intro` \| `intermediate` \| `advanced` | yes | Used by the "introductory" intent |
 
@@ -138,7 +138,7 @@ Display labels for provenance (zh / en). Phase 4 badges use the short form; bann
 | Field | Notes |
 | --- | --- |
 | `course_id`, `concept_id` | |
-| `provenance` | `curated` (prototype: "team-curated from the course title; syllabus not checked"), `syllabus_stated` (future), `ai_inferred` |
+| `provenance` | `curated` (prototype: "curated by the author from the course title; syllabus not checked"), `syllabus_stated` (future), `ai_inferred` |
 | `score`, `evidence` | As above |
 
 ### `course_relations.json`
@@ -164,12 +164,12 @@ Display labels for provenance (zh / en). Phase 4 badges use the short form; bann
 | `external_course` | string \| null | no | — | e.g. MIT 6.012 |
 | `semester` | semester \| null | yes | yes | |
 | `lang` | lang | yes | yes | |
-| `contributor_id` | person id | yes | — | Fictional persona or "team" |
+| `contributor_id` | person id | yes | — | Fictional persona or "author" |
 | `author_display` | string | yes | — | For OER: the original creators, exactly as the source requires |
 | `instructor_display` | string \| null | no | — | Placeholder only |
 | `concept_ids` | string[] | yes | yes | Resource-level summary of chunk tags |
 | `page_count` / `slide_count` | int | yes | — | |
-| `source` | object | yes | — | `{kind, url?, retrieved_at?, revision?}`, where `kind` is one of `team`, `oer`, `dyu_public`, `simulated_tronclass` |
+| `source` | object | yes | — | `{kind, url?, retrieved_at?, revision?}`, where `kind` is one of `author`, `oer`, `dyu_public`, `simulated_tronclass` |
 | `license_id` | string | yes | — | Must exist in `licenses.json` |
 | `attribution_text` | string | yes for CC | — | Rendered on every view |
 | `access` | access | yes | — | |
@@ -180,7 +180,7 @@ Display labels for provenance (zh / en). Phase 4 badges use the short form; bann
 | `ingest_allowed` | bool | yes | — | `false` for sources whose terms forbid AI ingestion (OpenStax) |
 | `synthetic_banner` | bool | yes | — | `true` for `synthetic_demo` and `simulated_integration` |
 | `has_math`, `has_figures` | bool | yes | — | Derived at ingest |
-| `authoring_note` | string | yes for demo content | — | e.g. "Team-written, AI-assisted, technically reviewed by [team member]" |
+| `authoring_note` | string | yes for demo content | — | e.g. "Written by the author, AI-assisted, technically reviewed by the author on [date]" |
 | `description` | string | yes for link-only and bibliographic records | — | What the resource covers. **Indexed** as the record's only passage, so it holds subject matter only |
 | `record_note` | string | no | — | Rights or admin notes for records ("Link record only: OpenStax does not allow…"). Shown in the info panel, **never indexed**: in R27 and R36 this sentence made every question containing "AI" list two unrelated textbooks |
 | `created_at`, `updated_at` | datetime | yes | — | |
@@ -205,7 +205,7 @@ representation: full_text
 external_ai_ok: true
 ingest_allowed: true
 concept_ids: [K-MOSCAP, K-VT, K-FERMI, K-BODY]
-authoring_note: Team-written synthetic slides; technical review by <member>
+authoring_note: Synthetic slides written by the author; technical review on <date>
 ---
 <!-- slide: 1 | title: 課程目標 -->
 ...
@@ -294,7 +294,7 @@ No student IDs, emails, grades or other personal records are stored, even for fi
 7. Every `course_id` exists and has `source_url`. Every `curriculum_sequence` relation has a `source_url`.
 8. Every `ai_inferred` edge has a `score` produced by `relate.ts` (checked against the script output hash).
 9. Every chunk `number` is within the resource's page or slide count.
-10. No field matches personal-data patterns (student ID formats, emails, phone numbers), apart from the allow-listed team contact in README.
+10. No field matches personal-data patterns (student ID formats, emails, phone numbers), with no exceptions (the student ID appears only on the registration form and slide 1, never in the repository).
 
 ---
 

@@ -23,12 +23,13 @@ export default function About() {
       <h2 className="title-l" style={{ marginTop: 32 }}>{t('about.how')}</h2>
       <ol className="nv-about-how">{[1, 2, 3, 4, 5].map((i) => <li key={i} className="nv-panel"><span className="nv-step__num">{i}</span><span className="body-s">{t(`about.how.${i}`)}</span></li>)}</ol>
       <p className="body-s" style={{ color: 'var(--text-secondary)' }}>{t('state.permissionNote')}</p>
+      <div className="nv-banner" role="note" style={{ marginTop: 12 }}><Icon name="Lock" /><span className="body-s">{t('about.enforcement')}</span></div>
       <h2 className="title-l" style={{ marginTop: 32 }}>{t('about.sources')}</h2>
       {['units', 'materials', 'openstax', 'people'].map((k) => <p key={k} className="body">{t(`about.sources.${k}`)}</p>)}
       <h2 className="title-l" style={{ marginTop: 32 }}>{t('about.privacy')}</h2>
       <p className="body">{t('about.privacy.body')}</p>
-      <h2 className="title-l" style={{ marginTop: 32 }}>{t('about.team')}</h2>
-      <p className="body">{t('about.team.placeholder')}</p>
+      <h2 className="title-l" style={{ marginTop: 32 }}>{t('about.participant')}</h2>
+      <p className="body">{t('about.participant.body')}</p>
       <p className="body-s" style={{ marginTop: 32, color: 'var(--text-tertiary)' }}>{t('footer.note')} <Link className="nv-link" to="/settings">{t('footer.settings')}</Link></p>
     </main>);
 }

@@ -1,5 +1,5 @@
 // Renders a passage's Markdown as it was written (lists, tables, paragraphs, **bold**), with $…$ as KaTeX and the
-// matched words highlighted. The content is the team's own Markdown, so a small renderer is enough (no HTML input).
+// matched words highlighted. The content is the author's own Markdown, so a small renderer is enough (no HTML input).
 import { Fragment, type ReactNode } from 'react';
 import { Rich } from '../search/Rich';
 

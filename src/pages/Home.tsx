@@ -1,5 +1,5 @@
 // Home (UI_SPEC.md §3): one search box, the three pillars (search, atlas, repository) and an honest demo note.
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Icon, TYPE_ICON } from '../components/ui/Icon';
 import { useT } from '../i18n/t';
@@ -26,7 +26,6 @@ export default function Home() {
   const [l1, l2] = t('home.title').split(/／| \/ /);
   const engine = d.engine; const K = engine?.meta.conceptById || {};
   const nodes = NODES.filter(([id]) => K[id]);
-  const pos = (id: string) => nodes.find((n) => n[0] === id);
   const recent = [...subs.filter((s) => s.status === 'approved').map((s) => ({ meta: s.meta })), ...d.base.filter((r) => r.meta.provenance === 'original_demo' && r.meta.access === 'public').sort((a, b) => String(b.meta.semester).localeCompare(String(a.meta.semester)))].slice(0, 4);
   const stats = { r: d.resourceList.length, c: new Set(d.resourceList.map((r) => r.meta.course_id).filter(Boolean)).size, s: new Set(d.resourceList.map((r) => r.meta.semester).filter(Boolean)).size };
   const nm = (x: any) => (x ? (ui === 'zh' ? x.name_zh : x.name_en) : '');
@@ -56,18 +55,7 @@ export default function Home() {
         {engine && <section className="nv-panel nv-home__atlas" aria-labelledby="atlas-h">
           <div className="flex items-start justify-between gap-3"><div><h2 id="atlas-h" className="title-l" style={{ margin: 0 }}>{t('home.atlas.title')}</h2><p className="body-s" style={{ margin: '4px 0 0', color: 'var(--text-secondary)' }}>{t('home.atlas.sub')}</p></div>
             <Link className="nv-btn nv-btn--secondary nv-btn--sm" to="/concept/K-HISTEQ"><Icon name="Network" />{t('home.atlas.open')}</Link></div>
-          <div style={{ position: 'relative', width: 488, height: 290, maxWidth: '100%', marginTop: 12 }}>
-            <svg width={488} height={290} style={{ position: 'absolute', inset: 0 }} aria-hidden>
-              <defs><marker id="hah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink-700)" /></marker></defs>
-              {EDGES.filter(([a, b]) => pos(a) && pos(b)).map(([a, b, arrow]) => { const A = pos(a)!, B = pos(b)!; const lr = B[1] > A[1]; const sameCol = A[1] === B[1];
-                const [x1, y1, x2, y2] = sameCol ? [A[1] + 74, A[2] + (B[2] > A[2] ? 52 : 0), B[1] + 74, B[2] + (B[2] > A[2] ? 0 : 52)] : [lr ? A[1] + 148 : A[1], A[2] + 26, lr ? B[1] : B[1] + 148, B[2] + 26];
-                return <g key={a + b}><line x1={x1} y1={y1} x2={x2} y2={y2} className="nv-edge nv-edge--ink" markerEnd={arrow ? 'url(#hah)' : undefined} strokeDasharray={arrow ? undefined : '2 4'} />
-                  {a === 'K-HIST' && b === 'K-DESCSTAT' && <text x={(x1 + x2) / 2 - 12} y={y1 - 6} fontSize="12" fill="var(--text-secondary)">{t('graph.partOf')}</text>}</g>; })}
-            </svg>
-            {nodes.map(([id, x, y]) => <Link key={id} to={`/concept/${id}`} className={`nv-node${id === 'K-HISTEQ' ? ' is-current' : ''}`} style={{ position: 'absolute', left: x, top: y, width: 148, height: 52, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-              <span className="nv-node__zh">{ui === 'zh' ? K[id].label_zh : K[id].label_en}</span><span className="nv-node__en">{ui === 'zh' ? K[id].label_en : K[id].label_zh}</span></Link>)}
-          </div>
-          <div className="nv-legend flex gap-4" style={{ marginTop: 8 }}><span className="nv-legend__item"><span className="nv-legend__line" />{t('legend.curated')}</span><span className="nv-legend__item"><span className="nv-legend__line nv-legend__line--pencil" />{t('legend.ai')}</span></div>
+          <AtlasPreview nodes={nodes} K={K} ui={ui} />
         </section>}
       </section>
       <section className="nv-container nv-home__lower">
@@ -95,4 +83,41 @@ export default function Home() {
         {t('footer.note')} <Link className="nv-link" to="/about">{t('footer.about')}</Link> · <Link className="nv-link" to="/settings">{t('footer.settings')}</Link> · <Link className="nv-link" to="/about">{t('footer.sources')}</Link>
       </footer>
     </main>);
+}
+
+// The preview keeps the fixed layout when its panel is at least 488 px wide; on narrower screens (phones) the same
+// nodes and edges are laid out in two columns sized to the measured width, so nothing extends past the panel.
+const COMPACT: Record<string, [number, number]> = { 'K-DESCSTAT': [0, 0], 'K-HIST': [1, 0], 'K-COLOR': [0, 1], 'K-HISTEQ': [1, 1], 'K-FOURIER': [0, 2], 'K-FREQFILT': [1, 2] };
+function AtlasPreview({ nodes, K, ui }: { nodes: [string, number, number][]; K: Record<string, any>; ui: string }) {
+  const t = useT();
+  const box = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState(488);
+  useEffect(() => {
+    const el = box.current; if (!el || typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(([e]) => setWidth(Math.floor(e.contentRect.width)));
+    ro.observe(el); return () => ro.disconnect();
+  }, []);
+  const wide = width >= 488;
+  const W = wide ? 148 : Math.min(148, Math.floor((width - 40) / 2)); const H = 52;
+  const at = (id: string, x: number, y: number): [number, number] => wide ? [x, y] : [COMPACT[id][0] ? width - W : 0, 8 + COMPACT[id][1] * 88];
+  const placed = nodes.filter(([id]) => wide || COMPACT[id]).map(([id, x, y]) => [id, ...at(id, x, y)] as [string, number, number]);
+  const pos = (id: string) => placed.find((n) => n[0] === id);
+  const height = wide ? 290 : 8 + 2 * 88 + H + 8;
+  return (<>
+    <div ref={box} style={{ position: 'relative', width: '100%', maxWidth: 488, height, marginTop: 12 }}>
+      <svg width={wide ? 488 : width} height={height} style={{ position: 'absolute', inset: 0 }} aria-hidden>
+        <defs><marker id="hah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink-700)" /></marker></defs>
+        {EDGES.filter(([a, b]) => pos(a) && pos(b)).map(([a, b, arrow]) => { const A = pos(a)!, B = pos(b)!; const lr = B[1] > A[1]; const sameCol = A[1] === B[1];
+          const [x1, y1, x2, y2] = sameCol ? [A[1] + W / 2, A[2] + (B[2] > A[2] ? H : 0), B[1] + W / 2, B[2] + (B[2] > A[2] ? 0 : H)] : [lr ? A[1] + W : A[1], A[2] + H / 2, lr ? B[1] : B[1] + W, B[2] + H / 2];
+          return <g key={a + b}><line x1={x1} y1={y1} x2={x2} y2={y2} className="nv-edge nv-edge--ink" markerEnd={arrow ? 'url(#hah)' : undefined} strokeDasharray={arrow ? undefined : '2 4'} />
+            {a === 'K-HIST' && b === 'K-DESCSTAT' && <text x={(x1 + x2) / 2} y={y1 - 8} textAnchor="middle" fontSize="12" fill="var(--text-secondary)">{t('graph.partOf')}</text>}</g>; })}
+      </svg>
+      {placed.map(([id, x, y]) => <Link key={id} to={`/concept/${id}`} className={`nv-node${id === 'K-HISTEQ' ? ' is-current' : ''}`} style={{ position: 'absolute', left: x, top: y, width: W, height: H, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+        <span className="nv-node__zh">{ui === 'zh' ? K[id].label_zh : K[id].label_en}</span><span className="nv-node__en">{ui === 'zh' ? K[id].label_en : K[id].label_zh}</span></Link>)}
+    </div>
+    <div className="nv-legend flex flex-wrap gap-4" style={{ marginTop: 8 }}>
+      <span className="nv-legend__item"><span className="nv-legend__line" />{t('legend.curated')}</span>
+      <span className="nv-legend__item"><span className="nv-legend__line nv-legend__line--dotted" />{t('legend.related')}</span>
+    </div>
+  </>);
 }

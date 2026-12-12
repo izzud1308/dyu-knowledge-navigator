@@ -1,7 +1,7 @@
 # PROJECT_STATE: DYU Knowledge Navigator 大葉知識導航
 
 **Read this first.** It is the entry point and source of truth for the project, for people and for Claude Code.
-Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
+Last updated: 2026-12-12 (implementation phase D-77, checkpoints A–B; AI enhancement D-78 in progress)
 
 ---
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
 
 | Item | State |
 | --- | --- |
-| Competition | Da-Yeh University × D∞ Academy, "My AI Smart Campus Innovative Application Competition". Teams of 1–2 students. |
+| Competition | Da-Yeh University × D∞ Academy, "My AI Smart Campus Innovative Application Competition". Individuals or teams of 1–2 students; this is an individual entry (D-76). |
 | Deadline | **Fri 18 Dec 2026, 23:00 Taiwan time (22:00 Bangkok).** Plan to submit by 18:00 Taiwan / 17:00 Bangkok. |
 | Submission | Registration form plus one ZIP **≤ 10 MB** (presentation, video, source, other files). The form needs a ≤ 50-character description of a *campus administrative process issue*. Presentation length, video length, language and scoring rubric are not specified. |
 | Product | **DYU Knowledge Navigator**: concept-first discovery of DYU academic material across courses, semesters and departments. It has three pillars (Discovery, Repository, Atlas) on one data model, plus governed student contributions. |
@@ -18,7 +18,7 @@ Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
 | Interface | Traditional Chinese (zh-TW) by default, with a complete English interface (D-44) |
 | Demo | English narration with burned-in zh-TW subtitles (D-52). Public static deployment approved (D-54). |
 | Problem description | Option C (D-53): 課程教材與學習資源缺乏全校統一的管理、授權與檢索機制，跨課跨學期查找困難。 (37 characters) |
-| Phase | Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ (design, 11 Dec) · **Build ✅ (12 Dec) · submission preparation: deck, source ZIP, site and QA report done; video postponed (D-74)** |
+| Phase | Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ (design, 11 Dec) · **Build ✅ (12 Dec) · submission preparation done (D-74, video postponed) · implementation phase (D-77): P0 and P1 fixes done, AI enhancement (D-78) and deck rebuild in progress** |
 | Main demo (D-57) | 陳同學 asks 「照片太暗、對比度很低，怎麼讓細節變清楚？」 → 數位影像處理 and 色彩學 material; the Concept Atlas connects it to 統計學(一) and 工程數學 (three colleges). Semiconductor and accounting material remain as examples and regression tests. |
 | Code | **App built and deployed** (repository izzud1308/dyu-knowledge-navigator, GitHub Pages: https://izzud1308.github.io/dyu-knowledge-navigator/). Every P0 feature and P1 Collections, Insights and Settings are built (build status below). Final QA: `docs/FINAL_QA_REPORT.md`. |
 
@@ -27,6 +27,17 @@ Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
 - Phase 2, product opportunity discovery: https://claude.ai/artifact/5e9EggEf5jpQTrvE7Z2UHp
 - Phase 4, design canvas (19 screens and states): https://claude.ai/artifact/538oU3TQJztk7YDiD16joY
 - Phase 4, design system 大葉知識導航 (tokens, components, brand book): https://claude.ai/artifact/YFaAtPCDh3SPX6XJd3jVp7
+
+**Implementation phase checkpoints (D-77, D-78).** Resume from the first row that is not done.
+
+| Checkpoint | Scope | State |
+| --- | --- | --- |
+| A | P0-1 to P0-5 in the product (participant, overflow, consent, AI labels, coverage), P1-4 error boundary, P1-5 enforcement note, P1-6 results-list accessibility; tests corrected to measure the requested width | Done 12 Dec: `npm test` 8/8, TypeScript, build, routes 138 views at 3 widths × 2 languages (only the deliberate 404 page is short), browser test, keyword and hybrid contribution E2E, axe 0 on 10 routes |
+| B | P1-2/P1-3 held-out set, runner and results with browser query vectors | Done 12 Dec: `eval/results-heldout.md`, reproduced by `npm test` |
+| C | §11 AI enhancement: at most two capabilities, each with its own evaluation | In progress (D-78) |
+| D | Deck rebuild (P0-5, P1-1, P1-2, §4): participant on slide 1, administrative workflow, keyword vs semantic, corrected claims | To do |
+| E | Content review checklist, user-test protocol, QA report, audit and roadmap updates | To do |
+| F | Full verification, ZIP, commit, push, live check | To do |
 
 ---
 
@@ -180,6 +191,8 @@ Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
 | D-73 | Consistency pass against MVP_SCOPE and UI_SPEC (12 Dec): My Space renames collections and changes or clears due dates (UI_SPEC §11); Insights filters by unit, semester and access, and every count and gap follows the filters (§12); Settings adds the result-language preference (a stable reordering of results, not a filter), text size and clearing history and collections (§13); About explains the five search steps; each Explore unit shows where its course names come from (§6). The browser hybrid regression is reproducible from committed files: `eval/browser-query-vectors.json` + `public/data/vectors.bin` → `scripts/assemble-vectors.mjs` → `npm run eval:hybrid` (116 / 124, also in `npm test`). An approved note's passage vectors are saved with the submission, and hybrid searches wait until every passage has a vector, so a new note is never ranked without one (Q23 and Q24 list the note first in both modes). | 12 Dec |
 | D-74 | The explanatory video is postponed to a separate stage (12 Dec). This stage delivers the presentation (12 slides, PPTX with speaker notes and PDF ≤ 1.8 MB), the source ZIP, the deployed site and `docs/FINAL_QA_REPORT.md` as separate files. The final submission ZIP (presentation, video, source, ≤ 10 MB, IMPLEMENTATION_PLAN.md §7) is assembled once the video exists. DEMO_PLAN.md keeps the video script and production specification. | 12 Dec |
 | D-75 | Content and copyright review (12 Dec). The open-licensed excerpts R05 (MIT OCW) and R08, R11 (Wikipedia) were never assembled, so the demo holds no third-party text: only team-written content plus four records (R16, R17 textbooks; R27, R36 OpenStax links). R36's book is CC BY-NC-SA 4.0 (OpenStax page checked), not CC BY 4.0; R27 and R36 now link to openstax.org. About's source list and its real-or-simulated rows match the build (AI-inferred concept relations: not enabled; contribution suggestions come from the glossary). `LICENSES.md` lists content, records, public sources, the model, packages and fonts. The review page no longer says the build will switch to vectors. | 12 Dec |
+| D-76 | **Individual entry** (12 Dec): one participant, Izzudin Priyambodo, Electrical Engineering, Da-Yeh University (the poster allows 1–2 students). The student ID goes on the registration form, not on the public site or repository. The product still says "the team" and the About page and deck still show placeholders (checked on `main` e47dd21 and the live site). **Independent audit** (`FINAL_INDEPENDENT_AUDIT.md`, `IMPROVEMENT_ROADMAP.md`): on 37 new held-out questions, hybrid search puts a right answer in the top 3 for 18 of 25 and keyword mode for 11 of 25, and neither answers any of 11 off-topic questions; English → Chinese works only through the glossary (2 of 7); FINAL_QA_REPORT's "no overflow at 390 × 844" is refuted for Home (the test cannot detect it under mobile emulation); several rule-based features are labelled AI. No changes are made until the participant prioritises the roadmap. | 12 Dec |
+| D-77 | **Implementation phase** (12 Dec, from e47dd21). **P0:** participant information (About: name, department, university, individual entry; the student ID is not in the repository or on the site); every "team" reference in the product, content notes and documents now names the author (historical decision rows unchanged); phone and tablet overflow fixed in the layout (Home atlas preview, query chips and mode line, top bar at 768–1099 px, course actions, My Space to-do input), and the route and browser tests now measure overflow against the requested viewport width (under mobile emulation the old check compared the page with itself); the consent card leads with the benefit, then the 135 MB download and memory, and the weak-results state offers semantic search when it is off (explicit consent kept, nothing downloads by itself); AI labels corrected: glossary suggestions are 「詞表比對」, course relations are 「依共同概念計算」, the AI-inferred legend is gone because no such edges exist; the weak state counts 3 colleges and 19 courses from the data. **P1:** bilingual error boundary with reload and home actions; About explains that permissions are enforced in the browser and that production needs server-side enforcement; the results list passes axe (listitem wrappers; 0 violations on 10 routes); held-out set `eval/heldout.json` and runner `harness/heldout.mjs` (`npm run eval:heldout`, reproduced by `npm test`), with query vectors made by the app's worker in Chrome: hybrid puts a right answer in the top 3 for 18 of 25, keyword mode 11 of 25; off-topic N01–N11 answered 0 of 11 in both modes; the edge case B01 is answered wrongly by both and is reported separately. Search core, model, τ and evidence gate unchanged. | Adopted |
 
 ---
 
@@ -211,23 +224,23 @@ Last updated: 2026-12-12 (submission preparation, D-74 and D-75)
 | P0-11 | Course page | Built | `#/course/:id` |
 | P0-12 | Concept page and graph | Built (fixed slots; no AI-inferred concept edges exist in the data yet) | `#/concept/:id` |
 | P0-13 | Permissions and restricted stubs | Built in search, viewer, course, coverage; leak tests pass | — |
-| P0-14 | Labels and About | Built | `#/about` |
+| P0-14 | Labels and About | Built; participant and browser-enforcement note (D-77) | `#/about` |
 | P0-15 | Persona switcher and demo reset | Built | Top bar, Settings |
 | P0-16 | Source excerpts | Built | Search |
-| P0-17 | zh-TW and English | Built for every screen; 664 keys in both dictionaries (test) | — |
+| P0-17 | zh-TW and English | Built for every screen; 677 keys in both dictionaries (test) | — |
 | P1-02 | Related resources | Built by shared concepts (not by embeddings) | Viewer |
 | P1-03 | Search history and suggestions | History built; type-ahead suggestions not built | My Space |
 | P1-04 | Collections | Built (3 seeded): save, rename, due date (change or clear), checklist, export | `#/me` |
 | P1-05 | Library hand-off | Partial: OpenStax records open the book on openstax.org (D-75); the two textbook records have no library catalogue link yet | Viewer |
 | P1-06 | Curriculum coverage | Built (coordinator): unit, semester and access filters drive the totals, tables, gaps and pending list; restricted resources are counted only as 「另有 n 份修課限定資源，不計入」 | `#/insights` |
 | P1-08 | Settings | Built: language, result-language preference (reorders, does not filter), semantic model, low-memory and data-saver, text size, clear history and collections, demo reset | `#/settings` |
-| P1-09 | Responsive baseline | Built for every screen; checked at 1280 × 720 and 390 × 844 (emulated) | — |
+| P1-09 | Responsive baseline | Built for every screen; every route checked at 1280 × 720, 820 × 1180 and 390 × 844 (emulated) in both languages, overflow measured against the requested width (D-77) | — |
 
-**Still to do (before the final ZIP):** team names on About and slide 1; the video (D-74) with a demo reset in the recording browser first; a real-phone check, Safari and Firefox; the human technical review of `content/`; the team's choice of a license for the project code (LICENSES.md §1). Not built and out of scope for this round (P1 polish): the full command palette, type-ahead suggestions, library catalogue links for textbook records, AI-inferred concept edges.
+**Still to do (before the final ZIP):** the rebuilt deck with the participant on slide 1 (D-77); the video (D-74) with a demo reset in the recording browser first; a real-phone check, Safari and Firefox; the human technical review of `content/`; the author's choice of a license for the project code (LICENSES.md §1). Not built and out of scope for this round (P1 polish): the full command palette, type-ahead suggestions, library catalogue links for textbook records, AI-inferred concept edges.
 
 **Still open (not blocking the build):**
 - Human technical review of the drafted demo text (`content/`), by subject.
-- Team member names and departments for the About page and the slides (placeholders are in place).
+- Participant information: done (D-76, D-77). About shows name, department and university; only slide 1 of the deck adds the student ID.
 - The Chinese product name: 大葉知識導航 is used throughout the design. Say if you want a different name before the build reaches the About page.
 - Results of the Phase 2 quick tests (D-18), if you ran any.
 - One verified International College course name, if you want content there.
@@ -319,7 +332,7 @@ Details: MVP_SCOPE.md.
 | Google Fonts blocked on the judges' network | Low | System font fallbacks, checked during QA (CLAUDE_CODE_HANDOFF.md §8) |
 | Model download fails on the judges' network | Medium | Graceful "Keyword + concepts" mode; `fetch-model` for offline; the video as backup |
 | Synthetic content mistaken for official material | Medium | Banners, About page, placeholder instructors, narration line at the close |
-| Technical errors in authored content | Medium | Reference formulas and team review (DEMO_DATA_SPEC.md §9) |
+| Technical errors in authored content | Medium | Reference formulas and a subject review by a teacher (DEMO_DATA_SPEC.md §9; checklist in CONTENT_REVIEW_CHECKLIST.md) |
 | Problem need not evidenced at DYU | Medium | Run the survey and quick tests; present results only as collected |
 | Judges see overlap with Uedu or NotebookLM | Medium | Differentiation table and prepared answers (DEMO_PLAN.md §7) |
 | License misstep with open content | Low–medium | Handling rules (DEMO_DATA_SPEC.md §7); OpenStax link-only; validation rules |

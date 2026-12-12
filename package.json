@@ -21,7 +21,8 @@
     "package": "node scripts/package-zip.mjs",
     "test:browser": "node scripts/browser-test.mjs",
     "test:e2e": "node scripts/e2e-contribute.mjs",
-    "test:routes": "node scripts/route-check.mjs"
+    "test:routes": "node scripts/route-check.mjs",
+    "eval:heldout": "node harness/heldout.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "3.8.1",

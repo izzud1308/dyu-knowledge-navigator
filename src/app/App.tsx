@@ -16,6 +16,7 @@ import ReviewPage from '../pages/Review';
 import MySpace from '../pages/MySpace';
 import Insights from '../pages/Insights';
 import { ToastRegion } from '../components/ui/Toast';
+import { ErrorBoundary } from '../components/common/ErrorBoundary';
 
 function Layout() {
   const t = useT();
@@ -44,7 +45,7 @@ function Layout() {
   return (<div className="nv-app">
     <a className="nv-sr nv-focus" href="#main">{t('a11y.skip')}</a>
     <TopBar />
-    <Outlet />
+    <ErrorBoundary key={loc.pathname}><Outlet /></ErrorBoundary>
     <TabBar />
     <ToastRegion />
   </div>);

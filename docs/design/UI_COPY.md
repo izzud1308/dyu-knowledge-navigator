@@ -3,7 +3,7 @@
 Status: Phase 4 · Date: 2026-12-11
 
 **Purpose:** the string table for `src/i18n/zh-TW.json` and `src/i18n/en.json`.
-- Keys are suggestions; the text is final unless the team edits it.
+- Keys are suggestions; the text is final unless the author edits it.
 - The strings match the canvas artboards.
 - Interface default: zh-TW. English is a complete toggle (D-44).
 
@@ -25,7 +25,7 @@ Status: Phase 4 · Date: 2026-12-11
 - Names always carry 「（虛構）」 in zh and "(fictional)" in en, e.g. 林同學（虛構） / Lin (fictional).
 - Linh stays "Linh".
 - Synthetic instructors are 示範教師 A / Demo Lecturer A (DATA_SCHEMA.md `instructor_display`).
-- Team-original notes written in a student's voice show a fictional author from an allow-list, e.g. 「學生筆記：張同學（虛構）」 / "Student note: Zhang (fictional)". Their provenance badge still says 團隊原創 / Original demo.
+- Original notes that the author wrote in a student's voice show a fictional author from an allow-list, e.g. 「學生筆記：張同學（虛構）」 / "Student note: Zhang (fictional)". Their provenance badge still says 作者原創 / Original demo.
 
 **Formatting:**
 
@@ -129,7 +129,7 @@ Status: Phase 4 · Date: 2026-12-11
 | home.recent | 最近分享 | Recently shared |
 | home.browseAll | 瀏覽全部資源 | Browse all resources |
 | home.about.title | 關於這個示範 | About this demo |
-| home.about.body | 這是學生競賽的原型，不是大葉大學的官方服務。課程名稱來自大葉大學與教育部大學選才的公開資料；教材是開放授權內容、團隊原創筆記或合成示範內容，每一份都有標示。 | This is a student competition prototype, not an official Da-Yeh University service. Course names come from public DYU and Ministry of Education (ColleGo) data. Materials are open-licensed content, original team notes or synthetic demo content, and each one is labeled. |
+| home.about.body | 這是學生競賽的原型，不是大葉大學的官方服務。課程名稱來自大葉大學與教育部大學選才的公開資料；教材是作者撰寫的原創筆記與合成示範內容，開放教材只提供連結，每一份都有標示。 | This is a student competition prototype, not an official Da-Yeh University service. Course names come from public DYU and Ministry of Education (ColleGo) data. The materials are original notes and synthetic demo content written by the author; open textbooks appear only as links. Every item is labeled. |
 | home.about.link | 看看哪些功能是真的 | See which features are real |
 | home.recent.empty | 還沒有新的分享。你可以分享第一份筆記。 | Nothing shared yet. You can share the first note. |
 
@@ -207,7 +207,7 @@ Each interface shows one example in the other language, so every homepage shows 
 | meta.instructor | 授課：{instructor} | Lecturer: {instructor} |
 | prov.official_public | 官方公開資料 | Official public data |
 | prov.open_licensed | 開放授權 | Open licensed |
-| prov.original_demo | 團隊原創 | Original demo |
+| prov.original_demo | 作者原創 | Original demo |
 | prov.synthetic_demo | 合成示範 | Synthetic demo |
 | prov.simulated_integration | 模擬串接 | Simulated integration |
 | prov.bibliographic | 書目資料 | Bibliographic record |
@@ -239,11 +239,11 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | evidence.keyTerms | 重要詞彙 | Key terms |
 | evidence.llmOff | 由 AI 撰寫的說明在此示範中未啟用。 | English explanations written by AI are turned off in this demo. |
 | evidence.expand / collapse | 展開／收合 | Show more / Show less |
-| concept.card.def | 團隊撰寫的定義。 | Definition written by the team. |
+| concept.card.def | 作者撰寫的定義。 | Definition written by the author. |
 | concept.card.prereq | 先備概念 | Prerequisites |
 | concept.card.parts (concept card: curated part_of children) | 包含 | Includes |
 | taught.title | 在這些課程教授 | Taught in |
-| taught.note | 課程與概念的對應由團隊依課名整理，尚未核對課綱。 | Course–concept links were compiled by the team from course names and have not been checked against syllabi. |
+| taught.note | 課程與概念的對應由作者依課名整理，尚未核對課綱。 | Course–concept links were compiled by the author from course names and have not been checked against syllabi. |
 
 `evidence.llmOff` appears only in the English interface, under the key-terms table (artboard SearchEN).
 
@@ -252,7 +252,11 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | --- | --- | --- |
 | state.loading.banner | 目前使用關鍵字＋概念，語意模型下載中 {pct}%。下載完成後結果會重新排序一次。 | Using keyword + concepts while the semantic model downloads ({pct}%). Results re-rank once when it is ready. |
 | state.weak.title | 沒有足夠的來源回答這個問題 | Not enough sources to answer this |
-| state.weak.body | 「{q}」沒有找到相符的段落。示範資料涵蓋 {c} 個學院、{n} 門課程的教材。 | No passages matched "{q}". The demo data covers material from {n} courses in {c} colleges. |
+| state.weak.body | 「{q}」沒有找到相符的段落。目前的示範教材只涵蓋 {c} 個學院的 {n} 門課程。 | No passages matched "{q}". The demo material currently covers only {n} courses in {c} colleges. |
+| state.weak.semOff | 語意搜尋尚未啟用。啟用後，用日常說法提問通常更容易找到答案。 | Semantic search is off. Turning it on usually helps with questions in everyday words. |
+| state.weak.semOn | 啟用語意搜尋（約 135 MB） | Turn on semantic search (about 135 MB) |
+| state.weak.semFailed | 語意模型無法載入，現在只用關鍵字＋概念搜尋；用日常說法提問可能找不到答案。 | The semantic model could not load, so search uses keywords and concepts only; everyday wording may find nothing. |
+| state.weak.semSettings | 到設定查看 | Open Settings |
 | state.weak.related | 相關概念 | Related concepts |
 | state.weak.browse | 瀏覽全部資源 | Browse all resources |
 | state.weak.contribute | 分享相關的筆記 | Share a related note |
@@ -277,7 +281,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | viewer.matchPos | 符合 {i} / {n} | Match {i} of {n} |
 | viewer.prevMatch / nextMatch | 上一個符合／下一個符合 | Previous match / Next match |
 | viewer.banner.synthetic | 合成示範內容，非官方課程教材。 | Synthetic demo content. Not official course material. |
-| viewer.banner.syntheticDetail | 「{course}」是大葉大學真實課名（{source}），這份投影片由團隊撰寫，授課教師為虛構。 | {course} is a real DYU course name ({source}). The team wrote these slides; the instructor is fictional. |
+| viewer.banner.syntheticDetail | 「{course}」是大葉大學真實課名（{source}），這份投影片由作者撰寫，授課教師為虛構。 | {course} is a real DYU course name ({source}). The author wrote these slides; the instructor is fictional. |
 | viewer.banner.source (examples) | 教育部大學選才，2026 年 10 月／多媒體數位內容學程 113 學年課程規劃 | ColleGo, Oct 2026 / Multimedia Digital Content curriculum, 113 intake |
 | viewer.figureCaption | 圖：{caption} | Figure: {caption} |
 | viewer.save / cite / more | 儲存到收藏／引用／更多 | Save to collection / Cite / More |
@@ -293,7 +297,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | viewer.why | 為何符合你的搜尋 | Why it matched your search |
 | viewer.concepts | 本資源的概念 | Concepts in this resource |
 | viewer.field.status.verified | 已查證 | Verified |
-| viewer.field.status.curated | 由團隊標註並確認 | Tagged and confirmed by the team |
+| viewer.field.status.curated | 由作者標註並確認 | Tagged and confirmed by the author |
 | viewer.field.status.confirmed | 由投稿者確認 | Confirmed by the contributor |
 | viewer.field.status.ai | AI 推論，待確認 | AI-inferred, unconfirmed |
 | viewer.field.status.unverified | 未查證 | Unverified |
@@ -333,14 +337,14 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | course.timeline.sub | {n} 份資源，跨 {s} 個學期 | {n} resources across {s} semesters |
 | course.simNote | 開課學期與授課教師為示範資料，不代表這門課在該學期實際開設。真實資料需要教師同意分享後才會出現。 | Semesters and instructors are demo data and do not mean the course ran that semester. Real material would appear only after instructors agree to share it. |
 | course.concepts | 這門課涵蓋的概念 | Concepts this course covers |
-| course.concepts.note | 由團隊依課名整理，尚未核對課綱。 | Compiled by the team from course names; not checked against the syllabus. |
+| course.concepts.note | 由作者依課名整理，尚未核對課綱。 | Compiled by the author from course names; not checked against the syllabus. |
 | course.rel.official | 官方課程地圖的順序 | Order in the official course map |
 | course.rel.officialNote | 依年級順序排列，並非課綱明訂的先修規定。 | Ordered by year; not a prerequisite rule stated in the syllabus. |
 | course.rel.noOfficial | 來源沒有列出這門課的年級或前後順序，所以這裡不顯示官方順序。 | The source lists no year or order for this course, so no official order is shown. |
-| course.rel.ai | AI 推論的相關課程，待確認 | AI-inferred related courses, unconfirmed |
+| course.rel.ai | 依共同概念計算的相關課程，待確認 | Related courses by shared concepts (computed, unconfirmed) |
 | course.rel.shared | {unit}，共同概念 {n} 個 | {unit}, {n} shared concepts |
 | course.rel.sharedList | {unit}，共同概念 {n} 個：{concepts} | {unit}, {n} shared concepts: {concepts} |
-| course.rel.aiNote | 依兩門課整理出的共同概念推論，不是先修規定。 | Inferred from concepts both courses cover; not a prerequisite rule. |
+| course.rel.aiNote | 依兩門課整理出的共同概念計算，不是先修規定。 | Computed from concepts both courses cover; not a prerequisite rule. |
 | course.empty | 這門課還沒有示範資源。 | This course has no demo resources yet. |
 | course.source | 課名與年級：教育部大學選才 ColleGo {code}（{date} 更新） | Course name and year: Ministry of Education ColleGo {code} (updated {date}) |
 | course.sourceCurriculum | 課名：{unit} {year} 學年課程規劃（{host}） | Course name: {unit} curriculum, {year} intake ({host}) |
@@ -354,7 +358,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | Key | zh-TW | en |
 | --- | --- | --- |
 | atlas.name | 知識地圖 | Concept Atlas |
-| concept.provenance | 定義由團隊撰寫，{level}概念，領域：{domain} | Definition written by the team · {level} concept · Domain: {domain} |
+| concept.provenance | 定義由作者撰寫，{level}概念，領域：{domain} | Definition written by the author · {level} concept · Domain: {domain} |
 | concept.level.intro / mid / adv | 入門／中階／進階 | Introductory / Intermediate / Advanced |
 | concept.aliases | 別名 | Also called |
 | concept.search | 搜尋這個概念 | Search this concept |
@@ -366,6 +370,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | graph.here | 你在這裡 | You are here |
 | legend.curated | 人工整理 | Curated |
 | legend.ai | AI 推論，待確認 | AI-inferred, unconfirmed |
+| legend.related | 相關（作者整理） | Related (curated) |
 | relation.title | 選取的關聯 | Selected relation |
 | relation.ai.body | 相似度 {score}（示意），依據 {n} 段同時提到兩者的段落。審核人員確認後才會改為實線。 | Similarity {score} (illustrative), based on {n} passages that mention both. It becomes a solid line only after a reviewer confirms it. |
 | relation.ai.pending (until the build computes it) | 示意：分數與依據段落由建置版依概念描述的向量計算，這裡尚未計算。審核人員確認後才會改為實線。 | Illustrative: the build computes the score and evidence passages from concept-description vectors; not computed here. A reviewer must confirm it before it turns solid. |
@@ -405,7 +410,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | extract.mathWarning | 這份 PDF 裡的數學式可能無法正確擷取。筆記裡公式很多的話，建議改傳 Markdown 或文字檔，並用 $…$ 標示公式。 | Formulas in this PDF may not extract correctly. If your note has many formulas, upload Markdown or text instead, with formulas marked as $…$. |
 | extract.pageNote | 第 {i} 頁，共 {p} 頁。這段文字會被切成段落並建立索引。 | Page {i} of {p}. This text will be split into passages and indexed. |
 | suggest.title | 確認這份筆記的主題 | Confirm what this note covers |
-| suggest.privacy | 這些建議由瀏覽器內的模型與概念詞表產生，不會把你的檔案傳到外部服務。 | These suggestions come from the model and concept glossary in your browser. Your file is not sent to any outside service. |
+| suggest.privacy | 建議在瀏覽器內以概念詞表比對產生；相似內容檢查在語意模型就緒時使用模型。檔案不會傳到外部服務。 | Suggestions come from matching the concept glossary in your browser; the similarity check uses the semantic model when it is ready. Your file is not sent to any outside service. |
 | suggest.licenseLater | 授權、可見範圍與原創聲明在第 5 步由你決定。 | You decide the license, visibility and originality statement in step 5. |
 | suggest.concepts | 概念 | Concepts |
 | suggest.alias | 依別名比對 | Matched by alias |
@@ -414,9 +419,9 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | suggest.addConcept | 加入其他概念，例如：MOS 電容 | Add another concept, e.g. MOS capacitor |
 | suggest.course | 課程 | Course |
 | suggest.searchCourse | 搜尋其他課程 | Search other courses |
-| suggest.aiLabel | AI 建議 {score} | AI suggestion {score} |
+| suggest.aiLabel | 詞表比對 {score} | Glossary match {score} |
 | suggest.aliasCount | 依別名比對・出現 {n} 次 | Dictionary match · {n} mentions |
-| suggest.courseShared | AI 建議・共同概念 {n} 個 | AI suggestion · {n} shared concepts |
+| suggest.courseShared | 依共同概念建議・{n} 個 | Suggested from {n} shared concepts |
 | suggest.illustrative | 示意 | Illustrative |
 | suggest.type / lang | 類型／語言 | Type / Language |
 | suggest.langBasis | 依字元比例判斷 | Based on character ratio |
@@ -466,7 +471,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | review.preview | 內容預覽 | Content preview |
 | review.attestSummary | 投稿者聲明：原創、無考題與個資、了解審核規則，{n} 項皆已勾選。 | Contributor statements: original, no exams or personal data, understands review rules. All {n} ticked. |
 | review.meta | 描述資料 | Details |
-| review.meta.field / student / ai | 欄位／學生確認的值／AI 建議 | Field / Confirmed by student / AI suggestion |
+| review.meta.field / student / ai | 欄位／學生確認的值／系統建議 | Field / Confirmed by student / System suggestion |
 | review.meta.licenseAi | 不提供：由學生決定 | None: the student decides |
 | review.meta.none | 無（學生填寫） | None (student entered) |
 | review.similar | 相似內容檢查 | Similarity check |
@@ -475,7 +480,7 @@ Badge labels are the short forms of the DATA_SCHEMA.md display labels (which sta
 | review.similar.notRun | 這份示範投稿是預先放入的，沒有執行相似內容檢查。 | This demo submission was preloaded, so no similarity check was run. |
 | review.queue.topSim | 最高相似 {score}（示意） | Top similarity {score} (illustrative) |
 | review.checklist | 審核清單 | Review checklist |
-| review.check.1 | 描述資料正確，AI 建議已確認 | Details are correct; AI suggestions confirmed |
+| review.check.1 | 描述資料正確，系統建議已核對 | Details are correct; system suggestions checked |
 | review.check.2 | 授權與內容相符 | License matches the content |
 | review.check.3 | 看起來是投稿者自己的作品 | Appears to be the contributor's own work |
 | review.check.4 | 沒有考題、答案或作業解答 | No exam questions, answers or assignment solutions |
@@ -534,7 +539,7 @@ Seeded collections (P-CHEN, demo reset):
 | --- | --- | --- |
 | cov.title | 課程概念覆蓋 | Curriculum concept coverage |
 | cov.lead | 每格是該課程裡談到這個概念的資源數量，可看出教材缺口與課程間的重疊。 | Each cell counts the resources in a course that cover a concept, showing gaps and overlaps between courses. |
-| cov.banner | 依示範資料計算。這張表只呈現教材分布，不代表教學品質或行政效率。課程與概念的對應由團隊依課名整理，尚未核對課綱。 | Calculated from demo data. The table shows how materials are distributed; it says nothing about teaching quality or administrative efficiency. Course–concept links were compiled by the team from course names and have not been checked against syllabi. |
+| cov.banner | 依示範資料計算。這張表只呈現教材分布，不代表教學品質或行政效率。課程與概念的對應由作者依課名整理，尚未核對課綱。 | Calculated from demo data. The table shows how materials are distributed; it says nothing about teaching quality or administrative efficiency. Course–concept links were compiled by the author from course names and have not been checked against syllabi. |
 | cov.filter.unit / sem / access | 系所／學期／存取 | Department / Semester / Access |
 | cov.legend.1 / 2 / 3 | 1 份／2 份／3 份以上 | 1 / 2 / 3 or more |
 | cov.legend.zero | 0：有對應但沒有資源 | 0: linked but no resources |
@@ -598,13 +603,19 @@ Seeded collections (P-CHEN, demo reset):
 | about.how | 搜尋怎麼運作 | How search works |
 | about.sources | 資料來源與授權 | Data sources and licenses |
 | about.sources.units | 學院、系所與課程名稱：大葉大學學術單位總覽、教育部大學選才 ColleGo，每筆都附查閱日期。 | College, department and course names: DYU's overview of academic units and the Ministry of Education's ColleGo, each with the date it was checked. |
-| about.sources.materials | 教材：團隊撰寫的合成示範內容與團隊原創筆記，授權依各資源標示（CC BY 4.0 或 CC BY-NC 4.0）。沒有收錄任何教師的真實教材，也沒有收錄教科書內文。 | Materials: synthetic demo content and original notes written by the team, under the license each resource shows (CC BY 4.0 or CC BY-NC 4.0). No real lecturer material and no textbook text is included. |
-| about.sources.openstax | OpenStax 教科書只提供連結與團隊撰寫的簡介，因為 OpenStax 不允許未經許可把它的書匯入生成式 AI 產品；商業教科書只有書目紀錄。 | OpenStax textbooks appear only as a link with a team-written description, because OpenStax does not allow its books to be ingested into generative AI offerings without permission. Commercial textbooks have a bibliographic record only. |
+| about.sources.materials | 教材：作者撰寫的合成示範內容與原創筆記，授權依各資源標示（CC BY 4.0 或 CC BY-NC 4.0）。沒有收錄任何教師的真實教材，也沒有收錄教科書內文。 | Materials: synthetic demo content and original notes written by the author, under the license each resource shows (CC BY 4.0 or CC BY-NC 4.0). No real lecturer material and no textbook text is included. |
+| about.sources.openstax | OpenStax 教科書只提供連結與作者撰寫的簡介，因為 OpenStax 不允許未經許可把它的書匯入生成式 AI 產品；商業教科書只有書目紀錄。 | OpenStax textbooks appear only as a link with a description written by the author, because OpenStax does not allow its books to be ingested into generative AI offerings without permission. Commercial textbooks have a bibliographic record only. |
 | about.sources.people | 授課教師與學生身分皆為虛構；合成教材不代表任何教師的實際授課內容。 | Instructors and students are fictional. Synthetic materials do not represent any instructor's actual teaching. |
 | about.privacy | 隱私 | Privacy |
 | about.privacy.body | 沒有帳號、分析或追蹤工具。搜尋、收藏與投稿都只存在你的瀏覽器，可在設定中清除。字型由 Google Fonts 載入；語意模型在第一次使用時由 Hugging Face 下載，執行元件隨網站一起提供。查詢內容不會送出。 | No accounts, analytics or tracking. Searches, collections and submissions stay in your browser and can be cleared in Settings. Fonts load from Google Fonts; the semantic model downloads from Hugging Face on first use, and its runtime is served with the site. Your queries are never sent. |
-| about.team | 團隊 | Team |
-| about.team.placeholder | [團隊成員姓名]，大葉大學 [系所] | [Team member name], Da-Yeh University [Department] |
+| about.participant | 參賽者 | Participant |
+| about.participant.body | Izzudin Priyambodo，大葉大學電機工程學系（個人參賽） | Izzudin Priyambodo, Department of Electrical Engineering, Da-Yeh University (individual entry) |
+| about.enforcement | 這個原型的權限規則在你的瀏覽器內執行：所有示範資料（包括「修課限定」與「校內」的合成替代品）都會下載到瀏覽器，所以它不是安全邊界。正式的校園部署必須在伺服器端套用權限，讓沒有權限的內容根本不會傳到瀏覽器。 | In this prototype, permission rules run in your browser: all demo data, including the synthetic "Course restricted" and "DYU internal" stand-ins, is downloaded to it, so this is not a security boundary. A real campus deployment must enforce permissions on a server, so that text a user may not read never reaches their browser. |
+| error.title | 這個頁面發生錯誤 | Something went wrong on this page |
+| error.body | 頁面沒有正確顯示。你的收藏與投稿仍存在這個瀏覽器，可以重新整理，或回到首頁繼續。 | This page could not be shown. Your collections and submissions are still in this browser. Reload the page, or go back to the home page. |
+| error.reload | 重新整理 | Reload |
+| error.home | 回到首頁 | Go to the home page |
+| error.detail | 錯誤訊息 | Error message |
 
 **Real or simulated table** (11 rows; keep the order):
 
@@ -615,7 +626,7 @@ Seeded collections (P-CHEN, demo reset):
 | 「理解為」與「為何符合」 / "Understood as" and "Why it matched" | Real | 依規則與計算結果顯示，不是 AI 生成的文字 / Shown from rules and scores, not AI-generated text |
 | 來源摘錄 / Source excerpts | Real | 只擷取原文句子，並標示來源與頁碼 / Quotes original sentences only, with source and page |
 | 投稿的文字擷取、概念建議與相似內容檢查 / Text extraction, concept suggestions and similarity check for submissions | Real | 在瀏覽器內完成，檔案不會上傳；概念建議來自中英概念詞表，模型就緒時以語意相似度檢查重複 / Done in the browser; files are not uploaded. Suggestions come from the bilingual concept glossary; the duplicate check uses the semantic model when it is ready |
-| AI 推論的概念關聯 / AI-inferred concept relations | Not enabled | 已設計，但示範資料中沒有；畫面上的概念關聯都由團隊整理 / Designed, but not in the demo data; every concept relation shown was curated by the team |
+| AI 推論的概念關聯 / AI-inferred concept relations | Not enabled | 已設計，但示範資料中沒有；畫面上的概念關聯都由作者整理 / Designed, but not in the demo data; every concept relation shown was curated by the author |
 | 登入、角色與身分 / Sign-in, roles and identity | Simulated | 以虛構身分切換，不連接學校帳號 / Switch between fictional personas; no university accounts |
 | 教學平台串接與教師分享 / LMS connection and instructor sharing | Simulated | 以「模擬串接」標示，沒有連接任何學校系統 / Labeled "simulated connection"; not connected to any DYU system |
 | 申請閱讀與通知 / Access requests and notifications | Simulated | 只顯示流程，不會送出任何申請 / Shows the flow only; nothing is sent |
@@ -639,7 +650,7 @@ The permission rule (applied before retrieval, in the browser for this demo) is 
 | viewer.touchHint | 左右滑動換頁，雙指縮放 | Swipe to change slides; pinch to zoom |
 | viewer.sheet.title | 資訊與授權 | Info and license |
 | viewer.sheet.more | 上滑查看全部 | Swipe up for more |
-| suggest.leadShort | AI 建議，請確認或修改。授權在第 5 步由你決定。 | AI suggestions: confirm or change them. You choose the license in step 5. |
+| suggest.leadShort | 以下建議由概念詞表比對產生，請確認或修改。授權在第 5 步由你決定。 | These suggestions come from matching the concept glossary: confirm or change them. You choose the license in step 5. |
 | suggest.accept | 接受{concept} | Accept {concept} |
 | suggest.reject | 移除 | Remove |
 
@@ -698,8 +709,8 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | results.passageMore | 顯示另外 {n} 段 | Show {n} more passages |
 | evidence.noteOne | 擷取自 1 份來源的原文，非 AI 生成 | Quoted from 1 source, not AI-generated |
 | evidence.noteLangOne | 擷取自 1 份來源的中文原文，非 AI 生成 | Quoted in Chinese from 1 source, not AI-generated |
-| sem.consent.title | 啟用語意搜尋？ | Turn on semantic search? |
-| sem.consent.body | 語意模型約 135 MB，只下載一次並存在這個瀏覽器；載入後這個分頁約需 1 GB 記憶體。查詢不會離開你的裝置。不啟用也能用關鍵字＋概念搜尋。 | The semantic model is about 135 MB, downloaded once and kept in this browser; once loaded, this tab needs about 1 GB of memory. Your queries never leave your device. Without it, search uses keywords and concepts. |
+| sem.consent.title | 用日常說法搜尋：要啟用語意搜尋嗎？ | Search in everyday words: turn on semantic search? |
+| sem.consent.body | 語意搜尋比對的是意思，不只是字詞，所以用日常說法提問也找得到教材：例如「電晶體開關的門檻電壓要怎麼算？」會找到講「臨界電壓」的實驗講義與練習。模型約 135 MB，只下載一次並存在這個瀏覽器；載入後這個分頁約需 1 GB 記憶體。查詢不會離開你的裝置。不啟用仍可用關鍵字＋概念搜尋，但日常說法的問題常常找不到。 | Semantic search matches meaning, not just words, so everyday questions can find the right material: for example, 「電晶體開關的門檻電壓要怎麼算？」 finds lab notes and exercises on threshold voltage (臨界電壓). The model is about 135 MB, downloaded once and kept in this browser; once loaded, this tab needs about 1 GB of memory. Your queries never leave your device. Without it, keyword + concept search still works, but everyday wording often finds nothing. |
 | sem.consent.accept | 下載並啟用（約 135 MB） | Download and turn on (about 135 MB) |
 | sem.consent.later | 先不要 | Not now |
 | mode.preparing | 語意模型載入中 | Loading the semantic model |
@@ -723,7 +734,7 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | concept.symbols | 符號 | Symbols |
 | graph.more | 另外 {n} 個 | {n} more |
 | graph.related | 相關 | Related |
-| graph.aiNone | 示範資料目前沒有 AI 推論的概念關聯；建置版的 relate 步驟計算後才會出現，並以虛線標示。 | The demo data has no AI-inferred concept links yet; they appear, dashed, once the build's relate step computes them. |
+| graph.aiNone | 示範資料目前沒有 AI 推論的概念關聯；畫面上的關聯都由作者整理。 | The demo data has no AI-inferred concept links; every link shown was curated by the author. |
 | path.empty | 這個概念沒有先備概念。 | This concept has no prerequisites. |
 | path.here | 你在這裡 | You are here |
 | domain.semiconductor_devices | 半導體元件 | Semiconductor devices |
@@ -734,7 +745,7 @@ Strings the build needed that the Phase 4 tables did not have. Same voice rules 
 | domain.design | 設計 | Design |
 | domain.mathematics | 數學 | Mathematics |
 | domain.ai | 人工智慧 | Artificial intelligence |
-| wiz.step.1–6 | 上傳／擷取內容／AI 建議／確認資訊／授權與分享／檢查並送出 | Upload / Extract / Suggestions / Confirm details / License and sharing / Check and submit |
+| wiz.step.1–6 | 上傳／擷取內容／建議標籤／確認資訊／授權與分享／檢查並送出 | Upload / Extract / Suggested tags / Confirm details / License and sharing / Check and submit |
 | wiz.confirmContinue | 確認並繼續 | Confirm and continue |
 | wiz.submit | 送出審核 | Submit for review |
 | wiz.needConcept | 請至少保留一個概念，並選擇課程 | Keep at least one concept and choose a course |

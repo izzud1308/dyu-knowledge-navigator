@@ -495,7 +495,7 @@ The detail column has:
 **Overview tab:**
 - Main column: 依學期排列的資源, a semester timeline (rail on the left, newest first; each entry has type, title, info line and badges), then an info banner explaining that offerings are simulated.
 - Side column:
-  - 這門課涵蓋的概念: ink chips with 「由團隊依課名整理，尚未核對課綱。」
+  - 這門課涵蓋的概念: ink chips with 「由作者依課名整理，尚未核對課綱。」
   - 課程關係: the official sequence first (green line legend, solid row) with 「依年級順序排列，並非課綱明訂的先修規定。」, or, when the source gives no year or order, 「來源沒有列出這門課的年級或前後順序，所以這裡不顯示官方順序。」; then AI-inferred related courses (pencil dashed rows, 「共同概念 n 個：…」 naming the shared concepts) with 「依兩門課整理出的共同概念推論，不是先修規定。」. The artboard shows 數位影像處理: no official order; 統計學(一) (直方圖) and 色彩學 (色彩模型).
 
 **Other tabs:**
@@ -522,7 +522,7 @@ The detail column has:
 - `display-l` zh label, en label and symbol (KaTeX).
 - Definition in `body-l`.
 - Alias tokens.
-- Provenance line, e.g. 「定義由團隊撰寫，入門概念，領域：影像處理」.
+- Provenance line, e.g. 「定義由作者撰寫，入門概念，領域：影像處理」.
 - Actions: 搜尋這個概念 (primary), 儲存.
 
 **Main column:**
@@ -733,7 +733,7 @@ The legend is under the tables. Cells are focusable; activating one lists its re
   5. 搜尋怎麼運作: a five-step flex row with chevrons.
   6. 資料來源與授權.
   7. 隱私.
-  8. 團隊 placeholders: [團隊成員姓名], [系所], [聯絡信箱].
+  8. 參賽者 / Participant: name, department and university (individual entry; no student ID on the site).
 - The Demo badge in the top bar always links here.
 
 ---

@@ -83,7 +83,7 @@ export default function MySpace() {
             {open.todos.map((x) => <label key={x.id} className="flex items-center gap-2 body" style={{ padding: '4px 0', cursor: 'pointer', color: x.done ? 'var(--text-tertiary)' : undefined, textDecoration: x.done ? 'line-through' : undefined }}>
               <input type="checkbox" checked={x.done} onChange={() => c.toggleTodo(open.id, x.id)} />{x.text.startsWith('me.') ? t(x.text) : x.text}</label>)}
             <form className="flex gap-2" style={{ marginTop: 6 }} onSubmit={(e) => { e.preventDefault(); if (todo.trim()) { c.addTodo(open.id, todo.trim()); setTodo(''); } }}>
-              <input className="nv-input" style={{ flex: 1 }} value={todo} onChange={(e) => setTodo(e.target.value)} aria-label={t('me.addTodo')} placeholder={t('me.addTodo')} /><button type="submit" className="nv-btn nv-btn--secondary nv-btn--sm"><Icon name="Plus" />{t('me.addTodo')}</button></form>
+              <input className="nv-input" style={{ flex: 1, minWidth: 0 }} value={todo} onChange={(e) => setTodo(e.target.value)} aria-label={t('me.addTodo')} placeholder={t('me.addTodo')} /><button type="submit" className="nv-btn nv-btn--secondary nv-btn--sm"><Icon name="Plus" />{t('me.addTodo')}</button></form>
           </section>}
           <section className="nv-panel">
             <p className="title-s" style={{ margin: 0, padding: '12px 16px' }}>{t('me.saved')}</p>
